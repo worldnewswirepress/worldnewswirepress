@@ -2,33 +2,33 @@
 
 Rewritten by wire.py on every run. Plain English: which feeds answered on the latest run, which were dropped and why, and which of our stories are being held.
 
-Latest run: 2026-12-04 05:58 UTC. Feeds answering: 39 of 40. Wire items on the site: 1780.
+Latest run: 2026-12-04 14:53 UTC. Feeds answering: 38 of 40. Wire items on the site: 1934.
 
-Story pages (trial, STORY_PAGES = True): 206 live in docs/s/ (206 written or updated this run, 142 removed because their headline left the wire).
+Story pages (trial, STORY_PAGES = True): 168 live in docs/s/ (168 written or updated this run, 195 removed because their headline left the wire).
 
 | Feed | Section | Result | Items | With photo |
 |---|---|---|---|---|
-| BBC News: World | world | ok | 38 | 38 |
-| BBC News: US & Canada | americas | ok | 27 | 27 |
+| BBC News: World | world | ok | 37 | 37 |
+| BBC News: US & Canada | americas | ok | 28 | 28 |
 | BBC News: Latin America | americas | ok | 17 | 17 |
 | BBC News: Europe | europe | ok | 23 | 23 |
-| BBC News: Africa | africa | ok | 31 | 31 |
+| BBC News: Africa | africa | ok | 32 | 32 |
 | BBC News: Middle East | middle-east | ok | 32 | 32 |
 | BBC News: Asia | asia-pacific | ok | 17 | 17 |
-| BBC News: Business | business | ok | 58 | 58 |
-| BBC News: Entertainment & Arts | entertainment | ok | 36 | 36 |
+| BBC News: Business | business | ok | 52 | 52 |
+| BBC News: Entertainment & Arts | entertainment | ok | 17 | 17 |
 | Al Jazeera | world | ok | 25 | 0 |
 | The Guardian: World | world | ok | 45 | 45 |
 | The Guardian: Americas | americas | ok | 20 | 20 |
 | The Guardian: Africa | africa | ok | 20 | 20 |
 | The Guardian: Middle East | middle-east | ok | 20 | 20 |
 | The Guardian: Asia-Pacific | asia-pacific | ok | 20 | 20 |
-| NPR: World | world | ok | 10 | 6 |
+| NPR: World | world | ok | 10 | 7 |
 | DW: Top Stories | world | ok | 21 | 0 |
 | DW: Business | business | ok | 20 | 0 |
 | France 24: World | world | ok | 24 | 24 |
 | France 24: Africa | africa | ok | 30 | 30 |
-| France 24: Middle East | middle-east | ok | 30 | 30 |
+| France 24: Middle East | middle-east | dropped (HTTP 403) | 0 | 0 |
 | CBC News: World | world | dropped (TimeoutError) | 0 | 0 |
 | Euronews | europe | ok | 50 | 0 |
 | Africanews | africa | ok | 50 | 50 |
@@ -36,11 +36,11 @@ Story pages (trial, STORY_PAGES = True): 206 live in docs/s/ (206 written or upd
 | South China Morning Post: World | world | ok | 50 | 50 |
 | South China Morning Post: Asia | asia-pacific | ok | 50 | 50 |
 | The Times of India: World | world | ok | 20 | 20 |
-| The Times of India: Top Stories | asia-pacific | ok | 43 | 0 |
+| The Times of India: Top Stories | asia-pacific | ok | 45 | 0 |
 | The Japan Times | asia-pacific | ok | 30 | 30 |
 | CNBC: World Markets | business | ok | 30 | 0 |
 | Variety | entertainment | ok | 10 | 10 |
-| Deadline | entertainment | ok | 12 | 11 |
+| Deadline | entertainment | ok | 12 | 12 |
 | Religion News Service | faith-culture | ok | 10 | 2 |
 | Christianity Today | faith-culture | ok | 10 | 0 |
 | Vatican News | faith-culture | ok | 50 | 50 |
