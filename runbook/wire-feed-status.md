@@ -2,9 +2,9 @@
 
 Rewritten by wire.py on every run. Plain English: which feeds answered on the latest run, which were dropped and why, and which of our stories are being held.
 
-Latest run: 2026-12-05 01:59 UTC. Feeds answering: 39 of 40. Wire items on the site: 2050.
+Latest run: 2026-12-05 02:32 UTC. Feeds answering: 39 of 40. Wire items on the site: 2046.
 
-Story pages (trial, STORY_PAGES = True): 189 live in docs/s/ (180 written or updated this run, 89 removed because their headline left the wire).
+Story pages (trial, STORY_PAGES = True): 191 live in docs/s/ (97 written or updated this run, 19 removed because their headline left the wire).
 
 | Feed | Section | Result | Items | With photo |
 |---|---|---|---|---|
@@ -36,7 +36,7 @@ Story pages (trial, STORY_PAGES = True): 189 live in docs/s/ (180 written or upd
 | South China Morning Post: World | world | ok | 50 | 50 |
 | South China Morning Post: Asia | asia-pacific | ok | 50 | 50 |
 | The Times of India: World | world | ok | 20 | 20 |
-| The Times of India: Top Stories | asia-pacific | ok | 44 | 0 |
+| The Times of India: Top Stories | asia-pacific | ok | 48 | 0 |
 | The Japan Times | asia-pacific | ok | 30 | 30 |
 | CNBC: World Markets | business | ok | 30 | 0 |
 | Variety | entertainment | ok | 10 | 10 |
