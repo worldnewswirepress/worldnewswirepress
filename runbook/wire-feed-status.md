@@ -2,21 +2,21 @@
 
 Rewritten by wire.py on every run. Plain English: which feeds answered on the latest run, which were dropped and why, and which of our stories are being held.
 
-Latest run: 2026-12-09 16:48 UTC. Feeds answering: 39 of 40. Wire items on the site: 2229.
+Latest run: 2026-12-10 06:53 UTC. Feeds answering: 39 of 40. Wire items on the site: 2225.
 
-Story pages (trial, STORY_PAGES = True): 164 live in docs/s/ (164 written or updated this run, 181 removed because their headline left the wire).
+Story pages (trial, STORY_PAGES = True): 201 live in docs/s/ (201 written or updated this run, 156 removed because their headline left the wire).
 
 | Feed | Section | Result | Items | With photo |
 |---|---|---|---|---|
-| BBC News: World | world | ok | 36 | 36 |
-| BBC News: US & Canada | americas | ok | 22 | 22 |
+| BBC News: World | world | ok | 39 | 39 |
+| BBC News: US & Canada | americas | ok | 26 | 26 |
 | BBC News: Latin America | americas | ok | 17 | 17 |
 | BBC News: Europe | europe | ok | 22 | 22 |
-| BBC News: Africa | africa | ok | 37 | 37 |
+| BBC News: Africa | africa | ok | 40 | 40 |
 | BBC News: Middle East | middle-east | ok | 29 | 29 |
 | BBC News: Asia | asia-pacific | ok | 17 | 17 |
-| BBC News: Business | business | ok | 49 | 49 |
-| BBC News: Entertainment & Arts | entertainment | ok | 16 | 16 |
+| BBC News: Business | business | ok | 50 | 50 |
+| BBC News: Entertainment & Arts | entertainment | ok | 21 | 21 |
 | Al Jazeera | world | ok | 25 | 0 |
 | The Guardian: World | world | ok | 45 | 45 |
 | The Guardian: Americas | americas | ok | 20 | 20 |
@@ -26,7 +26,7 @@ Story pages (trial, STORY_PAGES = True): 164 live in docs/s/ (164 written or upd
 | NPR: World | world | ok | 10 | 7 |
 | DW: Top Stories | world | ok | 21 | 0 |
 | DW: Business | business | ok | 20 | 0 |
-| France 24: World | world | ok | 24 | 24 |
+| France 24: World | world | ok | 24 | 23 |
 | France 24: Africa | africa | ok | 30 | 30 |
 | France 24: Middle East | middle-east | ok | 30 | 30 |
 | CBC News: World | world | dropped (TimeoutError) | 0 | 0 |
@@ -35,13 +35,13 @@ Story pages (trial, STORY_PAGES = True): 164 live in docs/s/ (164 written or upd
 | ABC News (Australia) | asia-pacific | ok | 25 | 25 |
 | South China Morning Post: World | world | ok | 50 | 50 |
 | South China Morning Post: Asia | asia-pacific | ok | 50 | 50 |
-| The Times of India: World | world | ok | 20 | 19 |
-| The Times of India: Top Stories | asia-pacific | ok | 48 | 0 |
+| The Times of India: World | world | ok | 20 | 20 |
+| The Times of India: Top Stories | asia-pacific | ok | 45 | 0 |
 | The Japan Times | asia-pacific | ok | 30 | 30 |
 | CNBC: World Markets | business | ok | 30 | 0 |
-| Variety | entertainment | ok | 10 | 10 |
-| Deadline | entertainment | ok | 12 | 12 |
-| Religion News Service | faith-culture | ok | 10 | 3 |
+| Variety | entertainment | ok | 10 | 9 |
+| Deadline | entertainment | ok | 12 | 11 |
+| Religion News Service | faith-culture | ok | 10 | 4 |
 | Christianity Today | faith-culture | ok | 10 | 0 |
 | Vatican News | faith-culture | ok | 50 | 50 |
 | BBC News: Technology | tech | ok | 21 | 21 |
