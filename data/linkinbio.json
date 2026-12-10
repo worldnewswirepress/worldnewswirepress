@@ -1,0 +1,39 @@
+{
+ "name": "World Newswire Press",
+ "short": "WORLD NEWSWIRE PRESS",
+ "domain": "worldnewswirepress.com",
+ "logo": "apple-touch-icon.png",
+ "tagline": "Giving the world a voice. Global news, every region, every hour.",
+ "colors": {
+  "bg": "#060B17",
+  "ink": "#F2F4F8",
+  "muted": "#9AA6BD",
+  "line": "#1C2742",
+  "accent": "#C9A44C"
+ },
+ "out": "docs/linkinbio.html",
+ "buttons": [
+  {
+   "label": "Read today's world news",
+   "url": "index.html"
+  },
+  {
+   "label": "Submit a press release",
+   "url": "pressroom.html"
+  },
+  {
+   "label": "Send the World Desk a tip",
+   "url": "tips.html"
+  },
+  {
+   "label": "Advertise with us",
+   "url": "advertise.html"
+  }
+ ],
+ "social": {
+  "instagram": "https://www.instagram.com/worldnewswire/",
+  "facebook": "https://www.facebook.com/profile.php?id=100069767259386",
+  "youtube": "https://www.youtube.com/@worldnewswire"
+ },
+ "max": 24
+}

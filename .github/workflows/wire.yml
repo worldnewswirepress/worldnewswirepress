@@ -18,6 +18,10 @@ on:
   schedule:
     - cron: "17 * * * *"
   workflow_dispatch: {}
+  push:
+    branches: [main]
+    paths:
+      - "data/originated.json"
 
 permissions:
   contents: write
@@ -33,7 +37,7 @@ jobs:
       - uses: actions/checkout@v4
 
       - name: Rebuild the site from the feeds
-        run: python3 wire.py
+        run: python3 wire.py && (python3 tools/linkinbio.py || true)
 
       - name: Rebuild the sitemaps so they match the pages
         run: python3 sitemaps.py
