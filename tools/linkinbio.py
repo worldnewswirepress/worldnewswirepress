@@ -67,3 +67,26 @@ out = page % dict(name=e(cfg["name"]), short=e(cfg.get("short", cfg["name"])), t
 os.makedirs(os.path.dirname(cfg["out"]) or ".", exist_ok=True)
 open(cfg["out"], "w", encoding="utf-8").write(out)
 print("linkinbio:", cfg["out"], len(grid), "tiles")
+
+# ---- The brand shop page (merch + the brand's own publishing). Opens as "first drop coming".
+sh = cfg.get("shop")
+if sh:
+    now = "".join('<a class="btn" href="%s"%s>%s</a>' % (e(b["url"]), ' target="_blank" rel="noopener"' if b["url"].startswith("http") else "", e(b["label"])) for b in sh.get("now", []))
+    cats = "".join("<li>%s</li>" % e(x) for x in sh["coming"])
+    shop = """<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Shop %(name)s</title><meta name="description" content="The official %(name)s shop: merch and %(name)s Publishing.">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+<style>*{box-sizing:border-box;margin:0;padding:0}body{background:%(bg)s;color:%(ink)s;font-family:Inter,Arial,sans-serif;text-align:center}a{color:inherit;text-decoration:none}
+.w{max-width:620px;margin:0 auto;padding:48px 20px}.k{letter-spacing:.3em;font-size:12px;color:%(accent)s;text-transform:uppercase}
+h1{font-family:'Playfair Display',Georgia,serif;font-size:40px;margin:14px 0 10px}p{color:%(muted)s;line-height:1.6}
+ul{list-style:none;display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:30px 0}li{border:1px solid %(line)s;border-radius:10px;padding:18px 10px;font-weight:600}
+.btn{display:block;border:1.5px solid %(accent)s;border-radius:10px;padding:15px;font-weight:600;margin-top:11px}.btn.gold{background:%(accent)s;color:%(bg)s}
+h2{font-family:'Playfair Display',Georgia,serif;font-size:22px;margin:34px 0 4px}</style></head><body><div class="w">
+<p class="k">The official shop</p><h1>%(name)s</h1><p>%(pitch)s</p>
+<ul>%(cats)s</ul>
+<a class="btn gold" href="%(alert)s" target="_blank" rel="noopener">Get first-drop alerts on Instagram</a>
+%(nowh)s%(now)s
+<p style="margin-top:34px;font-size:13px"><a href="linkinbio.html">&larr; Back</a> &middot; <a href="./">%(domain)s</a></p></div></body></html>"""
+    open(sh["out"], "w", encoding="utf-8").write(shop % dict(name=e(cfg["name"]), pitch=e(sh["pitch"]), cats=cats, alert=e(sh["alert"]), now=now,
+        nowh="<h2>Available now</h2>" if now else "", domain=cfg["domain"], bg=c["bg"], ink=c["ink"], accent=c["accent"], muted=c["muted"], line=c["line"]))
+    print("shop:", sh["out"])

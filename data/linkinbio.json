@@ -18,6 +18,10 @@
    "url": "index.html"
   },
   {
+   "label": "Shop World Newswire Press",
+   "url": "shop.html"
+  },
+  {
    "label": "Submit a press release",
    "url": "pressroom.html"
   },
@@ -35,5 +39,28 @@
   "facebook": "https://www.facebook.com/profile.php?id=100069767259386",
   "youtube": "https://www.youtube.com/@worldnewswire"
  },
- "max": 24
+ "max": 24,
+ "shop": {
+  "out": "docs/shop.html",
+  "pitch": "Press services available now; World Newswire Press apparel and publishing, coming soon.",
+  "coming": [
+   "Press releases",
+   "Global distribution",
+   "World Desk tees",
+   "Hoodies",
+   "Caps",
+   "World Newswire Press Publishing"
+  ],
+  "now": [
+   {
+    "label": "Send a press release",
+    "url": "pressroom.html"
+   },
+   {
+    "label": "Advertise worldwide",
+    "url": "advertise.html"
+   }
+  ],
+  "alert": "https://www.instagram.com/worldnewswire/"
+ }
 }
