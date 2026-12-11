@@ -2,28 +2,28 @@
 
 Rewritten by wire.py on every run. Plain English: which feeds answered on the latest run, which were dropped and why, and which of our stories are being held.
 
-Latest run: 2026-12-11 00:13 UTC. Feeds answering: 39 of 40. Wire items on the site: 2167.
+Latest run: 2026-12-11 15:13 UTC. Feeds answering: 39 of 40. Wire items on the site: 2094.
 
-Story pages (trial, STORY_PAGES = True): 180 live in docs/s/ (180 written or updated this run, 201 removed because their headline left the wire).
+Story pages (trial, STORY_PAGES = True): 168 live in docs/s/ (168 written or updated this run, 173 removed because their headline left the wire).
 
 | Feed | Section | Result | Items | With photo |
 |---|---|---|---|---|
-| BBC News: World | world | ok | 36 | 36 |
-| BBC News: US & Canada | americas | ok | 23 | 23 |
+| BBC News: World | world | ok | 24 | 24 |
+| BBC News: US & Canada | americas | ok | 25 | 25 |
 | BBC News: Latin America | americas | ok | 17 | 17 |
-| BBC News: Europe | europe | ok | 22 | 22 |
-| BBC News: Africa | africa | ok | 43 | 43 |
+| BBC News: Europe | europe | ok | 24 | 24 |
+| BBC News: Africa | africa | ok | 42 | 42 |
 | BBC News: Middle East | middle-east | ok | 27 | 27 |
 | BBC News: Asia | asia-pacific | ok | 17 | 17 |
-| BBC News: Business | business | ok | 52 | 52 |
-| BBC News: Entertainment & Arts | entertainment | ok | 27 | 27 |
+| BBC News: Business | business | ok | 54 | 54 |
+| BBC News: Entertainment & Arts | entertainment | ok | 28 | 28 |
 | Al Jazeera | world | ok | 25 | 0 |
 | The Guardian: World | world | ok | 45 | 45 |
 | The Guardian: Americas | americas | ok | 20 | 20 |
 | The Guardian: Africa | africa | ok | 20 | 20 |
 | The Guardian: Middle East | middle-east | ok | 20 | 20 |
 | The Guardian: Asia-Pacific | asia-pacific | ok | 20 | 20 |
-| NPR: World | world | ok | 10 | 8 |
+| NPR: World | world | ok | 10 | 7 |
 | DW: Top Stories | world | ok | 21 | 0 |
 | DW: Business | business | ok | 20 | 0 |
 | France 24: World | world | ok | 24 | 23 |
@@ -35,8 +35,8 @@ Story pages (trial, STORY_PAGES = True): 180 live in docs/s/ (180 written or upd
 | ABC News (Australia) | asia-pacific | ok | 25 | 25 |
 | South China Morning Post: World | world | ok | 50 | 50 |
 | South China Morning Post: Asia | asia-pacific | ok | 50 | 50 |
-| The Times of India: World | world | ok | 20 | 19 |
-| The Times of India: Top Stories | asia-pacific | ok | 45 | 0 |
+| The Times of India: World | world | ok | 20 | 20 |
+| The Times of India: Top Stories | asia-pacific | ok | 46 | 0 |
 | The Japan Times | asia-pacific | ok | 30 | 30 |
 | CNBC: World Markets | business | ok | 30 | 0 |
 | Variety | entertainment | ok | 10 | 10 |
