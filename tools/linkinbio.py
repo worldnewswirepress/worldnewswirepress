@@ -50,7 +50,7 @@ h1{font-family:'Playfair Display',Georgia,serif;font-size:30px;letter-spacing:.5
 .this b{font-family:'Playfair Display',Georgia,serif;font-size:21px;letter-spacing:1px;color:#fff;text-align:center;padding:12px 18px;background:rgba(0,0,0,.72);border-top:1px solid %(accent)s;border-bottom:1px solid %(accent)s;white-space:nowrap}
 .this b em{font-style:normal;color:%(accent)s}
 .btns{padding:20px 18px 6px;display:grid;gap:11px}.btn{display:block;text-align:center;border:1.5px solid %(accent)s;border-radius:10px;padding:15px;font-weight:600;font-size:16px;letter-spacing:.3px}
-.btn.gold{background:%(accent)s;color:%(bg)s}.soc{display:flex;justify-content:center;gap:20px;padding:14px;font-size:13px;letter-spacing:.12em;text-transform:uppercase;color:%(muted)s}
+.btn.gold{background:%(grad)s;color:#0a0a0a;border:0}h1{background:%(grad)s;-webkit-background-clip:text;background-clip:text;color:transparent}.soc{display:flex;justify-content:center;gap:20px;padding:14px;font-size:13px;letter-spacing:.12em;text-transform:uppercase;color:%(muted)s}
 .soc a:hover{color:%(accent)s}.hint{text-align:center;font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:%(muted)s;padding:16px 0 10px;border-top:1px solid %(line)s}
 .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:3px}.tile{position:relative;aspect-ratio:4/5;overflow:hidden;background:#111}
 .tile img{width:100%%;height:100%%;object-fit:cover;transition:transform .3s}.tile:hover img{transform:scale(1.04)}
@@ -63,7 +63,7 @@ footer{text-align:center;color:%(muted)s;font-size:12px;padding:26px 16px 40px}
 <p class="hint">Tap a photo to read the story</p><div class="grid">%(tiles)s</div>
 <footer>&copy; 2026 %(name)s &middot; <a href="./">%(domain)s</a></footer></div></body></html>"""
 out = page % dict(name=e(cfg["name"]), short=e(cfg.get("short", cfg["name"])), tag=e(cfg["tagline"]), domain=cfg["domain"], logo=('<img class="logo" src="%s" alt="">' % e(cfg["logo"])) if cfg.get("logo") else '<div class="logo mono">%s</div>' % e(cfg.get("mono","")),
-       bg=c["bg"], ink=c["ink"], accent=c["accent"], muted=c["muted"], line=c["line"], strip=strip, buttons=buttons, social=social, tiles=tiles)
+       bg=c["bg"], ink=c["ink"], accent=c["accent"], grad=c.get("grad", c["accent"]), muted=c["muted"], line=c["line"], strip=strip, buttons=buttons, social=social, tiles=tiles)
 os.makedirs(os.path.dirname(cfg["out"]) or ".", exist_ok=True)
 open(cfg["out"], "w", encoding="utf-8").write(out)
 print("linkinbio:", cfg["out"], len(grid), "tiles")
@@ -80,7 +80,7 @@ if sh:
 .w{max-width:620px;margin:0 auto;padding:48px 20px}.k{letter-spacing:.3em;font-size:12px;color:%(accent)s;text-transform:uppercase}
 h1{font-family:'Playfair Display',Georgia,serif;font-size:40px;margin:14px 0 10px}p{color:%(muted)s;line-height:1.6}
 ul{list-style:none;display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:30px 0}li{border:1px solid %(line)s;border-radius:10px;padding:18px 10px;font-weight:600}
-.btn{display:block;border:1.5px solid %(accent)s;border-radius:10px;padding:15px;font-weight:600;margin-top:11px}.btn.gold{background:%(accent)s;color:%(bg)s}
+.btn{display:block;border:1.5px solid %(accent)s;border-radius:10px;padding:15px;font-weight:600;margin-top:11px}.btn.gold{background:%(grad)s;color:#0a0a0a;border:0}h1{background:%(grad)s;-webkit-background-clip:text;background-clip:text;color:transparent}
 h2{font-family:'Playfair Display',Georgia,serif;font-size:22px;margin:34px 0 4px}</style></head><body><div class="w">
 <p class="k">The official shop</p><h1>%(name)s</h1><p>%(pitch)s</p>
 <ul>%(cats)s</ul>
@@ -88,5 +88,5 @@ h2{font-family:'Playfair Display',Georgia,serif;font-size:22px;margin:34px 0 4px
 %(nowh)s%(now)s
 <p style="margin-top:34px;font-size:13px"><a href="linkinbio.html">&larr; Back</a> &middot; <a href="./">%(domain)s</a></p></div></body></html>"""
     open(sh["out"], "w", encoding="utf-8").write(shop % dict(name=e(cfg["name"]), pitch=e(sh["pitch"]), cats=cats, alert=e(sh["alert"]), now=now,
-        nowh="<h2>Available now</h2>" if now else "", domain=cfg["domain"], bg=c["bg"], ink=c["ink"], accent=c["accent"], muted=c["muted"], line=c["line"]))
+        nowh="<h2>Available now</h2>" if now else "", domain=cfg["domain"], bg=c["bg"], ink=c["ink"], accent=c["accent"], grad=c.get("grad", c["accent"]), muted=c["muted"], line=c["line"]))
     print("shop:", sh["out"])
