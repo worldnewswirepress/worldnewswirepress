@@ -2,6 +2,25 @@
  "_note": "Our own stories. wire.py reads this list. A story appears on the site ONLY if signed_off_by is filled in and its embargo time (UTC, or null) has passed. kind: story | release. sponsored: true puts a SPONSORED label on every card and in the RSS title. lead: true makes it the homepage lead. Every image needs photo_credit, and its license is recorded in data/image-credits.json.",
  "articles": [
   {
+   "byline": "World Newswire Press News Desk",
+   "byline_short": "News Desk",
+   "date": "2026-12-12",
+   "dek": "Community members demand answers from LAPD's Topanga Division following repeated reports of alleged protective order violations and concerns over public safety.",
+   "embargo": null,
+   "image": "assets/aaron-horton-woodland-hills-1-2026-12-12.jpg",
+   "image_alt": "Supplied photograph",
+   "kind": "story",
+   "lead": false,
+   "photo_credit": "Supplied photograph",
+   "published": "2026-12-12T22:08:00+00:00",
+   "section": "southern-california",
+   "signed_off_by": "Publisher, directed December 12, 2026",
+   "sponsored": false,
+   "tag": "Southern California",
+   "title": "Woodland Hills Residents Express Outrage Over Alleged Protective Order Violations Involving Aaron Horton, Demand LAPD Accountability",
+   "url": "woodland-hills-protective-order-2026-12-12.html"
+  },
+  {
    "url": "serbia-baric-explosives-factory-blast-11-dead.html",
    "kind": "story",
    "section": "europe",
