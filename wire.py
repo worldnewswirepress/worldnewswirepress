@@ -151,6 +151,8 @@ SECTIONS = [
     ("americas", "Americas", "The Americas",
      "From Canada to Patagonia: politics, people and power across two continents.",
      "img/region-americas.jpg"),
+    ("southern-california", "Southern California", "Southern California",
+     "Regional reporting from Los Angeles County and across Southern California.", None),
     ("europe", "Europe", "Europe",
      "The continent's capitals, conflicts and conversations, from the Atlantic to the Urals.",
      "img/region-europe.jpg"),
@@ -875,6 +877,10 @@ def build_section(slug, ours, wire, now, ticker, credits, feed_count):
     if mine:
         body.append('<div class="sect-head"><h2>From the World Desk</h2></div><div class="grid">%s</div>'
                     % "".join(ours_card(a) for a in mine))
+    if slug == "southern-california" and not theirs:
+        body.append("</div>")
+        return page(label + " News | World Newswire Press", blurb, slug + ".html", slug,
+                    "\n".join(body), now, ticker)
     body.append('<div class="sect-head"><h2>%s on the wire</h2><a href="wire.html">All headlines &rarr;</a></div>' % esc(label))
     if theirs:
         body.append('<div class="grid">%s</div>' % "".join(wire_card(it, i, now) for i, it in enumerate(theirs)))
