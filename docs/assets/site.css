@@ -343,3 +343,6 @@ img{display:block;max-width:100%;height:auto}
 .socials a.gsrc{background:#fff;color:#1F1F1F;border-color:#fff;font-size:13px}
 .socials a.gsrc:hover{background:var(--gold-soft);color:var(--ocean);border-color:var(--gold-soft)}
 .socials svg.g{width:18px;height:18px}
+
+/* Keep the full head visible in Woodland Hills story previews. */
+img[src$="assets/aaron-horton-woodland-hills-1-2026-12-12.jpg"]{object-position:50% 7%}
