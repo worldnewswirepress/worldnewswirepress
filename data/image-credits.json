@@ -54,5 +54,19 @@
   "license": "CC BY-SA 4.0",
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "caption": "Konyaalti Beach and the Beydaglari mountains, Antalya, 2023"
+ },
+ "img/g20-miami-photo-web.jpg": {
+  "credit": "Dori, CC BY-SA 3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Downtown_Miami_skyline_20100305.jpg",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+  "caption": "Downtown Miami skyline at night, 2010"
+ },
+ "img/g20-miami-photo-card.jpg": {
+  "credit": "Dori, CC BY-SA 3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Downtown_Miami_skyline_20100305.jpg",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+  "caption": "Downtown Miami skyline at night, 2010"
  }
 }
