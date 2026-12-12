@@ -529,7 +529,7 @@ def head_html(title, description, path, image="img/share-1200x630.jpg", og_type=
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="{fonts}">
-<link rel="stylesheet" href="assets/site.css">
+<link rel="stylesheet" href="assets/site.css?v=dee7874">
 {ld}{ads}</head>
 """.format(ads=adsense_head(), t=esc(title), d=esc(description), url=url, name=NAME, ogt=og_type, img=img,
            site=SITE, fonts=FONTS, ld=ld_html, robots=robots, canon=esc(canonical or url),
