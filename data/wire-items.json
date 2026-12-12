@@ -2,6 +2,24 @@
  "_note": "Last good wire items, so a run where every feed fails does not blank the site. Rewritten by wire.py every run.",
  "items": [
   {
+   "title": "Burnham pledges youth clubs, libraries and green spaces for deprived English towns",
+   "link": "https://www.theguardian.com/politics/2026/dec/12/burnham-pledges-youth-clubs-libraries-and-green-spaces-for-deprived-english-towns",
+   "published": "2026-12-12T22:30:46+00:00",
+   "image": "https://i.guim.co.uk/img/media/1af99028027c11918e5e55c443acd02f43e28b82/465_0_4200_3361/master/4200.jpg?width=140&quality=85&auto=format&fit=max&s=31bf6f4b0c1b5cfb94ca63a72aef86d9",
+   "source": "The Guardian: World",
+   "section": "europe",
+   "summary": "Areas most in need will have access by 2030 under 10-year plan set to be unveiled next week Deprived towns will get dedicated funding for a youth club, a library and green space under Andy Burnham\u2019s 10-year plan to revitalise Britain. The most deprived areas of England have the least access to green space . \u2026"
+  },
+  {
+   "title": "Parents urged to avoid dangerous e-bikes and e-scooters as Christmas gifts",
+   "link": "https://www.abc.net.au/news/2026-12-13/parents-urged-to-avoid-dangerous-illegal-ebikes-and-escooters/107487922",
+   "published": "2026-12-12T22:30:13+00:00",
+   "image": "https://live-production.wcms.abc-cdn.net.au/eb299a6dbb5a0858ed53ec47d394d81e?impolicy=wcms_crop_resize&cropH=2268&cropW=4032&xPos=0&yPos=378&width=862&height=485",
+   "source": "ABC News (Australia)",
+   "section": "asia-pacific",
+   "summary": "Many teens would have an e-scooter or e-bike at the top of their Christmas wish list. Experts say they can be dangerous and are, in many cases, illegal."
+  },
+  {
    "title": "Susanin Drone System: Russia fits drones with image recognition; analysts warn civilians face greater risk",
    "link": "https://timesofindia.indiatimes.com/world/rest-of-world/russia-is-scaling-up-drones-using-ai-to-identify-targets-in-ukraine-but-experts-warn-the-system-can-mistake-landmarks-and-put-civilians-at-greater-risk-in-densely-populated-urban-areas/articleshow/136674332.cms",
    "published": "2026-12-12T22:25:00+00:00",
@@ -824,7 +842,7 @@
    "title": "Australia has reached a 'tipping point' of AI hacks",
    "link": "https://www.abc.net.au/news/2026-12-13/ai-cyber-attacks-sweep-australia/107490210",
    "published": "2026-12-12T18:34:59+00:00",
-   "image": "https://live-production.wcms.abc-cdn.net.au/63a5f72db6eaaf6c8f760fb7c78d1bbd?impolicy=wcms_crop_resize&cropH=1688&cropW=3000&xPos=0&yPos=156&width=862&height=485",
+   "image": "https://live-production.wcms.abc-cdn.net.au/32907d90457b317f4b30e7d78d297183?impolicy=wcms_crop_resize&cropH=1080&cropW=1920&xPos=0&yPos=0&width=862&height=485",
    "source": "ABC News (Australia)",
    "section": "asia-pacific",
    "summary": "The flood of hacks sweeping across Australia and the rest of the world is being fuelled by AI, but political and business leaders say access to the most powerful AI models is needed as a defence."
@@ -965,15 +983,6 @@
    "summary": "Boutique brand Fiji Water has come under criticism for exporting hundreds of millions of litres of water as Fiji suffers through an El Ni\u00f1o-induced drought \u2014 a system that climate scientists say is \"extraordinary\"."
   },
   {
-   "title": "The mystery couple at the centre of Nvidia's spy scandal",
-   "link": "https://www.abc.net.au/news/2026-12-13/who-is-alice-huang-and-her-husband-nvdia-spy-scandal/107478674",
-   "published": "2026-12-12T18:00:00+00:00",
-   "image": "https://live-production.wcms.abc-cdn.net.au/38700249f0cdf73b0d7dff8dd8e6a539?impolicy=wcms_crop_resize&cropH=1688&cropW=3000&xPos=0&yPos=156&width=862&height=485",
-   "source": "ABC News (Australia)",
-   "section": "asia-pacific",
-   "summary": "From a modest upbringing in a rural town, Alice Huang rose quickly to the top of the global tech world with help from her well-connected husband. Then, just as quickly, they vanished."
-  },
-  {
    "title": "UFC 335 Livestream: Here\u2019s How to Watch Oliveira vs. Lopes Online for Free",
    "link": "https://variety.com/2026/shopping/news/how-to-watch-ufc-335-oliveira-vs-lopes-live-online-free-1236969897/",
    "published": "2026-12-12T18:00:00+00:00",
@@ -990,6 +999,15 @@
    "source": "TechCrunch",
    "section": "tech",
    "summary": "Former OpenAI and Anthropic safety employees are pushing for legislation to slow frontier AI development, citing concerns that competitive pressures inside the labs have undermined efforts to ensure AI safety."
+  },
+  {
+   "title": "The mystery couple at the centre of Nvidia's spy scandal",
+   "link": "https://www.abc.net.au/news/2026-12-13/who-is-alice-huang-and-her-husband-nvdia-spy-scandal/107478674",
+   "published": "2026-12-12T18:00:00+00:00",
+   "image": "https://live-production.wcms.abc-cdn.net.au/38700249f0cdf73b0d7dff8dd8e6a539?impolicy=wcms_crop_resize&cropH=1688&cropW=3000&xPos=0&yPos=156&width=862&height=485",
+   "source": "ABC News (Australia)",
+   "section": "asia-pacific",
+   "summary": "From a modest upbringing in a rural town, Alice Huang rose quickly to the top of the global tech world with help from her well-connected husband. Then, just as quickly, they vanished."
   },
   {
    "title": "AOC picks the Senate over the White House. What now for Democrats?",
@@ -14276,15 +14294,6 @@
    "summary": "Catch up with the most important stories from around Europe and beyond this December 10th, 2026 - latest news, breaking news, World, Business, Entertainment, Politics, Culture, Travel."
   },
   {
-   "title": "Top retailers sold real ostrich feathers labelled as fake, investigation finds",
-   "link": "https://www.theguardian.com/environment/2026/dec/10/top-retailers-sold-real-ostrich-feathers-labelled-as-fake-investigation-finds",
-   "published": "2026-12-10T06:00:20+00:00",
-   "image": "https://i.guim.co.uk/img/media/34de1a5bcb6cb6ffc5df5bb9a18e6650cbab8747/0_0_1385_1108/master/1385.jpg?width=140&quality=85&auto=format&fit=max&s=db58875b5621fc9d47d2d5c2b999f6bf",
-   "source": "The Guardian: World",
-   "section": "americas",
-   "summary": "Shoppers unwittingly supporting an industry that can subject birds to painful feather removal, campaigners say Seven leading fashion retailers, including River Island and Anthropologie, have been selling products made with real ostrich feathers labelled as fake, an investigation has found. \u2026"
-  },
-  {
    "title": "UAE \u2018tried to bully\u2019 UN investigator over link to arms smuggled into Sudan",
    "link": "https://www.theguardian.com/global-development/2026/dec/10/united-arab-emirates-uae-lana-nusseibeh-bully-united-nations-arms-smuggled-sudan",
    "published": "2026-12-10T06:00:20+00:00",
@@ -14292,6 +14301,15 @@
    "source": "The Guardian: World",
    "section": "middle-east",
    "summary": "Exclusive: documents seen by Guardian renew controversy over UAE diplomat Lana Nusseibeh\u2019s bid to lead UN The United Arab Emirates tried to \u201cbully\u201d a UN investigator who uncovered evidence linking the Gulf state to an arms smuggling route into Sudan, according to documents that raise fresh controversy over Lana\u2026"
+  },
+  {
+   "title": "Top retailers sold real ostrich feathers labelled as fake, investigation finds",
+   "link": "https://www.theguardian.com/environment/2026/dec/10/top-retailers-sold-real-ostrich-feathers-labelled-as-fake-investigation-finds",
+   "published": "2026-12-10T06:00:20+00:00",
+   "image": "https://i.guim.co.uk/img/media/34de1a5bcb6cb6ffc5df5bb9a18e6650cbab8747/0_0_1385_1108/master/1385.jpg?width=140&quality=85&auto=format&fit=max&s=db58875b5621fc9d47d2d5c2b999f6bf",
+   "source": "The Guardian: World",
+   "section": "americas",
+   "summary": "Shoppers unwittingly supporting an industry that can subject birds to painful feather removal, campaigners say Seven leading fashion retailers, including River Island and Anthropologie, have been selling products made with real ostrich feathers labelled as fake, an investigation has found. \u2026"
   },
   {
    "title": "What we learn about violence by listening to the soldiers of NAZA | Jacqueline Rose",
@@ -16317,15 +16335,6 @@
    "source": "The Register",
    "section": "tech",
    "summary": "MIT researchers use NASA kit to spot emissions from SpaceX's datacenter power plant - and it's ugly"
-  },
-  {
-   "title": "Kash Patel makes unannounced Moscow trip, first by an FBI director since 2013",
-   "link": "https://www.theguardian.com/us-news/2026/dec/09/fbi-director-kash-patel-visit-moscow",
-   "published": "2026-12-09T22:38:09+00:00",
-   "image": "https://i.guim.co.uk/img/media/f9f48a2822c815ddcdf5e21e0bdf6b54de1aa20e/458_0_4583_3668/master/4583.jpg?width=140&quality=85&auto=format&fit=max&s=ec64a0e7ee5597813f83600cc0ffa9af",
-   "source": "The Guardian: World",
-   "section": "europe",
-   "summary": "Axios reported Patel met with Russia\u2019s Federal Security Service director Alexander Bortnikov, according to sources The FBI director, Kash Patel, made an unannounced visit to Moscow on Sunday, becoming the first head of the US agency to travel to Russia in over a decade. \u2026"
   }
  ]
 }
