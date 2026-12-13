@@ -2,9 +2,9 @@
 
 Rewritten by wire.py on every run. Plain English: which feeds answered on the latest run, which were dropped and why, and which of our stories are being held.
 
-Latest run: 2026-12-12 23:50 UTC. Feeds answering: 39 of 40. Wire items on the site: 1822.
+Latest run: 2026-12-13 00:09 UTC. Feeds answering: 39 of 40. Wire items on the site: 1815.
 
-Story pages (trial, STORY_PAGES = True): 185 live in docs/s/ (185 written or updated this run, 26 removed because their headline left the wire).
+Story pages (trial, STORY_PAGES = True): 184 live in docs/s/ (70 written or updated this run, 8 removed because their headline left the wire).
 
 | Feed | Section | Result | Items | With photo |
 |---|---|---|---|---|
@@ -41,7 +41,7 @@ Story pages (trial, STORY_PAGES = True): 185 live in docs/s/ (185 written or upd
 | CNBC: World Markets | business | ok | 30 | 0 |
 | Variety | entertainment | ok | 10 | 10 |
 | Deadline | entertainment | ok | 12 | 12 |
-| Religion News Service | faith-culture | ok | 10 | 6 |
+| Religion News Service | faith-culture | ok | 10 | 5 |
 | Christianity Today | faith-culture | ok | 10 | 0 |
 | Vatican News | faith-culture | ok | 50 | 50 |
 | BBC News: Technology | tech | ok | 21 | 21 |
