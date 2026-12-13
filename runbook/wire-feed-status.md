@@ -2,9 +2,9 @@
 
 Rewritten by wire.py on every run. Plain English: which feeds answered on the latest run, which were dropped and why, and which of our stories are being held.
 
-Latest run: 2026-12-13 13:29 UTC. Feeds answering: 39 of 40. Wire items on the site: 1791.
+Latest run: 2026-12-13 13:54 UTC. Feeds answering: 39 of 40. Wire items on the site: 1801.
 
-Story pages (trial, STORY_PAGES = True): 191 live in docs/s/ (190 written or updated this run, 171 removed because their headline left the wire).
+Story pages (trial, STORY_PAGES = True): 188 live in docs/s/ (188 written or updated this run, 22 removed because their headline left the wire).
 
 | Feed | Section | Result | Items | With photo |
 |---|---|---|---|---|
@@ -36,12 +36,12 @@ Story pages (trial, STORY_PAGES = True): 191 live in docs/s/ (190 written or upd
 | South China Morning Post: World | world | ok | 50 | 50 |
 | South China Morning Post: Asia | asia-pacific | ok | 50 | 50 |
 | The Times of India: World | world | ok | 20 | 20 |
-| The Times of India: Top Stories | asia-pacific | ok | 43 | 0 |
+| The Times of India: Top Stories | asia-pacific | ok | 45 | 0 |
 | The Japan Times | asia-pacific | ok | 30 | 30 |
 | CNBC: World Markets | business | ok | 30 | 0 |
 | Variety | entertainment | ok | 10 | 10 |
 | Deadline | entertainment | ok | 12 | 12 |
-| Religion News Service | faith-culture | ok | 10 | 5 |
+| Religion News Service | faith-culture | ok | 10 | 4 |
 | Christianity Today | faith-culture | ok | 10 | 0 |
 | Vatican News | faith-culture | ok | 50 | 50 |
 | BBC News: Technology | tech | ok | 21 | 21 |
