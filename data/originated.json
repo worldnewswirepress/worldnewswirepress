@@ -2,6 +2,26 @@
  "_note": "Our own stories. wire.py reads this list. A story appears on the site ONLY if signed_off_by is filled in and its embargo time (UTC, or null) has passed. kind: story | release. sponsored: true puts a SPONSORED label on every card and in the RSS title. lead: true makes it the homepage lead. Every image needs photo_credit, and its license is recorded in data/image-credits.json.",
  "articles": [
   {
+   "url": "iran-says-three-tankers-hit-mines-strait-of-hormuz.html",
+   "kind": "story",
+   "section": "middle-east",
+   "tag": "Middle East",
+   "lead": false,
+   "title": "Iran Says Three Oil Tankers Hit Mines and Caught Fire in the Strait of Hormuz, Despite U.S. Air Escort",
+   "dek": "Iran’s Revolutionary Guards say the ships used ‘unauthorized’ routes. The tankers have not been named, and the claim has not been independently verified.",
+   "image": "img/wnp-hormuz-tankers-photo-web.jpg",
+   "image_alt": "A U.S. Navy destroyer at sea in the Strait of Hormuz at sunset",
+   "photo_credit": "Photo: Cpl. Gary Jayne III, U.S. Marine Corps, public domain, via Wikimedia Commons",
+   "social_image": "img/wnp-hormuz-tankers-photo-card.jpg",
+   "date": "2026-12-13",
+   "published": "2026-12-13T20:30:00+00:00",
+   "byline": "By the World Desk, World Newswire Press",
+   "byline_short": "World Desk",
+   "signed_off_by": "Terry Bryant (Breaking News Desk standing sign-off)",
+   "embargo": null,
+   "sponsored": false
+  },
+  {
    "url": "belgium-government-collapses-de-wever-resigns-budget.html",
    "kind": "story",
    "section": "europe",
