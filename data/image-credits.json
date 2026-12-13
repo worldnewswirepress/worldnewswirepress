@@ -68,5 +68,19 @@
   "license": "CC BY-SA 3.0",
   "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
   "caption": "Downtown Miami skyline at night, 2010"
+ },
+ "img/epik-sydney-photo-web.jpg": {
+  "credit": "Simon_sees from Australia, CC BY 2.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Olympic_Boulevard,_Sydney_Olympic_Park_(5715511178).jpg",
+  "license": "CC BY 2.0",
+  "license_url": "https://creativecommons.org/licenses/by/2.0/",
+  "caption": "Olympic Boulevard, Sydney Olympic Park, at dusk"
+ },
+ "img/epik-sydney-photo-card.jpg": {
+  "credit": "Simon_sees from Australia, CC BY 2.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Olympic_Boulevard,_Sydney_Olympic_Park_(5715511178).jpg",
+  "license": "CC BY 2.0",
+  "license_url": "https://creativecommons.org/licenses/by/2.0/",
+  "caption": "Olympic Boulevard, Sydney Olympic Park, at dusk"
  }
 }
