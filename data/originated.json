@@ -2,6 +2,26 @@
  "_note": "Our own stories. wire.py reads this list. A story appears on the site ONLY if signed_off_by is filled in and its embargo time (UTC, or null) has passed. kind: story | release. sponsored: true puts a SPONSORED label on every card and in the RSS title. lead: true makes it the homepage lead. Every image needs photo_credit, and its license is recorded in data/image-credits.json.",
  "articles": [
   {
+   "url": "louisiana-runoffs-final-house-balance-260-175.html",
+   "kind": "story",
+   "section": "americas",
+   "tag": "Americas",
+   "lead": false,
+   "title": "Republicans Win Louisiana’s Last Two Runoffs, Locking In a 260-175 Democratic House",
+   "dek": "The final races of the 2026 midterms went to Gabe Firment and Blake Miguez. Their wins settle the size of the biggest House majority for any party since 1990: 85 seats.",
+   "image": "img/wnp-house-balance-photo-web.jpg",
+   "image_alt": "The west front of the United States Capitol in Washington",
+   "photo_credit": "Photo: Architect of the Capitol, public domain, via Wikimedia Commons",
+   "social_image": "img/wnp-house-balance-photo-card.jpg",
+   "date": "2026-12-13",
+   "published": "2026-12-13T23:50:00+00:00",
+   "byline": "By the World Desk, World Newswire Press",
+   "byline_short": "World Desk",
+   "signed_off_by": "Terry Bryant (Breaking News Desk standing sign-off)",
+   "embargo": null,
+   "sponsored": false
+  },
+  {
    "url": "iran-says-three-tankers-hit-mines-strait-of-hormuz.html",
    "kind": "story",
    "section": "middle-east",
