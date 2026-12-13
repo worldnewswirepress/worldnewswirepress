@@ -2,6 +2,14 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://worldnewswirepress.com/iran-says-three-tankers-hit-mines-strait-of-hormuz.html</loc>
+    <news:news>
+      <news:publication><news:name>World Newswire Press</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-13T20:30:00+00:00</news:publication_date>
+      <news:title>Iran Says Three Oil Tankers Hit Mines and Caught Fire in the Strait of Hormuz, Despite U.S. Air Escort</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://worldnewswirepress.com/belgium-government-collapses-de-wever-resigns-budget.html</loc>
     <news:news>
       <news:publication><news:name>World Newswire Press</news:name><news:language>en</news:language></news:publication>
