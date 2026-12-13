@@ -2,6 +2,24 @@
  "_note": "Last good wire items, so a run where every feed fails does not blank the site. Rewritten by wire.py every run.",
  "items": [
   {
+   "title": "CSIRO reveals tick-induced meat allergy hotspots",
+   "link": "https://www.abc.net.au/news/2026-12-14/csiro-tick-induced-mammalian-meat-allergy-hotspots-qld-nsw/107487486",
+   "published": "2026-12-13T19:55:27+00:00",
+   "image": "https://live-production.wcms.abc-cdn.net.au/aae644bc709080561e4cfcd3605675cf?impolicy=wcms_crop_resize&cropH=2813&cropW=5000&xPos=0&yPos=243&width=862&height=485",
+   "source": "ABC News (Australia)",
+   "section": "asia-pacific",
+   "summary": "Research has flagged parts of NSW and Queensland as hotspots for mammalian meat allergy, which causes severe or potentially life-threatening reactions to meat products."
+  },
+  {
+   "title": "Israel to return ambassador to Spain as Eisenkot government seeks to mend ties",
+   "link": "https://www.euronews.com/2026/12/13/israel-to-return-ambassador-to-spain-as-eisenkot-government-seeks-to-mend-ties",
+   "published": "2026-12-13T19:54:07+00:00",
+   "image": "",
+   "source": "Euronews",
+   "section": "europe",
+   "summary": "The new government of Gadi Eisenkot announces the return of the Israeli ambassador to Madrid and the reopening of its embassy in Dublin after years of tensions over the war in Gaza."
+  },
+  {
    "title": "Sweltering days ahead for Queensland as heatwave conditions continue",
    "link": "https://www.abc.net.au/news/2026-12-14/queensland-heatwave-conditions-continue-until-wednesday/107493886",
    "published": "2026-12-13T19:48:45+00:00",
@@ -38,6 +56,15 @@
    "summary": "Events will be held in Sydney to commemorate the people who were killed in last year\u2019s massacre. Follow updates Minns says Bondi attack took a \u2018heavy toll\u2019 on the city and anniversary is time to step behind Jewish community The NSW premier, Chris Minns, said the Bondi attack took a \u201cheavy toll\u201d on everyone who lives\u2026"
   },
   {
+   "title": "Egypt releases two of six detained Matsadaash journalists",
+   "link": "https://www.aljazeera.com/news/2026/12/13/egypt-releases-two-of-six-detained-matsadaash-journalists?traffic_source=rss",
+   "published": "2026-12-13T19:45:27+00:00",
+   "image": "",
+   "source": "Al Jazeera",
+   "section": "middle-east",
+   "summary": "The trial for the six journalists was postponed to December 27, as they face maximum sentences of life imprisonment."
+  },
+  {
    "title": "As inflation hits, country towns urge tourists to keep visiting",
    "link": "https://www.abc.net.au/news/2026-12-14/financial-pressures-behind-tourism-decline/107480054",
    "published": "2026-12-13T19:39:04+00:00",
@@ -45,6 +72,15 @@
    "source": "ABC News (Australia)",
    "section": "asia-pacific",
    "summary": "Operators in the regions rely on summer tourism, but financial strain is leading some customers to cut their holidays short."
+  },
+  {
+   "title": "Prva Iskra explosives factory blast: What drives Serbia\u2019s arms trade?",
+   "link": "https://www.aljazeera.com/news/2026/12/13/prva-iskra-explosives-factory-blast-what-drives-serbias-arms-trade?traffic_source=rss",
+   "published": "2026-12-13T19:38:50+00:00",
+   "image": "",
+   "source": "Al Jazeera",
+   "section": "europe",
+   "summary": "At least 13 died in blasts at a plant near Belgrade. Here is what we know, and why Serbia makes so many weapons."
   },
   {
    "title": "Claude users\u2019 biggest request is AI safety",
@@ -452,7 +488,7 @@
    "summary": "Several Cardinals-elect express their gratitude to Pope Leo XIV for their appointment and pledge to serve the Pope and the Church with fidelity and dedication. Read all"
   },
   {
-   "title": "Live: Australia marks one-year anniversary of Bondi Beach terror attack",
+   "title": "Live: Australia marks one year since Bondi Beach terror attack",
    "link": "https://www.abc.net.au/news/2026-12-14/bondi-beach-anniversary-one-year-live-coverage/107495084",
    "published": "2026-12-13T17:56:29+00:00",
    "image": "https://live-production.wcms.abc-cdn.net.au/11521d73bc54160515f976b36e3ef8a1?impolicy=wcms_crop_resize&cropH=2813&cropW=5000&xPos=0&yPos=521&width=862&height=485",
