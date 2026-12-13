@@ -2,6 +2,26 @@
  "_note": "Our own stories. wire.py reads this list. A story appears on the site ONLY if signed_off_by is filled in and its embargo time (UTC, or null) has passed. kind: story | release. sponsored: true puts a SPONSORED label on every card and in the RSS title. lead: true makes it the homepage lead. Every image needs photo_credit, and its license is recorded in data/image-credits.json.",
  "articles": [
   {
+   "url": "belgium-government-collapses-de-wever-resigns-budget.html",
+   "kind": "story",
+   "section": "europe",
+   "tag": "Europe",
+   "lead": false,
+   "title": "Belgium’s Government Collapses as King Philippe Accepts Bart De Wever’s Resignation in a €10 Billion Budget Fight",
+   "dek": "The five-party coalition could not agree on how to cut the deficit. The king has asked it to stay on as a caretaker, and nobody yet knows whether Belgians will vote again.",
+   "image": "img/wnp-belgium-dewever-photo-web.jpg",
+   "image_alt": "Bart De Wever shaking hands with Ursula von der Leyen in front of Belgian and EU flags",
+   "photo_credit": "Photo: Dati Bendo, CC BY 4.0, via Wikimedia Commons",
+   "social_image": "img/wnp-belgium-dewever-photo-card.jpg",
+   "date": "2026-12-13",
+   "published": "2026-12-13T14:00:00+00:00",
+   "byline": "By the World Desk, World Newswire Press",
+   "byline_short": "World Desk",
+   "signed_off_by": "Terry Bryant (Breaking News Desk standing sign-off)",
+   "embargo": null,
+   "sponsored": false
+  },
+  {
    "url": "g20-miami-doral-trump-xi-dinner-south-africa-excluded.html",
    "kind": "story",
    "section": "americas",

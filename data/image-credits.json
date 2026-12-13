@@ -82,5 +82,19 @@
   "license": "CC BY 2.0",
   "license_url": "https://creativecommons.org/licenses/by/2.0/",
   "caption": "Olympic Boulevard, Sydney Olympic Park, at dusk"
+ },
+ "img/wnp-belgium-dewever-photo-web.jpg": {
+  "credit": "Dati Bendo, CC BY 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Visit_of_Bart_De_Wever,_Belgian_Prime_Minister,_to_the_European_Commission.jpg",
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "caption": "Bart De Wever and Ursula von der Leyen at the European Commission"
+ },
+ "img/wnp-belgium-dewever-photo-card.jpg": {
+  "credit": "Dati Bendo, CC BY 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Visit_of_Bart_De_Wever,_Belgian_Prime_Minister,_to_the_European_Commission.jpg",
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "caption": "Bart De Wever and Ursula von der Leyen at the European Commission"
  }
 }
