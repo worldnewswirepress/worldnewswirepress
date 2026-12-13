@@ -2,6 +2,14 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://worldnewswirepress.com/epik-festival-sydney-olympic-park-two-dead-three-critical.html</loc>
+    <news:news>
+      <news:publication><news:name>World Newswire Press</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-13T04:30:00+00:00</news:publication_date>
+      <news:title>Two Men Die and Three Young People Are Fighting for Their Lives After Sydney’s Epik Dance Festival</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://worldnewswirepress.com/g20-miami-doral-trump-xi-dinner-south-africa-excluded.html</loc>
     <news:news>
       <news:publication><news:name>World Newswire Press</news:name><news:language>en</news:language></news:publication>
