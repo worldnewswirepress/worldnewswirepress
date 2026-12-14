@@ -2,6 +2,14 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://worldnewswirepress.com/warren-buffett-will-berkshire-employees-100000-children-20-million-charity.html</loc>
+    <news:news>
+      <news:publication><news:name>World Newswire Press</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-14T23:50:00+00:00</news:publication_date>
+      <news:title>Warren Buffett’s Will Leaves $100,000 to Every Longtime Worker at His Omaha Headquarters and $20 Million to Each of His Children</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://worldnewswirepress.com/putin-g20-video-speech-denies-invasion-burnham-end-this-war.html</loc>
     <news:news>
       <news:publication><news:name>World Newswire Press</news:name><news:language>en</news:language></news:publication>
