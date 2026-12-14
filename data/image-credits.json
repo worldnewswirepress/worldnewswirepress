@@ -110,5 +110,19 @@
   "license": "Public domain (U.S. government work)",
   "license_url": "https://commons.wikimedia.org/wiki/File:USS_Stout_Strait_of_Hormuz_May_2020.jpg",
   "caption": "USS Stout in the Strait of Hormuz, May 2020"
+ },
+ "img/wnp-gansu-quake-photo-web.jpg": {
+  "credit": "Zicheng zic, CC BY 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:%E7%99%BD%E9%93%B6%E5%B8%82%E5%B9%B3%E5%B7%9D%E5%8C%BA.jpg",
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "caption": "Pingchuan District, Baiyin, Gansu province, China"
+ },
+ "img/wnp-gansu-quake-photo-card.jpg": {
+  "credit": "Zicheng zic, CC BY 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:%E7%99%BD%E9%93%B6%E5%B8%82%E5%B9%B3%E5%B7%9D%E5%8C%BA.jpg",
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "caption": "Pingchuan District, Baiyin, Gansu province, China"
  }
 }

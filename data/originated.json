@@ -2,6 +2,26 @@
  "_note": "Our own stories. wire.py reads this list. A story appears on the site ONLY if signed_off_by is filled in and its embargo time (UTC, or null) has passed. kind: story | release. sponsored: true puts a SPONSORED label on every card and in the RSS title. lead: true makes it the homepage lead. Every image needs photo_credit, and its license is recorded in data/image-credits.json.",
  "articles": [
   {
+   "url": "china-gansu-earthquake-huining-at-least-39-dead.html",
+   "kind": "story",
+   "section": "asia-pacific",
+   "tag": "Asia-Pacific",
+   "lead": false,
+   "title": "Earthquake Flattens Homes in China’s Gansu Province, Killing at Least 39 as Rescuers Search the Snow-Covered Rubble",
+   "dek": "The 5.8-magnitude quake hit Huining County before dawn on Monday. Dozens of people are feared trapped, and President Xi, at the G20 in Miami, ordered an all-out rescue.",
+   "image": "img/wnp-gansu-quake-photo-web.jpg",
+   "image_alt": "Apartment blocks and low brick houses in Pingchuan District of Baiyin, Gansu, with dry hills behind",
+   "photo_credit": "Photo: Zicheng zic, CC BY 4.0, via Wikimedia Commons",
+   "social_image": "img/wnp-gansu-quake-photo-card.jpg",
+   "date": "2026-12-14",
+   "published": "2026-12-14T03:51:00+00:00",
+   "byline": "By the World Desk, World Newswire Press",
+   "byline_short": "World Desk",
+   "signed_off_by": "Terry Bryant (Breaking News Desk standing sign-off)",
+   "embargo": null,
+   "sponsored": false
+  },
+  {
    "url": "louisiana-runoffs-final-house-balance-260-175.html",
    "kind": "story",
    "section": "americas",
