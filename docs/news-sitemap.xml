@@ -2,6 +2,14 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://worldnewswirepress.com/iran-claims-drone-strike-kuwait-ali-al-salem-air-base.html</loc>
+    <news:news>
+      <news:publication><news:name>World Newswire Press</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-14T13:54:00+00:00</news:publication_date>
+      <news:title>Iran Says It Struck a U.S. Drone Hub at Kuwait’s Ali Al Salem Air Base, Its First Attack on Kuwait in Weeks</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://worldnewswirepress.com/china-gansu-earthquake-huining-at-least-39-dead.html</loc>
     <news:news>
       <news:publication><news:name>World Newswire Press</news:name><news:language>en</news:language></news:publication>
