@@ -2,6 +2,26 @@
  "_note": "Our own stories. wire.py reads this list. A story appears on the site ONLY if signed_off_by is filled in and its embargo time (UTC, or null) has passed. kind: story | release. sponsored: true puts a SPONSORED label on every card and in the RSS title. lead: true makes it the homepage lead. Every image needs photo_credit, and its license is recorded in data/image-credits.json.",
  "articles": [
   {
+   "url": "putin-g20-video-speech-denies-invasion-burnham-end-this-war.html",
+   "kind": "story",
+   "section": "americas",
+   "tag": "Americas",
+   "lead": false,
+   "title": "Putin Tells the G20 Russia Did Not ‘Invade’ Ukraine as Britain’s Burnham Answers: ‘End This War Now’",
+   "dek": "Speaking by video from his Valdai residence to Trump’s summit at Doral, Putin called the nearly five-year war a matter of ‘self-determination’ and attacked Western sanctions. Britain’s prime minister had vowed to stay in the room and call him out.",
+   "image": "img/wnp-g20-putin-video-photo-web.jpg",
+   "image_alt": "The clubhouse of the Doral golf resort near Miami, with a fountain and flower beds in front",
+   "photo_credit": "Photo: Andreas Sandberg, CC BY-SA 3.0, via Wikimedia Commons",
+   "social_image": "img/wnp-g20-putin-video-photo-card.jpg",
+   "date": "2026-12-14",
+   "published": "2026-12-14T19:55:00+00:00",
+   "byline": "By the World Desk, World Newswire Press",
+   "byline_short": "World Desk",
+   "signed_off_by": "Terry Bryant (Breaking News Desk standing sign-off)",
+   "embargo": null,
+   "sponsored": false
+  },
+  {
    "url": "iran-claims-drone-strike-kuwait-ali-al-salem-air-base.html",
    "kind": "story",
    "section": "middle-east",
