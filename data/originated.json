@@ -2,6 +2,26 @@
  "_note": "Our own stories. wire.py reads this list. A story appears on the site ONLY if signed_off_by is filled in and its embargo time (UTC, or null) has passed. kind: story | release. sponsored: true puts a SPONSORED label on every card and in the RSS title. lead: true makes it the homepage lead. Every image needs photo_credit, and its license is recorded in data/image-credits.json.",
  "articles": [
   {
+   "url": "iran-claims-drone-strike-kuwait-ali-al-salem-air-base.html",
+   "kind": "story",
+   "section": "middle-east",
+   "tag": "Middle East",
+   "lead": false,
+   "title": "Iran Says It Struck a U.S. Drone Hub at Kuwait’s Ali Al Salem Air Base, Its First Attack on Kuwait in Weeks",
+   "dek": "Kuwait’s air defences fired on “hostile” drones before dawn on Monday. Tehran called it payback for a failed strike on Hengam Island, and Kuwait called the attack criminal. Washington has not commented.",
+   "image": "img/wnp-kuwait-ali-al-salem-photo-web.jpg",
+   "image_alt": "A ground crew member marshals a U.S. Marine Corps transport plane on the flightline at Ali Al Salem Air Base",
+   "photo_credit": "Photo: Staff Sgt. James R. Richardson, U.S. Marine Corps, public domain, via Wikimedia Commons",
+   "social_image": "img/wnp-kuwait-ali-al-salem-photo-card.jpg",
+   "date": "2026-12-14",
+   "published": "2026-12-14T13:54:00+00:00",
+   "byline": "By the World Desk, World Newswire Press",
+   "byline_short": "World Desk",
+   "signed_off_by": "Terry Bryant (Breaking News Desk standing sign-off)",
+   "embargo": null,
+   "sponsored": false
+  },
+  {
    "url": "dj-matari-make-the-night-move-world-release-en.html",
    "kind": "release",
    "section": "entertainment",

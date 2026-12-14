@@ -130,5 +130,19 @@
   "source": "Client-supplied cover art",
   "license": "Supplied for editorial use with credit",
   "caption": "Make the Night Move cover art, King of the City"
+ },
+ "img/wnp-kuwait-ali-al-salem-photo-web.jpg": {
+  "credit": "Staff Sgt. James R. Richardson, U.S. Marine Corps, public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:USMC-110403-M-EF299-216.jpg",
+  "license": "Public domain (U.S. government work)",
+  "license_url": "https://commons.wikimedia.org/wiki/File:USMC-110403-M-EF299-216.jpg",
+  "caption": "U.S. Marine Corps transport plane at Ali Al Salem Air Base, Kuwait, April 2011"
+ },
+ "img/wnp-kuwait-ali-al-salem-photo-card.jpg": {
+  "credit": "Staff Sgt. James R. Richardson, U.S. Marine Corps, public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:USMC-110403-M-EF299-216.jpg",
+  "license": "Public domain (U.S. government work)",
+  "license_url": "https://commons.wikimedia.org/wiki/File:USMC-110403-M-EF299-216.jpg",
+  "caption": "U.S. Marine Corps transport plane at Ali Al Salem Air Base, Kuwait, April 2011"
  }
 }
