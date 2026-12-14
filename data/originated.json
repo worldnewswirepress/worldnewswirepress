@@ -2,6 +2,26 @@
  "_note": "Our own stories. wire.py reads this list. A story appears on the site ONLY if signed_off_by is filled in and its embargo time (UTC, or null) has passed. kind: story | release. sponsored: true puts a SPONSORED label on every card and in the RSS title. lead: true makes it the homepage lead. Every image needs photo_credit, and its license is recorded in data/image-credits.json.",
  "articles": [
   {
+   "url": "warren-buffett-will-berkshire-employees-100000-children-20-million-charity.html",
+   "kind": "story",
+   "section": "business",
+   "tag": "Business",
+   "lead": false,
+   "title": "Warren Buffett’s Will Leaves $100,000 to Every Longtime Worker at His Omaha Headquarters and $20 Million to Each of His Children",
+   "dek": "His wife gets $100 million and the family home, but nearly all of a Berkshire fortune worth about $160 billion must go to charity by 2034. Should more billionaires do the same?",
+   "image": "img/wnp-buffett-will-photo-web.jpg",
+   "image_alt": "Warren Buffett in glasses, a dark suit and patterned tie, smiling and looking to the side",
+   "photo_credit": "Photo: Mark Hirschey, CC BY-SA 2.0, via Wikimedia Commons",
+   "social_image": "img/wnp-buffett-will-photo-card.jpg",
+   "date": "2026-12-14",
+   "published": "2026-12-14T23:50:00+00:00",
+   "byline": "By the World Desk, World Newswire Press",
+   "byline_short": "World Desk",
+   "signed_off_by": "Terry Bryant (Breaking News Desk standing sign-off)",
+   "embargo": null,
+   "sponsored": false
+  },
+  {
    "url": "putin-g20-video-speech-denies-invasion-burnham-end-this-war.html",
    "kind": "story",
    "section": "americas",
