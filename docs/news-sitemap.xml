@@ -2,6 +2,14 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://worldnewswirepress.com/trump-g20-russia-ukraine-christmas-ceasefire-december-24-26.html</loc>
+    <news:news>
+      <news:publication><news:name>World Newswire Press</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-15T03:50:00+00:00</news:publication_date>
+      <news:title>Trump Tells the G20 Russia and Ukraine Will Hold a ‘Complete Ceasefire’ for Christmas, Dec. 24 to 26</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://worldnewswirepress.com/warren-buffett-will-berkshire-employees-100000-children-20-million-charity.html</loc>
     <news:news>
       <news:publication><news:name>World Newswire Press</news:name><news:language>en</news:language></news:publication>
