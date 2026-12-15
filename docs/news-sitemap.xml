@@ -73,12 +73,4 @@
       <news:title>Iran Says Three Oil Tankers Hit Mines and Caught Fire in the Strait of Hormuz, Despite U.S. Air Escort</news:title>
     </news:news>
   </url>
-  <url>
-    <loc>https://worldnewswirepress.com/belgium-government-collapses-de-wever-resigns-budget.html</loc>
-    <news:news>
-      <news:publication><news:name>World Newswire Press</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-13T14:00:00+00:00</news:publication_date>
-      <news:title>Belgium’s Government Collapses as King Philippe Accepts Bart De Wever’s Resignation in a €10 Billion Budget Fight</news:title>
-    </news:news>
-  </url>
 </urlset>
