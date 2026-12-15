@@ -2,21 +2,21 @@
 
 Rewritten by wire.py on every run. Plain English: which feeds answered on the latest run, which were dropped and why, and which of our stories are being held.
 
-Latest run: 2026-12-14 23:54 UTC. Feeds answering: 39 of 40. Wire items on the site: 2070.
+Latest run: 2026-12-15 02:57 UTC. Feeds answering: 39 of 40. Wire items on the site: 2102.
 
-Story pages (trial, STORY_PAGES = True): 171 live in docs/s/ (171 written or updated this run, 31 removed because their headline left the wire).
+Story pages (trial, STORY_PAGES = True): 198 live in docs/s/ (198 written or updated this run, 77 removed because their headline left the wire).
 
 | Feed | Section | Result | Items | With photo |
 |---|---|---|---|---|
-| BBC News: World | world | ok | 26 | 26 |
-| BBC News: US & Canada | americas | ok | 26 | 26 |
+| BBC News: World | world | ok | 27 | 27 |
+| BBC News: US & Canada | americas | ok | 27 | 27 |
 | BBC News: Latin America | americas | ok | 17 | 17 |
 | BBC News: Europe | europe | ok | 33 | 33 |
 | BBC News: Africa | africa | ok | 32 | 32 |
 | BBC News: Middle East | middle-east | ok | 27 | 27 |
 | BBC News: Asia | asia-pacific | ok | 17 | 17 |
-| BBC News: Business | business | ok | 54 | 54 |
-| BBC News: Entertainment & Arts | entertainment | ok | 21 | 21 |
+| BBC News: Business | business | ok | 55 | 55 |
+| BBC News: Entertainment & Arts | entertainment | ok | 23 | 23 |
 | Al Jazeera | world | ok | 25 | 0 |
 | The Guardian: World | world | ok | 45 | 45 |
 | The Guardian: Americas | americas | ok | 20 | 20 |
@@ -36,11 +36,11 @@ Story pages (trial, STORY_PAGES = True): 171 live in docs/s/ (171 written or upd
 | South China Morning Post: World | world | ok | 50 | 50 |
 | South China Morning Post: Asia | asia-pacific | ok | 50 | 50 |
 | The Times of India: World | world | ok | 20 | 20 |
-| The Times of India: Top Stories | asia-pacific | ok | 43 | 0 |
+| The Times of India: Top Stories | asia-pacific | ok | 41 | 0 |
 | The Japan Times | asia-pacific | ok | 30 | 30 |
 | CNBC: World Markets | business | ok | 30 | 0 |
 | Variety | entertainment | ok | 10 | 10 |
-| Deadline | entertainment | ok | 12 | 11 |
+| Deadline | entertainment | ok | 12 | 12 |
 | Religion News Service | faith-culture | ok | 10 | 2 |
 | Christianity Today | faith-culture | ok | 10 | 0 |
 | Vatican News | faith-culture | ok | 50 | 50 |
