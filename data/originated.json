@@ -2,6 +2,26 @@
  "_note": "Our own stories. wire.py reads this list. A story appears on the site ONLY if signed_off_by is filled in and its embargo time (UTC, or null) has passed. kind: story | release. sponsored: true puts a SPONSORED label on every card and in the RSS title. lead: true makes it the homepage lead. Every image needs photo_credit, and its license is recorded in data/image-credits.json.",
  "articles": [
   {
+   "url": "qatar-lng-tanker-al-kharsaah-hit-strait-of-hormuz.html",
+   "kind": "story",
+   "section": "middle-east",
+   "tag": "Middle East",
+   "lead": false,
+   "title": "Qatari Gas Tanker Al Kharsaah Hit in the Strait of Hormuz as Iran Claims Tankers Struck Its Mines",
+   "dek": "Nakilat says an unidentified object damaged its LNG carrier on Monday, the third Qatari ship hit since October. The crew is safe, and nobody yet knows what struck it.",
+   "image": "img/wnp-hormuz-lng-photo-web.jpg",
+   "image_alt": "A QatarGas LNG carrier with a red hull at sea",
+   "photo_credit": "Photo: devopstom, CC BY-SA 2.0, via Wikimedia Commons",
+   "social_image": "img/wnp-hormuz-lng-photo-card.jpg",
+   "date": "2026-12-15",
+   "published": "2026-12-15T13:51:00+00:00",
+   "byline": "By the World Desk, World Newswire Press",
+   "byline_short": "World Desk",
+   "signed_off_by": "Terry Bryant (Breaking News Desk standing sign-off)",
+   "embargo": null,
+   "sponsored": false
+  },
+  {
    "url": "freda-payne-palm-springs-follies-tribute.html",
    "kind": "story",
    "section": "entertainment",
