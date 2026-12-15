@@ -2,6 +2,26 @@
  "_note": "Our own stories. wire.py reads this list. A story appears on the site ONLY if signed_off_by is filled in and its embargo time (UTC, or null) has passed. kind: story | release. sponsored: true puts a SPONSORED label on every card and in the RSS title. lead: true makes it the homepage lead. Every image needs photo_credit, and its license is recorded in data/image-credits.json.",
  "articles": [
   {
+   "url": "russia-ukraine-largest-prisoner-swap-3404-first-500-home.html",
+   "kind": "story",
+   "section": "europe",
+   "tag": "Europe",
+   "lead": false,
+   "title": "Russia and Ukraine Begin the Biggest Prisoner Swap of the War: 500 Ukrainians Come Home, With 3,404 Captives to Be Freed in All",
+   "dek": "The first planes landed in Belarus on Tuesday under a deal brokered by the United States and the UAE. Some of the freed soldiers had been held since 2022. More stages are due within days.",
+   "image": "img/wnp-pow-swap-photo-web.jpg",
+   "image_alt": "A freed Ukrainian prisoner of war hugs a soldier beside a bus",
+   "photo_credit": "Photo: Office of the President of Ukraine, CC0, via Wikimedia Commons (file photo, May 2025)",
+   "social_image": "img/wnp-pow-swap-photo-card.jpg",
+   "date": "2026-12-15",
+   "published": "2026-12-15T19:48:00+00:00",
+   "byline": "By the World Desk, World Newswire Press",
+   "byline_short": "World Desk",
+   "signed_off_by": "Terry Bryant (Breaking News Desk standing sign-off)",
+   "embargo": null,
+   "sponsored": false
+  },
+  {
    "url": "qatar-lng-tanker-al-kharsaah-hit-strait-of-hormuz.html",
    "kind": "story",
    "section": "middle-east",
