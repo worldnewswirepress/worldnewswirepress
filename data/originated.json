@@ -2,6 +2,26 @@
  "_note": "Our own stories. wire.py reads this list. A story appears on the site ONLY if signed_off_by is filled in and its embargo time (UTC, or null) has passed. kind: story | release. sponsored: true puts a SPONSORED label on every card and in the RSS title. lead: true makes it the homepage lead. Every image needs photo_credit, and its license is recorded in data/image-credits.json.",
  "articles": [
   {
+   "url": "freda-payne-palm-springs-follies-tribute.html",
+   "kind": "story",
+   "section": "entertainment",
+   "tag": "Entertainment",
+   "lead": false,
+   "title": "Soul Icon Freda Payne Shines at Palm Springs Tribute to the Legendary Follies",
+   "dek": "The ‘Band of Gold’ singer, whose career has taken her from Detroit to stages across Europe and Australia, joined a star-studded celebration of the Fabulous Palm Springs Follies.",
+   "image": "img/freda-payne-palm-springs-web.jpg",
+   "image_alt": "Freda Payne in a gold beaded gown backstage at the Plaza Theatre",
+   "photo_credit": "Photo: World Newswire Press",
+   "social_image": "img/freda-payne-palm-springs-card.jpg",
+   "date": "2026-12-14",
+   "published": "2026-12-14T23:00:00Z",
+   "byline": "By the World Desk, World Newswire Press",
+   "byline_short": "World Desk",
+   "signed_off_by": "Terry",
+   "embargo": null,
+   "sponsored": false
+  },
+  {
    "url": "warren-buffett-will-berkshire-employees-100000-children-20-million-charity.html",
    "kind": "story",
    "section": "business",
