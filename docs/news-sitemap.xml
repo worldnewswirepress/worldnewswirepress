@@ -2,6 +2,14 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://worldnewswirepress.com/colombia-expels-cuban-ambassador-cuts-ties-cuba-nicaragua.html</loc>
+    <news:news>
+      <news:publication><news:name>World Newswire Press</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-15T23:50:00+00:00</news:publication_date>
+      <news:title>Colombia Throws Out Cuba’s Ambassador Hours Early as It Cuts Ties With Havana and Managua</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://worldnewswirepress.com/russia-ukraine-largest-prisoner-swap-3404-first-500-home.html</loc>
     <news:news>
       <news:publication><news:name>World Newswire Press</news:name><news:language>en</news:language></news:publication>
@@ -63,14 +71,6 @@
       <news:publication><news:name>World Newswire Press</news:name><news:language>en</news:language></news:publication>
       <news:publication_date>2026-12-14T03:51:00+00:00</news:publication_date>
       <news:title>Earthquake Flattens Homes in China’s Gansu Province, Killing at Least 39 as Rescuers Search the Snow-Covered Rubble</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://worldnewswirepress.com/louisiana-runoffs-final-house-balance-260-175.html</loc>
-    <news:news>
-      <news:publication><news:name>World Newswire Press</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-13T23:50:00+00:00</news:publication_date>
-      <news:title>Republicans Win Louisiana’s Last Two Runoffs, Locking In a 260-175 Democratic House</news:title>
     </news:news>
   </url>
 </urlset>
