@@ -10,6 +10,14 @@
     </news:news>
   </url>
   <url>
+    <loc>https://worldnewswirepress.com/freda-payne-palm-springs-follies-tribute.html</loc>
+    <news:news>
+      <news:publication><news:name>World Newswire Press</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-14T23:00:00+00:00</news:publication_date>
+      <news:title>Soul Icon Freda Payne Shines at Palm Springs Tribute to the Legendary Follies</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://worldnewswirepress.com/putin-g20-video-speech-denies-invasion-burnham-end-this-war.html</loc>
     <news:news>
       <news:publication><news:name>World Newswire Press</news:name><news:language>en</news:language></news:publication>
@@ -63,14 +71,6 @@
       <news:publication><news:name>World Newswire Press</news:name><news:language>en</news:language></news:publication>
       <news:publication_date>2026-12-13T04:30:00+00:00</news:publication_date>
       <news:title>Two Men Die and Three Young People Are Fighting for Their Lives After Sydney’s Epik Dance Festival</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://worldnewswirepress.com/g20-miami-doral-trump-xi-dinner-south-africa-excluded.html</loc>
-    <news:news>
-      <news:publication><news:name>World Newswire Press</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-12T23:59:00+00:00</news:publication_date>
-      <news:title>Trump Will Host Xi for Dinner as G20 Leaders Gather at His Miami Resort, With South Africa Shut Out</news:title>
     </news:news>
   </url>
 </urlset>
