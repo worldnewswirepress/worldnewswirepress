@@ -2,6 +2,14 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://worldnewswirepress.com/qatar-lng-tanker-al-kharsaah-hit-strait-of-hormuz.html</loc>
+    <news:news>
+      <news:publication><news:name>World Newswire Press</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-15T13:51:00+00:00</news:publication_date>
+      <news:title>Qatari Gas Tanker Al Kharsaah Hit in the Strait of Hormuz as Iran Claims Tankers Struck Its Mines</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://worldnewswirepress.com/trump-g20-russia-ukraine-christmas-ceasefire-december-24-26.html</loc>
     <news:news>
       <news:publication><news:name>World Newswire Press</news:name><news:language>en</news:language></news:publication>
