@@ -2,6 +2,26 @@
  "_note": "Our own stories. wire.py reads this list. A story appears on the site ONLY if signed_off_by is filled in and its embargo time (UTC, or null) has passed. kind: story | release. sponsored: true puts a SPONSORED label on every card and in the RSS title. lead: true makes it the homepage lead. Every image needs photo_credit, and its license is recorded in data/image-credits.json.",
  "articles": [
   {
+   "url": "colombia-expels-cuban-ambassador-cuts-ties-cuba-nicaragua.html",
+   "kind": "story",
+   "section": "americas",
+   "tag": "Americas",
+   "lead": false,
+   "title": "Colombia Throws Out Cuba’s Ambassador Hours Early as It Cuts Ties With Havana and Managua",
+   "dek": "President Abelardo de la Espriella moved up the deadline after a defiant ‘fatherland or death’ post. Cuba calls the break ‘unjustified and hostile.’ Nicaragua has not responded.",
+   "image": "img/wnp-colombia-cuba-photo-web.jpg",
+   "image_alt": "Abelardo de la Espriella in a navy suit, fists raised, in front of the Colombian flag",
+   "photo_credit": "Photo: Abelardo de la Espriella, CC0, via Wikimedia Commons (file photo)",
+   "social_image": "img/wnp-colombia-cuba-photo-card.jpg",
+   "date": "2026-12-15",
+   "published": "2026-12-15T23:50:00+00:00",
+   "byline": "By the World Desk, World Newswire Press",
+   "byline_short": "World Desk",
+   "signed_off_by": "Terry Bryant (Breaking News Desk standing sign-off)",
+   "embargo": null,
+   "sponsored": false
+  },
+  {
    "url": "russia-ukraine-largest-prisoner-swap-3404-first-500-home.html",
    "kind": "story",
    "section": "europe",
