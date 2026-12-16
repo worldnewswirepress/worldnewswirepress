@@ -2,6 +2,26 @@
  "_note": "Our own stories. wire.py reads this list. A story appears on the site ONLY if signed_off_by is filled in and its embargo time (UTC, or null) has passed. kind: story | release. sponsored: true puts a SPONSORED label on every card and in the RSS title. lead: true makes it the homepage lead. Every image needs photo_credit, and its license is recorded in data/image-credits.json.",
  "articles": [
   {
+   "url": "grand-jury-refused-to-indict-james-comey-justice-department-waited-days-to-tell-judge.html",
+   "kind": "story",
+   "section": "americas",
+   "tag": "Americas",
+   "lead": false,
+   "title": "A Grand Jury Refused to Indict James Comey, and the Justice Department Waited Days to Tell the Judge",
+   "dek": "Washington jurors turned the case down on Friday. Prosecutors only said so in court on Tuesday, a day after another judge threw out the old leak charge. A magistrate called the delay “extremely troubling.”",
+   "image": "img/wnp-comey-photo-web.jpg",
+   "image_alt": "James Comey smiling in a dark suit and red tie in front of a U.S. flag, in his official FBI portrait",
+   "photo_credit": "Photo: Federal Bureau of Investigation, public domain, via Wikimedia Commons (official FBI portrait)",
+   "social_image": "img/wnp-comey-photo-card.jpg",
+   "date": "2026-12-16",
+   "published": "2026-12-16T14:00:00+00:00",
+   "byline": "By the World Desk, World Newswire Press",
+   "byline_short": "World Desk",
+   "signed_off_by": "Terry Bryant (Breaking News Desk standing sign-off)",
+   "embargo": null,
+   "sponsored": false
+  },
+  {
    "url": "border-patrol-agent-jesus-ochoa-charged-murder-alex-pretti-minneapolis.html",
    "kind": "story",
    "section": "americas",
