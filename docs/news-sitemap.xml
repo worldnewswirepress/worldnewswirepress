@@ -2,6 +2,14 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://worldnewswirepress.com/grand-jury-refused-to-indict-james-comey-justice-department-waited-days-to-tell-judge.html</loc>
+    <news:news>
+      <news:publication><news:name>World Newswire Press</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-16T14:00:00+00:00</news:publication_date>
+      <news:title>A Grand Jury Refused to Indict James Comey, and the Justice Department Waited Days to Tell the Judge</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://worldnewswirepress.com/border-patrol-agent-jesus-ochoa-charged-murder-alex-pretti-minneapolis.html</loc>
     <news:news>
       <news:publication><news:name>World Newswire Press</news:name><news:language>en</news:language></news:publication>
