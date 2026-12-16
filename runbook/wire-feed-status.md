@@ -2,20 +2,20 @@
 
 Rewritten by wire.py on every run. Plain English: which feeds answered on the latest run, which were dropped and why, and which of our stories are being held.
 
-Latest run: 2026-12-16 08:04 UTC. Feeds answering: 38 of 40. Wire items on the site: 2583.
+Latest run: 2026-12-16 14:01 UTC. Feeds answering: 39 of 40. Wire items on the site: 2656.
 
-Story pages (trial, STORY_PAGES = True): 191 live in docs/s/ (184 written or updated this run, 142 removed because their headline left the wire).
+Story pages (trial, STORY_PAGES = True): 169 live in docs/s/ (169 written or updated this run, 177 removed because their headline left the wire).
 
 | Feed | Section | Result | Items | With photo |
 |---|---|---|---|---|
-| BBC News: World | world | ok | 31 | 31 |
-| BBC News: US & Canada | americas | ok | 25 | 25 |
+| BBC News: World | world | ok | 29 | 29 |
+| BBC News: US & Canada | americas | ok | 22 | 22 |
 | BBC News: Latin America | americas | ok | 17 | 17 |
-| BBC News: Europe | europe | ok | 25 | 25 |
+| BBC News: Europe | europe | ok | 26 | 26 |
 | BBC News: Africa | africa | ok | 32 | 32 |
-| BBC News: Middle East | middle-east | ok | 28 | 28 |
+| BBC News: Middle East | middle-east | ok | 27 | 27 |
 | BBC News: Asia | asia-pacific | ok | 17 | 17 |
-| BBC News: Business | business | ok | 52 | 52 |
+| BBC News: Business | business | ok | 51 | 51 |
 | BBC News: Entertainment & Arts | entertainment | ok | 21 | 21 |
 | Al Jazeera | world | ok | 25 | 0 |
 | The Guardian: World | world | ok | 45 | 45 |
@@ -23,10 +23,10 @@ Story pages (trial, STORY_PAGES = True): 191 live in docs/s/ (184 written or upd
 | The Guardian: Africa | africa | ok | 20 | 20 |
 | The Guardian: Middle East | middle-east | ok | 20 | 20 |
 | The Guardian: Asia-Pacific | asia-pacific | ok | 20 | 20 |
-| NPR: World | world | ok | 10 | 9 |
+| NPR: World | world | ok | 10 | 8 |
 | DW: Top Stories | world | ok | 21 | 0 |
 | DW: Business | business | ok | 20 | 0 |
-| France 24: World | world | ok | 24 | 22 |
+| France 24: World | world | ok | 24 | 23 |
 | France 24: Africa | africa | ok | 30 | 29 |
 | France 24: Middle East | middle-east | ok | 30 | 30 |
 | CBC News: World | world | dropped (TimeoutError) | 0 | 0 |
@@ -39,14 +39,14 @@ Story pages (trial, STORY_PAGES = True): 191 live in docs/s/ (184 written or upd
 | The Times of India: Top Stories | asia-pacific | ok | 44 | 0 |
 | The Japan Times | asia-pacific | ok | 30 | 30 |
 | CNBC: World Markets | business | ok | 30 | 0 |
-| Variety | entertainment | ok | 10 | 9 |
-| Deadline | entertainment | ok | 12 | 12 |
-| Religion News Service | faith-culture | ok | 10 | 6 |
+| Variety | entertainment | ok | 10 | 10 |
+| Deadline | entertainment | ok | 12 | 11 |
+| Religion News Service | faith-culture | ok | 10 | 5 |
 | Christianity Today | faith-culture | ok | 10 | 0 |
 | Vatican News | faith-culture | ok | 50 | 50 |
 | BBC News: Technology | tech | ok | 21 | 21 |
 | Ars Technica | tech | ok | 20 | 20 |
-| The Register | tech | dropped (HTTP 403) | 0 | 0 |
+| The Register | tech | ok | 50 | 50 |
 | TechCrunch | tech | ok | 20 | 0 |
 
 ## Held stories (not on any page, feed or sitemap)

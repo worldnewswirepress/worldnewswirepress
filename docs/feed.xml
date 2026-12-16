@@ -6,8 +6,20 @@
 <atom:link href="https://worldnewswirepress.com/feed.xml" rel="self" type="application/rss+xml"/>
 <description>Giving the world a voice. World news from every region.</description>
 <language>en</language>
-<lastBuildDate>Wed, 16 Dec 2026 08:04:26 +0000</lastBuildDate>
+<lastBuildDate>Wed, 16 Dec 2026 14:01:19 +0000</lastBuildDate>
 <image><url>https://worldnewswirepress.com/img/logo-512.png</url><title>World Newswire Press</title><link>https://worldnewswirepress.com/</link></image>
+<item>
+<title>A Grand Jury Refused to Indict James Comey, and the Justice Department Waited Days to Tell the Judge</title>
+<link>https://worldnewswirepress.com/grand-jury-refused-to-indict-james-comey-justice-department-waited-days-to-tell-judge.html</link>
+<guid isPermaLink="true">https://worldnewswirepress.com/grand-jury-refused-to-indict-james-comey-justice-department-waited-days-to-tell-judge.html</guid>
+<pubDate>Wed, 16 Dec 2026 14:00:00 +0000</pubDate>
+<dc:creator>By the World Desk, World Newswire Press</dc:creator>
+<category>Americas</category>
+<description>Washington jurors turned the case down on Friday. Prosecutors only said so in court on Tuesday, a day after another judge threw out the old leak charge. A magistrate called the delay “extremely troubling.”</description>
+<media:content url="https://worldnewswirepress.com/img/wnp-comey-photo-web.jpg" medium="image" type="image/jpeg">
+<media:credit>Photo: Federal Bureau of Investigation, public domain, via Wikimedia Commons (official FBI portrait)</media:credit>
+</media:content>
+</item>
 <item>
 <title>Border Patrol Agent Charged With Murder in the Minneapolis Killing of ICU Nurse Alex Pretti, and He Is Not in Custody</title>
 <link>https://worldnewswirepress.com/border-patrol-agent-jesus-ochoa-charged-murder-alex-pretti-minneapolis.html</link>
@@ -354,18 +366,6 @@
 <description>David Alston, 21, was killed outside the Islamic Dawah Center during Friday prayers, and a second person was wounded. An armed member of the mosque community shot the 19-year-old attacker dead.</description>
 <media:content url="https://worldnewswirepress.com/img/milwaukee-mosque-photo-web.jpg" medium="image" type="image/jpeg">
 <media:credit>Photo: Michael Barera, CC BY-SA 4.0, via Wikimedia Commons</media:credit>
-</media:content>
-</item>
-<item>
-<title>好莱坞明星公关泰瑞·布莱恩特推出七卷本系列丛书，聚焦名气、人工智能与产权财富</title>
-<link>https://worldnewswirepress.com/terry-bryant-hollywood-now-series-zh.html</link>
-<guid isPermaLink="true">https://worldnewswirepress.com/terry-bryant-hollywood-now-series-zh.html</guid>
-<pubDate>Sat, 05 Dec 2026 02:40:00 +0000</pubDate>
-<dc:creator>PR STARPOWER Publishing (press release)</dc:creator>
-<category>Asia-Pacific</category>
-<description>六部作品现已在全球上线，可即时下载。作为系列压轴之作的第七部，内容仍处于保密状态。</description>
-<media:content url="https://worldnewswirepress.com/img/books-2026/terry-bryant-six-books.jpg" medium="image" type="image/jpeg">
-<media:credit>Covers: PR STARPOWER Publishing</media:credit>
 </media:content>
 </item>
 </channel>
