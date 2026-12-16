@@ -2,6 +2,26 @@
  "_note": "Our own stories. wire.py reads this list. A story appears on the site ONLY if signed_off_by is filled in and its embargo time (UTC, or null) has passed. kind: story | release. sponsored: true puts a SPONSORED label on every card and in the RSS title. lead: true makes it the homepage lead. Every image needs photo_credit, and its license is recorded in data/image-credits.json.",
  "articles": [
   {
+   "url": "border-patrol-agent-jesus-ochoa-charged-murder-alex-pretti-minneapolis.html",
+   "kind": "story",
+   "section": "americas",
+   "tag": "Americas",
+   "lead": false,
+   "title": "Border Patrol Agent Charged With Murder in the Minneapolis Killing of ICU Nurse Alex Pretti, and He Is Not in Custody",
+   "dek": "Minnesota prosecutors say Jesus Ochoa, 44, fired eight of the 10 shots that killed the VA nurse in January. A nationwide warrant is out, and the Justice Department wants the case moved to federal court.",
+   "image": "img/wnp-pretti-charge-photo-web.jpg",
+   "image_alt": "Masked federal agents in helmets and winter hats fire less-lethal launchers on a smoky Minneapolis street",
+   "photo_credit": "Photo: Chad Davis, CC BY 4.0, via Wikimedia Commons (Nicollet Avenue, Jan. 24, 2026)",
+   "social_image": "img/wnp-pretti-charge-photo-card.jpg",
+   "date": "2026-12-16",
+   "published": "2026-12-16T03:57:00+00:00",
+   "byline": "By the World Desk, World Newswire Press",
+   "byline_short": "World Desk",
+   "signed_off_by": "Terry Bryant (Breaking News Desk standing sign-off)",
+   "embargo": null,
+   "sponsored": false
+  },
+  {
    "url": "colombia-expels-cuban-ambassador-cuts-ties-cuba-nicaragua.html",
    "kind": "story",
    "section": "americas",
