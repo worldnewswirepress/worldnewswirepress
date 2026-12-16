@@ -6,8 +6,20 @@
 <atom:link href="https://worldnewswirepress.com/feed.xml" rel="self" type="application/rss+xml"/>
 <description>Giving the world a voice. World news from every region.</description>
 <language>en</language>
-<lastBuildDate>Wed, 16 Dec 2026 20:08:17 +0000</lastBuildDate>
+<lastBuildDate>Wed, 16 Dec 2026 23:56:08 +0000</lastBuildDate>
 <image><url>https://worldnewswirepress.com/img/logo-512.png</url><title>World Newswire Press</title><link>https://worldnewswirepress.com/</link></image>
+<item>
+<title>Supreme Court Agrees to Hear Trump’s Bid to Wipe Out E. Jean Carroll’s $83.3 Million Defamation Verdict</title>
+<link>https://worldnewswirepress.com/supreme-court-hear-trump-appeal-e-jean-carroll-83-million-defamation-verdict.html</link>
+<guid isPermaLink="true">https://worldnewswirepress.com/supreme-court-hear-trump-appeal-e-jean-carroll-83-million-defamation-verdict.html</guid>
+<pubDate>Wed, 16 Dec 2026 23:56:00 +0000</pubDate>
+<dc:creator>By the World Desk, World Newswire Press</dc:creator>
+<category>Americas</category>
+<description>The justices will decide whether the government can step in as defendant because he spoke as president. Carroll’s separate $5 million win already stands. Should presidents be shielded?</description>
+<media:content url="https://worldnewswirepress.com/img/wnp-carroll-scotus-photo-web.jpg" medium="image" type="image/jpeg">
+<media:credit>Photo: Joe Ravi, CC BY-SA 3.0, via Wikimedia Commons (U.S. Supreme Court building; file photo)</media:credit>
+</media:content>
+</item>
 <item>
 <title>Trump’s Last Day on the Second Epstein Files Bill: Sign It, Veto It, or It Becomes Law at Midnight</title>
 <link>https://worldnewswirepress.com/trump-deadline-epstein-files-transparency-act-ii-sign-veto-midnight.html</link>
@@ -354,18 +366,6 @@
 <description>Community members demand answers from LAPD&#x27;s Topanga Division following repeated reports of alleged protective order violations and concerns over public safety.</description>
 <media:content url="https://worldnewswirepress.com/assets/aaron-horton-woodland-hills-1-2026-12-12.jpg" medium="image" type="image/jpeg">
 <media:credit>Supplied photograph</media:credit>
-</media:content>
-</item>
-<item>
-<title>Blasts Tear Through Serbian Explosives Factory, Killing 11 and Injuring More Than 1,700</title>
-<link>https://worldnewswirepress.com/serbia-baric-explosives-factory-blast-11-dead.html</link>
-<guid isPermaLink="true">https://worldnewswirepress.com/serbia-baric-explosives-factory-blast-11-dead.html</guid>
-<pubDate>Sat, 12 Dec 2026 20:30:00 +0000</pubDate>
-<dc:creator>By the World Desk, World Newswire Press</dc:creator>
-<category>Europe</category>
-<description>A chain of explosions at the state-owned Prva Iskra plant in Barič, southwest of Belgrade, wrecked homes before dawn and emptied a town of 6,000. Serbia has declared three days of mourning, and investigators have not ruled out sabotage.</description>
-<media:content url="https://worldnewswirepress.com/img/serbia-baric-blast-photo-web.jpg" medium="image" type="image/jpeg">
-<media:credit>Photo: Mickey Mystique, CC BY-SA 3.0, via Wikimedia Commons</media:credit>
 </media:content>
 </item>
 </channel>
