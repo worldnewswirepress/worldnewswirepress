@@ -2,13 +2,13 @@
 
 Rewritten by wire.py on every run. Plain English: which feeds answered on the latest run, which were dropped and why, and which of our stories are being held.
 
-Latest run: 2026-12-16 18:57 UTC. Feeds answering: 39 of 40. Wire items on the site: 2746.
+Latest run: 2026-12-16 20:08 UTC. Feeds answering: 39 of 40. Wire items on the site: 2763.
 
-Story pages (trial, STORY_PAGES = True): 173 live in docs/s/ (173 written or updated this run, 151 removed because their headline left the wire).
+Story pages (trial, STORY_PAGES = True): 167 live in docs/s/ (167 written or updated this run, 68 removed because their headline left the wire).
 
 | Feed | Section | Result | Items | With photo |
 |---|---|---|---|---|
-| BBC News: World | world | ok | 26 | 26 |
+| BBC News: World | world | ok | 27 | 27 |
 | BBC News: US & Canada | americas | ok | 25 | 25 |
 | BBC News: Latin America | americas | ok | 17 | 17 |
 | BBC News: Europe | europe | ok | 26 | 26 |
@@ -36,7 +36,7 @@ Story pages (trial, STORY_PAGES = True): 173 live in docs/s/ (173 written or upd
 | South China Morning Post: World | world | ok | 50 | 50 |
 | South China Morning Post: Asia | asia-pacific | ok | 50 | 50 |
 | The Times of India: World | world | ok | 20 | 20 |
-| The Times of India: Top Stories | asia-pacific | ok | 42 | 0 |
+| The Times of India: Top Stories | asia-pacific | ok | 45 | 0 |
 | The Japan Times | asia-pacific | ok | 30 | 30 |
 | CNBC: World Markets | business | ok | 30 | 0 |
 | Variety | entertainment | ok | 10 | 10 |
