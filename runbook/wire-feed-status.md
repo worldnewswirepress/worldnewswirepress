@@ -2,21 +2,21 @@
 
 Rewritten by wire.py on every run. Plain English: which feeds answered on the latest run, which were dropped and why, and which of our stories are being held.
 
-Latest run: 2026-12-17 00:57 UTC. Feeds answering: 39 of 40. Wire items on the site: 2837.
+Latest run: 2026-12-17 03:53 UTC. Feeds answering: 39 of 40. Wire items on the site: 2861.
 
-Story pages (trial, STORY_PAGES = True): 171 live in docs/s/ (127 written or updated this run, 46 removed because their headline left the wire).
+Story pages (trial, STORY_PAGES = True): 194 live in docs/s/ (194 written or updated this run, 87 removed because their headline left the wire).
 
 | Feed | Section | Result | Items | With photo |
 |---|---|---|---|---|
 | BBC News: World | world | ok | 28 | 28 |
-| BBC News: US & Canada | americas | ok | 25 | 25 |
+| BBC News: US & Canada | americas | ok | 28 | 28 |
 | BBC News: Latin America | americas | ok | 17 | 17 |
 | BBC News: Europe | europe | ok | 27 | 27 |
 | BBC News: Africa | africa | ok | 31 | 31 |
 | BBC News: Middle East | middle-east | ok | 29 | 29 |
 | BBC News: Asia | asia-pacific | ok | 17 | 17 |
 | BBC News: Business | business | ok | 52 | 52 |
-| BBC News: Entertainment & Arts | entertainment | ok | 22 | 22 |
+| BBC News: Entertainment & Arts | entertainment | ok | 23 | 23 |
 | Al Jazeera | world | ok | 25 | 0 |
 | The Guardian: World | world | ok | 45 | 45 |
 | The Guardian: Americas | americas | ok | 20 | 20 |
@@ -40,7 +40,7 @@ Story pages (trial, STORY_PAGES = True): 171 live in docs/s/ (127 written or upd
 | The Japan Times | asia-pacific | ok | 30 | 30 |
 | CNBC: World Markets | business | ok | 30 | 0 |
 | Variety | entertainment | ok | 10 | 10 |
-| Deadline | entertainment | ok | 12 | 10 |
+| Deadline | entertainment | ok | 12 | 11 |
 | Religion News Service | faith-culture | ok | 10 | 2 |
 | Christianity Today | faith-culture | ok | 10 | 0 |
 | Vatican News | faith-culture | ok | 50 | 50 |
