@@ -2,6 +2,26 @@
  "_note": "Our own stories. wire.py reads this list. A story appears on the site ONLY if signed_off_by is filled in and its embargo time (UTC, or null) has passed. kind: story | release. sponsored: true puts a SPONSORED label on every card and in the RSS title. lead: true makes it the homepage lead. Every image needs photo_credit, and its license is recorded in data/image-credits.json.",
  "articles": [
   {
+   "url": "trump-vetoes-epstein-files-transparency-act-ii-house-override-vote.html",
+   "kind": "story",
+   "section": "americas",
+   "tag": "Americas",
+   "lead": false,
+   "title": "Trump Vetoes the Second Epstein Files Bill Minutes Before Midnight, and the House That Passed It 419-4 Votes on an Override This Morning",
+   "dek": "The bill would let victims and state attorneys general sue the Justice Department for more Epstein and Maxwell records. Trump calls it “patently unconstitutional.” Should Congress override him?",
+   "image": "img/wnp-epstein-veto-photo-web.jpg",
+   "image_alt": "The west front of the United States Capitol under a blue sky",
+   "photo_credit": "Photo: Architect of the Capitol, public domain, via Wikimedia Commons (U.S. Capitol west front; file photo)",
+   "social_image": "img/wnp-epstein-veto-photo-card.jpg",
+   "date": "2026-12-17",
+   "published": "2026-12-17T14:00:00+00:00",
+   "byline": "By the World Desk, World Newswire Press",
+   "byline_short": "World Desk",
+   "signed_off_by": "Terry Bryant (Breaking News Desk standing sign-off)",
+   "embargo": null,
+   "sponsored": false
+  },
+  {
    "url": "supreme-court-hear-trump-appeal-e-jean-carroll-83-million-defamation-verdict.html",
    "kind": "story",
    "section": "americas",
