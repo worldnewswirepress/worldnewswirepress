@@ -2,6 +2,26 @@
  "_note": "Our own stories. wire.py reads this list. A story appears on the site ONLY if signed_off_by is filled in and its embargo time (UTC, or null) has passed. kind: story | release. sponsored: true puts a SPONSORED label on every card and in the RSS title. lead: true makes it the homepage lead. Every image needs photo_credit, and its license is recorded in data/image-credits.json.",
  "articles": [
   {
+   "url": "congress-overrides-trump-veto-epstein-files-law-415-5-98-1.html",
+   "kind": "story",
+   "section": "americas",
+   "tag": "Americas",
+   "lead": false,
+   "title": "Congress Overrides Trump on the Epstein Files, 415-5 in the House and 98-1 in the Senate, and the Bill Is Now Law Over His Veto",
+   "dek": "It is the first override of Trump’s second term. Attorney General Todd Blanche says the Justice Department will fight parts of the new law in court. Will this finally get the files out?",
+   "image": "img/wnp-epstein-override-photo-web.jpg",
+   "image_alt": "The west front of the United States Capitol under a blue sky",
+   "photo_credit": "Photo: Architect of the Capitol, public domain, via Wikimedia Commons (U.S. Capitol west front; file photo)",
+   "social_image": "img/wnp-epstein-override-photo-card.jpg",
+   "date": "2026-12-17",
+   "published": "2026-12-17T19:55:00+00:00",
+   "byline": "By the World Desk, World Newswire Press",
+   "byline_short": "World Desk",
+   "signed_off_by": "Terry Bryant (Breaking News Desk standing sign-off)",
+   "embargo": null,
+   "sponsored": false
+  },
+  {
    "url": "trump-vetoes-epstein-files-transparency-act-ii-house-override-vote.html",
    "kind": "story",
    "section": "americas",
