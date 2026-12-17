@@ -57,12 +57,4 @@
       <news:title>Colombia Throws Out Cuba’s Ambassador Hours Early as It Cuts Ties With Havana and Managua</news:title>
     </news:news>
   </url>
-  <url>
-    <loc>https://worldnewswirepress.com/russia-ukraine-largest-prisoner-swap-3404-first-500-home.html</loc>
-    <news:news>
-      <news:publication><news:name>World Newswire Press</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-15T19:48:00+00:00</news:publication_date>
-      <news:title>Russia and Ukraine Begin the Biggest Prisoner Swap of the War: 500 Ukrainians Come Home, With 3,404 Captives to Be Freed in All</news:title>
-    </news:news>
-  </url>
 </urlset>
