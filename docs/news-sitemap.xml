@@ -2,6 +2,14 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://worldnewswirepress.com/australia-cyber-attacks-shop-normally-woolworths-online-2027.html</loc>
+    <news:news>
+      <news:publication><news:name>World Newswire Press</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-17T03:53:00+00:00</news:publication_date>
+      <news:title>‘Shop Normally’: Australia Tells Shoppers Not to Stockpile as a Wave of Cyber-Attacks Empties Woolworths Shelves and Shuts Its Online Store Into 2027</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://worldnewswirepress.com/supreme-court-hear-trump-appeal-e-jean-carroll-83-million-defamation-verdict.html</loc>
     <news:news>
       <news:publication><news:name>World Newswire Press</news:name><news:language>en</news:language></news:publication>
@@ -55,14 +63,6 @@
       <news:publication><news:name>World Newswire Press</news:name><news:language>en</news:language></news:publication>
       <news:publication_date>2026-12-15T13:51:00+00:00</news:publication_date>
       <news:title>Qatari Gas Tanker Al Kharsaah Hit in the Strait of Hormuz as Iran Claims Tankers Struck Its Mines</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://worldnewswirepress.com/trump-g20-russia-ukraine-christmas-ceasefire-december-24-26.html</loc>
-    <news:news>
-      <news:publication><news:name>World Newswire Press</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-15T03:50:00+00:00</news:publication_date>
-      <news:title>Trump Tells the G20 Russia and Ukraine Will Hold a ‘Complete Ceasefire’ for Christmas, Dec. 24 to 26</news:title>
     </news:news>
   </url>
 </urlset>
