@@ -2,6 +2,60 @@
  "_note": "Last good wire items, so a run where every feed fails does not blank the site. Rewritten by wire.py every run.",
  "items": [
   {
+   "title": "Lutnick says he will require tech to \u2018brick\u2019 chips and GPUs smuggled into China",
+   "link": "https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china/",
+   "published": "2026-12-17T19:55:41+00:00",
+   "image": "",
+   "source": "TechCrunch",
+   "section": "tech",
+   "summary": "Lutnick wants to require chip makers to add software to export-controlled chips that would make the chips unusable if they wound up in banned locations."
+  },
+  {
+   "title": "OpenAI eyes retail investors in new job posting ahead of expected IPO",
+   "link": "https://www.cnbc.com/2026/12/17/openai-retail-investor-relations-job-ipo.html",
+   "published": "2026-12-17T19:53:03+00:00",
+   "image": "",
+   "source": "CNBC: World Markets",
+   "section": "business",
+   "summary": "The person hired will report to OpenAI's head of investor relations and \"shape how retail investors understand OpenAI's business and long-term strategy.\""
+  },
+  {
+   "title": "Box Office: \u2018Avengers: Doomsday\u2019 Crosses $100 Million Internationally on Opening Day",
+   "link": "https://variety.com/2026/film/box-office/avengers-doomsday-box-office-100-million-internationally-opening-day-1236978251/",
+   "published": "2026-12-17T19:51:29+00:00",
+   "image": "https://variety.com/wp-content/uploads/2026/12/MCDAVDO_WD055.jpg",
+   "source": "Variety",
+   "section": "entertainment",
+   "summary": "The Avengers are assembling some truly heroic box office grosses. Disney and Marvel\u2019s \u201cAvengers: Doomsday\u201d has generated a massive $101.3 million from 28 international markets on Wednesday, its first day of release. \u2026"
+  },
+  {
+   "title": "Apple and Micron announce $8.5 billion deal for American-made memory",
+   "link": "https://arstechnica.com/gadgets/2026/12/apple-and-micron-announce-8-5-billion-deal-for-american-made-memory/",
+   "published": "2026-12-17T19:51:27+00:00",
+   "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Micron_RAM_Facility_Manassas_Virginia-1152x648.jpg",
+   "source": "Ars Technica",
+   "section": "tech",
+   "summary": "Memory production for Apple's in-house modems is expected to begin in 2028."
+  },
+  {
+   "title": "Epstein files bill becomes US law after both chambers of Congress override Trump\u2019s veto in back-to-back votes \u2013 live",
+   "link": "https://www.theguardian.com/us-news/live/2026/dec/17/donald-trump-vote-epstein-files-congress-reaction-howard-lutnick-ai-latest-news-updates",
+   "published": "2026-12-17T19:48:21+00:00",
+   "image": "https://i.guim.co.uk/img/media/16ca5c72db4173fb7b83ae0931ed9ff8c3e9773c/830_0_7200_5760/master/7200.jpg?width=140&quality=85&auto=format&fit=max&s=32883fb1036903d22e80a238d98658c8",
+   "source": "The Guardian: World",
+   "section": "americas",
+   "summary": "Epstein files bill automatically becomes law despite president\u2019s veto after Senate and House pass measure by significantly higher margins than the two-thirds required Sign up for the Breaking News US email The House debate on overriding Donald Trump \u2019s 11th-hour veto of a bill that would have accelerated the release\u2026"
+  },
+  {
+   "title": "Oil prices surge 4% as Iran escalates attacks on Middle East tankers",
+   "link": "https://www.cnbc.com/2026/12/17/oil-price-iran-war-strait-hormuz-tanker-attack.html",
+   "published": "2026-12-17T19:47:04+00:00",
+   "image": "",
+   "source": "CNBC: World Markets",
+   "section": "business",
+   "summary": "At least five tankers have come under attack in the Persian Gulf and Strait of Hormuz over the past day, according to maritime security agencies."
+  },
+  {
    "title": "Mary Steenburgen To Headline \u2018Hilda! (In Lights)\u2019 CBS Comedy Pilot",
    "link": "https://deadline.com/2026/12/mary-steenburgen-hilda-in-lights-cbs-comedy-pilot-1237253381/",
    "published": "2026-12-17T19:45:32+00:00",
@@ -9,15 +63,6 @@
    "source": "Deadline",
    "section": "entertainment",
    "summary": "EXCLUSIVE: CBS has found its Hilda. Mary Steenburgen has been tapped as the lead of CBS\u2019 single-camera comedy pilot Hilda! (In Lights), which veteran comedy director Beth McCarthy-Miller has come on board to direct. Written by Abbey Caldwell, Hilda! (In Lights!) \u2026"
-  },
-  {
-   "title": "Oil prices surge 4% as Iran escalates attacks on Middle East tankers",
-   "link": "https://www.cnbc.com/2026/12/17/oil-price-iran-war-strait-hormuz-tanker-attack.html",
-   "published": "2026-12-17T19:44:52+00:00",
-   "image": "",
-   "source": "CNBC: World Markets",
-   "section": "business",
-   "summary": "At least five tankers have come under attack in the Persian Gulf and Strait of Hormuz over the past day, according to maritime security agencies."
   },
   {
    "title": "Hulu Announces \u2018Paradise\u2019 Premiere Date for Third and Final Season",
@@ -38,6 +83,15 @@
    "summary": "While for some students ATAR may not be important, for others it is a requirement for their desired degree. Here's what you can do if you did not get the score you need."
   },
   {
+   "title": "UK mosques warned to stay vigilant after emailed bomb threats",
+   "link": "https://www.theguardian.com/society/2026/dec/17/uk-mosques-warned-to-stay-vigilant-after-emailed-bomb-threats",
+   "published": "2026-12-17T19:39:06+00:00",
+   "image": "https://i.guim.co.uk/img/media/8076f4251243d5acb0c02914cc00bc6b67e3f06e/975_0_5602_4480/master/5602.jpg?width=140&quality=85&auto=format&fit=max&s=a2c66562bfc3043d7a215d46e6bf6dc2",
+   "source": "The Guardian: World",
+   "section": "europe",
+   "summary": "Police to step up \u2018visible presence\u2019 after threatening messages claimed links to recent mass shooting attempt in US Mosques around Britain have been warned to be vigilant as counter-terrorism police investigate threats of imminent bomb attacks that cited the recent attempt to carry out a mass shooting at a mosque in\u2026"
+  },
+  {
    "title": "Aussies back 'freak of nature' Starc against NZ despite injury scare",
    "link": "https://www.abc.net.au/news/2026-12-18/cricket-australia-new-zealand-second-test-adelaide-oval-day-two/107514876",
    "published": "2026-12-17T19:38:45+00:00",
@@ -54,6 +108,15 @@
    "source": "ABC News (Australia)",
    "section": "asia-pacific",
    "summary": "Cybercriminals have reused videos from a legitimate fundraising campaign for a teenager with brain cancer to redirect tens of thousands of dollars in donations to a scam page."
+  },
+  {
+   "title": "Charles warned by campaigners to \u2018keep out\u2019 of Lords debate, after Burnham says it will be scrapped \u2013 UK politics live",
+   "link": "https://www.theguardian.com/politics/live/2026/dec/17/andy-burnham-10-year-plan-for-britain-trains-bus-house-building-water-ownership-latest-news-updates",
+   "published": "2026-12-17T19:35:39+00:00",
+   "image": "https://i.guim.co.uk/img/media/ec19a0baf9d42ef73e023488dd877b680687b5cf/382_0_3154_2524/master/3154.jpg?width=140&quality=85&auto=format&fit=max&s=03d54b8d7b406704575110d08c8f2f7b",
+   "source": "The Guardian: World",
+   "section": "europe",
+   "summary": "Buckingham Palace spokesperson issues statement after PM announces plan to replace upper chamber with indirectly elected senate Burnham\u2019s plan to replace Lords risks royal showdown Another care worker follows Sam. Gracie says she is from Angola and proud to be part of the \u201cdiverse social care workforce\u201d. \u2026"
   },
   {
    "title": "Hill Harper Joins USA Network\u2019s \u2018Diplomatic Immunity\u2019 As Series Regular",
@@ -81,6 +144,15 @@
    "source": "DW: Top Stories",
    "section": "middle-east",
    "summary": "This week's killing of UN peacekeepers by Israeli troops highlights the need for an Israel-Syria security deal. It is likely high on the agenda for Israel's new government, even though obstacles remain."
+  },
+  {
+   "title": "Higher benefits will go to people who have paid into system under Burnham\u2019s plan",
+   "link": "https://www.theguardian.com/politics/2026/dec/17/higher-benefits-will-go-to-people-who-have-paid-into-system-under-burnhams-plan",
+   "published": "2026-12-17T19:31:24+00:00",
+   "image": "https://i.guim.co.uk/img/media/b036ac6b988cfff6a6071fb794cd19a0676ec04e/0_0_3405_2724/master/3405.jpg?width=140&quality=85&auto=format&fit=max&s=9067f4f2e6dc13ccf5b2a590cf557a38",
+   "source": "The Guardian: World",
+   "section": "world",
+   "summary": "Prime minister says those who lose jobs will get more than people who have never been in work in welfare shake-up People who lose their jobs will get higher benefits compared with those who have never been in work, Andy Burnham has said as he used his 10-year plan to outline a radically different vision of Britain\u2019s\u2026"
   },
   {
    "title": "Congress passes bill banning Chinese vehicles in U.S., sends to Trump",
@@ -128,6 +200,15 @@
    "summary": ""
   },
   {
+   "title": "Why some shoppers plan every purchase while others rely on impulse buying",
+   "link": "https://timesofindia.indiatimes.com/life-style/people/psychology-says-people-who-shop-with-a-list-and-those-who-buy-things-spontaneously-may-approach-money-differently-why-some-carefully-compare-prices-and-plan-purchases-while-others-rely-on-impulse-and-immediate-preferences/articleshow/136812205.cms",
+   "published": "2026-12-17T19:30:00+00:00",
+   "image": "",
+   "source": "The Times of India: Top Stories",
+   "section": "asia-pacific",
+   "summary": "Using a shopping list can help shoppers focus on essentials, manage budgets, and resist unnecessary purchases. Research suggests list-makers often buy less, though this alone does not show they are more financially disciplined. \u2026"
+  },
+  {
    "title": "Variety Announces Additional Programming for 2027 Entertainment Summit at CES",
    "link": "https://variety.com/2026/biz/news/additional-programming-2027-entertainment-summit-at-ces-2-1236978165/",
    "published": "2026-12-17T19:30:00+00:00",
@@ -146,7 +227,7 @@
    "summary": "EXCLUSIVE: Curry Barker, the filmmaker behind this year\u2019s horror sensation Obsession, is teaming with Spanish filmmaker Caye Casas and A24 to develop an English-language remake of The Coffee Table (La Mesita del Comedor), the darkly comedic 2022 horror film from Casas. \u2026"
   },
   {
-   "title": "Government blocks six councils from extraordinary council tax rises of up to 150%",
+   "title": "Six English authorities blocked from extraordinary council tax rises of up to 150%",
    "link": "https://www.theguardian.com/society/2026/dec/17/government-blocks-six-councils-extraordinary-council-tax-rises",
    "published": "2026-12-17T19:29:19+00:00",
    "image": "https://i.guim.co.uk/img/media/894459162e6e7d6f181c31a8340815507be815aa/0_0_4284_3427/master/4284.jpg?width=140&quality=85&auto=format&fit=max&s=eb45e470e7f7c3a8d3d7ed91b68bb894",
@@ -209,11 +290,20 @@
    "summary": "Hulu has confirmed the release date for the final chapter of Dan Fogelman\u2019s Paradise. The drama series will return for its third and final season on April 26. The first three episodes will drop on Hulu, followed by new episodes weekly on Hulu and Hulu on Disney+ for bundle subscribers. Fogelman revealed in September on"
   },
   {
+   "title": "Israeli settlers attempt to burn down mosque in occupied West Bank",
+   "link": "https://www.aljazeera.com/news/2026/12/17/israeli-settlers-attempt-to-burn-down-mosque-in-occupied-west-bank?traffic_source=rss",
+   "published": "2026-12-17T19:22:09+00:00",
+   "image": "",
+   "source": "Al Jazeera",
+   "section": "middle-east",
+   "summary": "Israeli settlers attack a mosque in the village of Kour in Tulkarem governorate and set fire to a nearby truck."
+  },
+  {
    "title": "ICC seeks arrest of two Venezuelan officials for crimes against humanity",
    "link": "https://www.theguardian.com/world/2026/dec/17/icc-warrants-venezuela",
    "published": "2026-12-17T19:21:42+00:00",
    "image": "https://i.guim.co.uk/img/media/dab6e6b50126053aa674795b479e15264c9785e0/772_0_3658_2926/master/3658.jpg?width=140&quality=85&auto=format&fit=max&s=dca0e06f2d1a0d1edc1bcdcfb526539f",
-   "source": "The Guardian: Americas",
+   "source": "The Guardian: World",
    "section": "americas",
    "summary": "International criminal court unseals warrants issued last year, before US military operation deposed Nicol\u00e1s Maduro The international criminal court (ICC) unsealed arrest warrants on Thursday for two senior Venezuelan security officials for crimes against humanity allegedly committed as part of a plan to \u201ceradicate\u2026"
   },
@@ -234,15 +324,6 @@
    "source": "The Guardian: World",
    "section": "world",
    "summary": "Brandon Rainey faces life sentence after Belfast jury rejects diminished responsibility defence A man has been found guilty of murdering 21-year-old Chloe Mitchell and hiding her remains in wheelie bins near his flat in County Antrim. \u2026"
-  },
-  {
-   "title": "Epstein files bill becomes US law after both chambers of Congress override Trump\u2019s veto in back-to-back votes \u2013 live",
-   "link": "https://www.theguardian.com/us-news/live/2026/dec/17/donald-trump-vote-epstein-files-congress-reaction-howard-lutnick-ai-latest-news-updates",
-   "published": "2026-12-17T19:20:17+00:00",
-   "image": "https://i.guim.co.uk/img/media/16ca5c72db4173fb7b83ae0931ed9ff8c3e9773c/830_0_7200_5760/master/7200.jpg?width=140&quality=85&auto=format&fit=max&s=32883fb1036903d22e80a238d98658c8",
-   "source": "The Guardian: World",
-   "section": "americas",
-   "summary": "Epstein files bill automatically becomes law despite president\u2019s veto after Senate and House pass measure by significantly higher margins than the two-thirds required Sign up for the Breaking News US email The House debate on overriding Donald Trump \u2019s 11th-hour veto of a bill that would have accelerated the release\u2026"
   },
   {
    "title": "Jimmy Kimmel\u2019s New Deal Won\u2019t Keep Late Night From Facing Twilight Years",
@@ -416,15 +497,6 @@
    "summary": "Michael Durrell, who starred in \u201cBeverly Hills, 90210,\u201d \u201cMatlock\u201d and many more films and TV shows, died from pneumonia at Cedars-Sinai Medical Center, a family spokesperson told TMZ. He was 87. Durrell was born Sylvester Salvatore Ciraulo on October 6, 1939, in New York City. Before acting, he served in the U.S. \u2026"
   },
   {
-   "title": "Charles warned by campaigners to \u2018keep out\u2019 of Lords debate, after Burnham says it will be scrapped \u2013 UK politics live",
-   "link": "https://www.theguardian.com/politics/live/2026/dec/17/andy-burnham-10-year-plan-for-britain-trains-bus-house-building-water-ownership-latest-news-updates",
-   "published": "2026-12-17T18:56:10+00:00",
-   "image": "https://i.guim.co.uk/img/media/ec19a0baf9d42ef73e023488dd877b680687b5cf/382_0_3154_2524/master/3154.jpg?width=140&quality=85&auto=format&fit=max&s=03d54b8d7b406704575110d08c8f2f7b",
-   "source": "The Guardian: World",
-   "section": "europe",
-   "summary": "Buckingham Palace spokesperson issues statement after PM announces plan to replace upper chamber with indirectly elected senate Burnham\u2019s plan to replace Lords risks royal showdown Another care worker follows Sam. Gracie says she is from Angola and proud to be part of the \u201cdiverse social care workforce\u201d. \u2026"
-  },
-  {
    "title": "With his blueprint for Britain, Burnham is turning left as Europe veers right",
    "link": "https://www.theguardian.com/politics/2026/dec/17/blueprint-for-britain-burnham-turning-left-europe-veers-right-10-year-plan",
    "published": "2026-12-17T18:49:22+00:00",
@@ -497,7 +569,7 @@
    "summary": "Using new satellite images, drone footage and expert interviews, ABC News pieces together one of the clearest pictures to date of what for years has been a highly secretive energy project."
   },
   {
-   "title": "Baby delivered in Gaza after mother's death remains in critical condition",
+   "title": "Gaza baby delivered with shrapnel wounds remains in critical condition",
    "link": "https://www.abc.net.au/news/2026-12-18/baby-born-in-gaza-after-mother-s-death-in-critical-condition/107511100",
    "published": "2026-12-17T18:39:28+00:00",
    "image": "https://live-production.wcms.abc-cdn.net.au/7fefe889562abea2cef44e145c843180?impolicy=wcms_crop_resize&cropH=2813&cropW=5000&xPos=0&yPos=260&width=862&height=485",
@@ -641,15 +713,6 @@
    "summary": ""
   },
   {
-   "title": "She quit her US IT job to build a food business from farm waste",
-   "link": "https://timesofindia.indiatimes.com/life-style/people/tamil-nadu-woman-quit-her-it-career-in-the-us-to-turn-her-fathers-unsold-fruits-into-a-food-business-now-she-has-25-products-4000-customers-and-450-orders-in-a-month/articleshow/136797206.cms",
-   "published": "2026-12-17T18:30:00+00:00",
-   "image": "",
-   "source": "The Times of India: Top Stories",
-   "section": "asia-pacific",
-   "summary": "Kalaiselvi returned home and built a business from surplus produce grown on her family's farm. Aruvi Eco Organics sells candies, dried fruits and herbal teas, and processes nearly 60 per cent of suitable surplus. \u2026"
-  },
-  {
    "title": "Dylan O\u2019Brien Reteaming With \u2018Send Help\u2019 Helmer Sam Raimi On His \u2018Magic\u2019 Reimagining For Lionsgate",
    "link": "https://deadline.com/2026/12/dylan-obrien-to-star-magic-sam-raimi-lionsgate-1237253247/",
    "published": "2026-12-17T18:30:00+00:00",
@@ -657,6 +720,15 @@
    "source": "Deadline",
    "section": "entertainment",
    "summary": "EXCLUSIVE: Dylan O\u2019Brien is in final talks to star in Magic, Sam Raimi\u2019s reimagining of William Goldman\u2019s 1976 psychological horror novel for Lionsgate, Deadline has learned. \u2026"
+  },
+  {
+   "title": "She quit her US IT job to build a food business from farm waste",
+   "link": "https://timesofindia.indiatimes.com/life-style/people/tamil-nadu-woman-quit-her-it-career-in-the-us-to-turn-her-fathers-unsold-fruits-into-a-food-business-now-she-has-25-products-4000-customers-and-450-orders-in-a-month/articleshow/136797206.cms",
+   "published": "2026-12-17T18:30:00+00:00",
+   "image": "",
+   "source": "The Times of India: Top Stories",
+   "section": "asia-pacific",
+   "summary": "Kalaiselvi returned home and built a business from surplus produce grown on her family's farm. Aruvi Eco Organics sells candies, dried fruits and herbal teas, and processes nearly 60 per cent of suitable surplus. \u2026"
   },
   {
    "title": "Mistral takes aim at China\u2019s open AI dominance with two new models",
@@ -738,15 +810,6 @@
    "source": "Deadline",
    "section": "entertainment",
    "summary": "EXCLUSIVE: Matthew McConaughey and Rosamund Pike are sending us into 2027 in style, as sources tell Deadline Netflix has landed the package Affairs of State that has McConaughey and Pike set to play the leader of the free world and the British Prime Minister. Emma Holly Jones is directing from a script by former Obama"
-  },
-  {
-   "title": "OpenAI eyes retail investors in new job posting ahead of expected IPO",
-   "link": "https://www.cnbc.com/2026/12/17/openai-retail-investor-relations-job-ipo.html",
-   "published": "2026-12-17T18:13:56+00:00",
-   "image": "",
-   "source": "CNBC: World Markets",
-   "section": "business",
-   "summary": "The person hired will report to OpenAI's head of investor relations and \"shape how retail investors understand OpenAI's business and long-term strategy.\""
   },
   {
    "title": "US House votes to approve Chinese car ban, sends to Trump",
@@ -875,24 +938,6 @@
    "summary": "What is it like to be unemployed right now? More than 100 readers told us about the \"soul-sucking\" reality of searching for a job."
   },
   {
-   "title": "More than half of public housing evictions in WA are Indigenous tenants",
-   "link": "https://www.abc.net.au/news/2026-12-18/more-than-half-of-public-housing-evictions-in-wa-indigenous/107460648",
-   "published": "2026-12-17T18:00:00+00:00",
-   "image": "https://live-production.wcms.abc-cdn.net.au/048170e0e3da04ac8569ad92734e3a5d?impolicy=wcms_crop_resize&cropH=1080&cropW=1920&xPos=0&yPos=0&width=862&height=485",
-   "source": "ABC News (Australia)",
-   "section": "asia-pacific",
-   "summary": "New data shows more than half of all public housing evictions in Western Australia between 2018\u20132019 and 2023\u20132024 were Aboriginal and Torres Strait Islander households."
-  },
-  {
-   "title": "UK police not probing death of 35yo Sydney man 'seriously', inquest told",
-   "link": "https://www.abc.net.au/news/2026-12-18/uk-police-probe-death-of-sydney-man-luke-favaloro/107445168",
-   "published": "2026-12-17T18:00:00+00:00",
-   "image": "https://live-production.wcms.abc-cdn.net.au/da2ba5cb3120bdf32fd8b1659f7ff316?impolicy=wcms_crop_resize&cropH=675&cropW=1200&xPos=0&yPos=565&width=862&height=485",
-   "source": "ABC News (Australia)",
-   "section": "asia-pacific",
-   "summary": "The father of Australian man Luke Favaloro, who was found dead at his London home more than seven months ago, tells a coronial inquest he has lost faith in the police investigation."
-  },
-  {
    "title": "Scientists tracking seabirds stumble across potential new surveillance weapon",
    "link": "https://www.abc.net.au/news/2026-12-18/how-seabirds-could-help-track-maritime-crime/107479298",
    "published": "2026-12-17T18:00:00+00:00",
@@ -927,6 +972,24 @@
    "source": "ABC News (Australia)",
    "section": "asia-pacific",
    "summary": "The US rejected global AI guardrails but these world leaders are alarmed by the risks to humanity if the technology goes unregulated."
+  },
+  {
+   "title": "Most tenants evicted from public housing in WA are Indigenous",
+   "link": "https://www.abc.net.au/news/2026-12-18/more-than-half-of-public-housing-evictions-in-wa-indigenous/107460648",
+   "published": "2026-12-17T18:00:00+00:00",
+   "image": "https://live-production.wcms.abc-cdn.net.au/048170e0e3da04ac8569ad92734e3a5d?impolicy=wcms_crop_resize&cropH=1080&cropW=1920&xPos=0&yPos=0&width=862&height=485",
+   "source": "ABC News (Australia)",
+   "section": "asia-pacific",
+   "summary": "New data shows more than half of all public housing evictions in Western Australia between 2018\u20132019 and 2023\u20132024 were Aboriginal and Torres Strait Islander households."
+  },
+  {
+   "title": "Dead Australian's family have lost faith in UK police, inquest hears",
+   "link": "https://www.abc.net.au/news/2026-12-18/uk-police-probe-death-of-sydney-man-luke-favaloro/107445168",
+   "published": "2026-12-17T18:00:00+00:00",
+   "image": "https://live-production.wcms.abc-cdn.net.au/da2ba5cb3120bdf32fd8b1659f7ff316?impolicy=wcms_crop_resize&cropH=675&cropW=1200&xPos=0&yPos=565&width=862&height=485",
+   "source": "ABC News (Australia)",
+   "section": "asia-pacific",
+   "summary": "The father of Australian man Luke Favaloro, who was found dead at his London home more than seven months ago, tells a coronial inquest he has lost faith in the police investigation."
   },
   {
    "title": "\u2018Gilded Age\u2019 Star Carrie Coon Joins \u2018The Corrections\u2019 Series at Netflix",
@@ -1496,7 +1559,7 @@
    "summary": "President references Jean-Marie Le Pen\u2019s remarks about gas chambers, as far-right politicians attend tribute to Ginette Kolinka against her family\u2019s wishes Emmanuel Macron has condemned as \u201cmurderers of memory\u201d those who seek to minimise the role of Nazi gas chambers, during a state tribute to one of France\u2019s last\u2026"
   },
   {
-   "title": "Keith Richards letter to Tony Blair over Iraq war released in declassified papers",
+   "title": "Keith Richards' letter to Tony Blair over Iraq war released in declassified papers",
    "link": "https://www.bbc.co.uk/news/articles/crn80qvw9dneo?at_medium=RSS&at_campaign=rss",
    "published": "2026-12-17T16:05:04+00:00",
    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8cfe/live/92e6e860-f4aa-11f1-8a37-6ddfb44ce7fc.jpg",
@@ -6023,15 +6086,6 @@
    "summary": "A US congressional report released on Thursday renews familiar criticisms of Beijing\u2019s human rights record while warning that forced labour may be linked to viral consumer goods such as Labubu dolls. It also calls for sweeping restrictions on Chinese imports and businesses. \u2026"
   },
   {
-   "title": "UK mosques warned to stay vigilant after emailed bomb threats",
-   "link": "https://www.theguardian.com/society/2026/dec/17/uk-mosques-warned-to-stay-vigilant-after-emailed-bomb-threats",
-   "published": "2026-12-17T05:00:06+00:00",
-   "image": "https://i.guim.co.uk/img/media/8076f4251243d5acb0c02914cc00bc6b67e3f06e/975_0_5602_4480/master/5602.jpg?width=140&quality=85&auto=format&fit=max&s=a2c66562bfc3043d7a215d46e6bf6dc2",
-   "source": "The Guardian: World",
-   "section": "europe",
-   "summary": "Dozens of threatening messages claim links to recent attempted mass shooting in Milwaukee Mosques around Britain have been warned to be vigilant after dozens received threats of imminent bomb attacks in emails that cited the recent attempt to carry out a mass shooting at a mosque in the US city of Milwaukee. \u2026"
-  },
-  {
    "title": "Peruvians living with flood risk begin latest climate litigation against German energy company",
    "link": "https://www.theguardian.com/world/2026/dec/17/peru-huaraz-flood-risk-glacier-climate-litigation-rwe-german-energy-company",
    "published": "2026-12-17T05:00:05+00:00",
@@ -8943,7 +8997,7 @@
    "link": "https://www.theguardian.com/world/2026/dec/16/canada-spy-chief-iran-russia-china",
    "published": "2026-12-16T20:48:09+00:00",
    "image": "https://i.guim.co.uk/img/media/de93b78dcfb8e15a2ad2cbee5df1b816711bba86/1194_0_6201_4961/master/6201.jpg?width=140&quality=85&auto=format&fit=max&s=50152c74bfe52d3aae9746e2544c3988",
-   "source": "The Guardian: World",
+   "source": "The Guardian: Americas",
    "section": "americas",
    "summary": "Dan Rogers detailed biggest threats facing Canada, including foreign interference by China and Russia The head of Canada \u2019s spy agency says a gun-for-hire network that targeted synagogues and the US consulate in Toronto is probably linked to the Iranian government. \u2026"
   },
@@ -26559,69 +26613,6 @@
    "source": "South China Morning Post: World",
    "section": "americas",
    "summary": "Brazilian President Luiz Inacio Lula da Silva used a hard-hitting G20 speech in Miami on Monday to attack trade barriers, the failures of international institutions and the push against industrial overcapacity, which Washington has cited among its grounds for proposed new tariffs on China. \u2026"
-  },
-  {
-   "title": "David who? 'French Milei' Lisnard surges in presidential race",
-   "link": "https://www.france24.com/en/tv-shows/the-debate/20261214-david-who-french-milei-lisnard-surges-in-presidential-race",
-   "published": "2026-12-14T19:55:41+00:00",
-   "image": "https://s.france24.com/media/display/647a3b50-f7f0-11f1-9a3a-39a63247833c/w:1024/p:16x9/2026-12-13T174709Z-120503430-RC227PAK4HMJ-RTRMADP-3-FRANCE-POLITICS-LISNARD.jpg",
-   "source": "France 24: World",
-   "section": "americas",
-   "summary": "Could France \u2013 poster child of the welfare state in all its glory \u2013 really elect the French Riviera\u2019s answer to Argentina's Javier Milei? Cannes Mayor David Lisnard drew 15,000 people to his first major campaign rally on Sunday. \u2026"
-  },
-  {
-   "title": "Skydance Hires Alex Okuliar, Morrison Foerster\u2019s Antitrust Co-Chair and Former Trump DOJ Official, as Head of Litigation",
-   "link": "https://variety.com/2026/biz/news/skydance-alex-okuliar-head-of-litigation-1236974184/",
-   "published": "2026-12-14T19:49:53+00:00",
-   "image": "https://variety.com/wp-content/uploads/2026/12/Alex-Okuliar.png",
-   "source": "Variety",
-   "section": "entertainment",
-   "summary": "Skydance, formed through the merger of Paramount and Warner Bros. Discovery, named Alex Okuliar executive vice president, deputy general counsel and head of litigation. Okuliar reports to Makan Delrahim, Skydance\u2019s chief legal officer. \u2026"
-  },
-  {
-   "title": "\u2018She gave me the confidence to stand up and be strong\u2019: Gis\u00e8le Pelicot and Joanne Young meet for first time",
-   "link": "https://www.theguardian.com/society/2026/dec/14/gisele-pelicot-joanne-young-meet-first-time",
-   "published": "2026-12-14T19:49:12+00:00",
-   "image": "https://i.guim.co.uk/img/media/9d5960d234640724d103a24fd160d3ba00ed6890/25_0_920_736/master/920.jpg?width=140&quality=85&auto=format&fit=max&s=429b74cb8eefd50922f5064867ef5ec6",
-   "source": "The Guardian: World",
-   "section": "europe",
-   "summary": "Women both survived being drugged by their husbands being before sexually abused by different men multiple times Gis\u00e8le Pelicot and Joanne Young, who were both drugged by their husbands and sexually abused, have met for the first time to discuss their ordeal. \u2026"
-  },
-  {
-   "title": "If AI volatility is wrecking your portfolio, check out this sleepy industrial giant, says Mike Khouw",
-   "link": "https://www.cnbc.com/2026/12/14/if-ai-volatility-is-wrecking-your-portfolio-check-out-this-sleepy-industrial-giant-says-mike-khouw.html",
-   "published": "2026-12-14T19:47:54+00:00",
-   "image": "",
-   "source": "CNBC: World Markets",
-   "section": "business",
-   "summary": "Overlooked shares of Ingersoll Rand could provide steady returns to an otherwise volatile market"
-  },
-  {
-   "title": "A month after declaring \"Code Red,\" Microsoft suffers another outage",
-   "link": "https://arstechnica.com/gadgets/2026/12/microsoft-cloud-reliability-woes-continue-with-11-hour-azure-outage/",
-   "published": "2026-12-14T19:47:27+00:00",
-   "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Microsoft_Azure_Storage_Racks.png",
-   "source": "Ars Technica",
-   "section": "tech",
-   "summary": "Tooling and permissions issues led to a delay in automated recovery."
-  },
-  {
-   "title": "Lleyton Hewitt's son awarded wildcard spot in Australian Open",
-   "link": "https://www.abc.net.au/news/2026-12-15/cruz-hewitt-granted-wildcard-to-first-australian-open-main-draw/107499946",
-   "published": "2026-12-14T19:47:03+00:00",
-   "image": "https://live-production.wcms.abc-cdn.net.au/25ddcc2982233169636bf5214b9b2011?impolicy=wcms_crop_resize&cropH=1875&cropW=3333&xPos=0&yPos=51&width=862&height=485",
-   "source": "ABC News (Australia)",
-   "section": "asia-pacific",
-   "summary": "Cruz Hewitt will make his hotly anticipated Australian Open main draw debut in 2027 after being awarded a prized wildcard."
-  },
-  {
-   "title": "UK has new plans to defend itself and Nato from Russian attack, defence chief says",
-   "link": "https://www.theguardian.com/politics/2026/dec/14/uk-has-new-plans-to-defend-uk-and-nato-from-russian-attack-defence-chief-says",
-   "published": "2026-12-14T19:46:47+00:00",
-   "image": "https://i.guim.co.uk/img/media/55714c0633f4e0d33b60e0718d4d36568c7463e5/177_0_4578_3662/master/4578.jpg?width=140&quality=85&auto=format&fit=max&s=462b0945abfbde2e5dc1a3c99079d1b8",
-   "source": "The Guardian: World",
-   "section": "europe",
-   "summary": "Sir Rich Knighton reveals \u2018war-fighting readiness\u2019 plans as it emerges Kremlin hackers had tried to attack British electricity network Britain\u2019s military has developed fresh war plans to defend the country and Nato from a Russian attack, the head of the armed forces has said, as it emerged Kremlin hackers had targeted\u2026"
   }
  ]
 }
