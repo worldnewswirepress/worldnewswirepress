@@ -2,6 +2,26 @@
  "_note": "Our own stories. wire.py reads this list. A story appears on the site ONLY if signed_off_by is filled in and its embargo time (UTC, or null) has passed. kind: story | release. sponsored: true puts a SPONSORED label on every card and in the RSS title. lead: true makes it the homepage lead. Every image needs photo_credit, and its license is recorded in data/image-credits.json.",
  "articles": [
   {
+   "url": "lutnick-senate-hearing-nvidia-chips-china-alice-huang-indictment.html",
+   "kind": "story",
+   "section": "americas",
+   "tag": "Americas",
+   "lead": false,
+   "title": "‘You’re Hurting Your Country’: Senators From Both Parties Grill Howard Lutnick Over How Nvidia’s AI Chips Ended Up in China",
+   "dek": "The commerce secretary called the charges “fake news,” blamed other Trump officials, and said the woman at the center of the scandal will be indicted “very, very soon.” Who should answer for the chips?",
+   "image": "img/wnp-lutnick-nvidia-photo-web.jpg",
+   "image_alt": "Commerce Secretary Howard Lutnick smiling in a 2025 portrait",
+   "photo_credit": "Photo: Daniel Torok, CC BY 3.0, via Wikimedia Commons (Howard Lutnick, 2025; file photo)",
+   "social_image": "img/wnp-lutnick-nvidia-photo-card.jpg",
+   "date": "2026-12-17",
+   "published": "2026-12-17T23:50:00+00:00",
+   "byline": "By the World Desk, World Newswire Press",
+   "byline_short": "World Desk",
+   "signed_off_by": "Terry Bryant (Breaking News Desk standing sign-off)",
+   "embargo": null,
+   "sponsored": false
+  },
+  {
    "url": "congress-overrides-trump-veto-epstein-files-law-415-5-98-1.html",
    "kind": "story",
    "section": "americas",
