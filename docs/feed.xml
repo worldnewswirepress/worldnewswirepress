@@ -6,8 +6,20 @@
 <atom:link href="https://worldnewswirepress.com/feed.xml" rel="self" type="application/rss+xml"/>
 <description>Giving the world a voice. World news from every region.</description>
 <language>en</language>
-<lastBuildDate>Thu, 17 Dec 2026 23:38:43 +0000</lastBuildDate>
+<lastBuildDate>Thu, 17 Dec 2026 23:52:18 +0000</lastBuildDate>
 <image><url>https://worldnewswirepress.com/img/logo-512.png</url><title>World Newswire Press</title><link>https://worldnewswirepress.com/</link></image>
+<item>
+<title>‘You’re Hurting Your Country’: Senators From Both Parties Grill Howard Lutnick Over How Nvidia’s AI Chips Ended Up in China</title>
+<link>https://worldnewswirepress.com/lutnick-senate-hearing-nvidia-chips-china-alice-huang-indictment.html</link>
+<guid isPermaLink="true">https://worldnewswirepress.com/lutnick-senate-hearing-nvidia-chips-china-alice-huang-indictment.html</guid>
+<pubDate>Thu, 17 Dec 2026 23:50:00 +0000</pubDate>
+<dc:creator>By the World Desk, World Newswire Press</dc:creator>
+<category>Americas</category>
+<description>The commerce secretary called the charges “fake news,” blamed other Trump officials, and said the woman at the center of the scandal will be indicted “very, very soon.” Who should answer for the chips?</description>
+<media:content url="https://worldnewswirepress.com/img/wnp-lutnick-nvidia-photo-web.jpg" medium="image" type="image/jpeg">
+<media:credit>Photo: Daniel Torok, CC BY 3.0, via Wikimedia Commons (Howard Lutnick, 2025; file photo)</media:credit>
+</media:content>
+</item>
 <item>
 <title>Congress Overrides Trump on the Epstein Files, 415-5 in the House and 98-1 in the Senate, and the Bill Is Now Law Over His Veto</title>
 <link>https://worldnewswirepress.com/congress-overrides-trump-veto-epstein-files-law-415-5-98-1.html</link>
@@ -354,18 +366,6 @@
 <description>Iran’s Revolutionary Guards say the ships used ‘unauthorized’ routes. The tankers have not been named, and the claim has not been independently verified.</description>
 <media:content url="https://worldnewswirepress.com/img/wnp-hormuz-tankers-photo-web.jpg" medium="image" type="image/jpeg">
 <media:credit>Photo: Cpl. Gary Jayne III, U.S. Marine Corps, public domain, via Wikimedia Commons</media:credit>
-</media:content>
-</item>
-<item>
-<title>Belgium’s Government Collapses as King Philippe Accepts Bart De Wever’s Resignation in a €10 Billion Budget Fight</title>
-<link>https://worldnewswirepress.com/belgium-government-collapses-de-wever-resigns-budget.html</link>
-<guid isPermaLink="true">https://worldnewswirepress.com/belgium-government-collapses-de-wever-resigns-budget.html</guid>
-<pubDate>Sun, 13 Dec 2026 14:00:00 +0000</pubDate>
-<dc:creator>By the World Desk, World Newswire Press</dc:creator>
-<category>Europe</category>
-<description>The five-party coalition could not agree on how to cut the deficit. The king has asked it to stay on as a caretaker, and nobody yet knows whether Belgians will vote again.</description>
-<media:content url="https://worldnewswirepress.com/img/wnp-belgium-dewever-photo-web.jpg" medium="image" type="image/jpeg">
-<media:credit>Photo: Dati Bendo, CC BY 4.0, via Wikimedia Commons</media:credit>
 </media:content>
 </item>
 </channel>
