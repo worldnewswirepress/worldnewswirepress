@@ -2,6 +2,14 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://worldnewswirepress.com/lutnick-senate-hearing-nvidia-chips-china-alice-huang-indictment.html</loc>
+    <news:news>
+      <news:publication><news:name>World Newswire Press</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-17T23:50:00+00:00</news:publication_date>
+      <news:title>‘You’re Hurting Your Country’: Senators From Both Parties Grill Howard Lutnick Over How Nvidia’s AI Chips Ended Up in China</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://worldnewswirepress.com/congress-overrides-trump-veto-epstein-files-law-415-5-98-1.html</loc>
     <news:news>
       <news:publication><news:name>World Newswire Press</news:name><news:language>en</news:language></news:publication>
@@ -55,14 +63,6 @@
       <news:publication><news:name>World Newswire Press</news:name><news:language>en</news:language></news:publication>
       <news:publication_date>2026-12-16T03:57:00+00:00</news:publication_date>
       <news:title>Border Patrol Agent Charged With Murder in the Minneapolis Killing of ICU Nurse Alex Pretti, and He Is Not in Custody</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://worldnewswirepress.com/colombia-expels-cuban-ambassador-cuts-ties-cuba-nicaragua.html</loc>
-    <news:news>
-      <news:publication><news:name>World Newswire Press</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-15T23:50:00+00:00</news:publication_date>
-      <news:title>Colombia Throws Out Cuba’s Ambassador Hours Early as It Cuts Ties With Havana and Managua</news:title>
     </news:news>
   </url>
 </urlset>
