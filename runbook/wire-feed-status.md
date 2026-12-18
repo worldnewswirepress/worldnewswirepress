@@ -2,17 +2,17 @@
 
 Rewritten by wire.py on every run. Plain English: which feeds answered on the latest run, which were dropped and why, and which of our stories are being held.
 
-Latest run: 2026-12-18 13:49 UTC. Feeds answering: 39 of 40. Wire items on the site: 3003.
+Latest run: 2026-12-18 18:08 UTC. Feeds answering: 39 of 40. Wire items on the site: 2971.
 
-Story pages (trial, STORY_PAGES = True): 170 live in docs/s/ (170 written or updated this run, 61 removed because their headline left the wire).
+Story pages (trial, STORY_PAGES = True): 168 live in docs/s/ (168 written or updated this run, 136 removed because their headline left the wire).
 
 | Feed | Section | Result | Items | With photo |
 |---|---|---|---|---|
-| BBC News: World | world | ok | 22 | 22 |
-| BBC News: US & Canada | americas | ok | 24 | 24 |
+| BBC News: World | world | ok | 21 | 21 |
+| BBC News: US & Canada | americas | ok | 26 | 26 |
 | BBC News: Latin America | americas | ok | 17 | 17 |
 | BBC News: Europe | europe | ok | 22 | 22 |
-| BBC News: Africa | africa | ok | 28 | 28 |
+| BBC News: Africa | africa | ok | 30 | 30 |
 | BBC News: Middle East | middle-east | ok | 28 | 28 |
 | BBC News: Asia | asia-pacific | ok | 17 | 17 |
 | BBC News: Business | business | ok | 49 | 49 |
@@ -35,7 +35,7 @@ Story pages (trial, STORY_PAGES = True): 170 live in docs/s/ (170 written or upd
 | ABC News (Australia) | asia-pacific | ok | 25 | 25 |
 | South China Morning Post: World | world | ok | 50 | 50 |
 | South China Morning Post: Asia | asia-pacific | ok | 50 | 50 |
-| The Times of India: World | world | ok | 20 | 19 |
+| The Times of India: World | world | ok | 20 | 20 |
 | The Times of India: Top Stories | asia-pacific | ok | 46 | 0 |
 | The Japan Times | asia-pacific | ok | 30 | 30 |
 | CNBC: World Markets | business | ok | 30 | 0 |
