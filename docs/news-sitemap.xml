@@ -65,12 +65,4 @@
       <news:title>A Grand Jury Refused to Indict James Comey, and the Justice Department Waited Days to Tell the Judge</news:title>
     </news:news>
   </url>
-  <url>
-    <loc>https://worldnewswirepress.com/border-patrol-agent-jesus-ochoa-charged-murder-alex-pretti-minneapolis.html</loc>
-    <news:news>
-      <news:publication><news:name>World Newswire Press</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-16T03:57:00+00:00</news:publication_date>
-      <news:title>Border Patrol Agent Charged With Murder in the Minneapolis Killing of ICU Nurse Alex Pretti, and He Is Not in Custody</news:title>
-    </news:news>
-  </url>
 </urlset>
