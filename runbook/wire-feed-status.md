@@ -2,13 +2,13 @@
 
 Rewritten by wire.py on every run. Plain English: which feeds answered on the latest run, which were dropped and why, and which of our stories are being held.
 
-Latest run: 2026-12-18 22:00 UTC. Feeds answering: 39 of 40. Wire items on the site: 2956.
+Latest run: 2026-12-18 23:48 UTC. Feeds answering: 39 of 40. Wire items on the site: 2944.
 
-Story pages (trial, STORY_PAGES = True): 180 live in docs/s/ (180 written or updated this run, 116 removed because their headline left the wire).
+Story pages (trial, STORY_PAGES = True): 184 live in docs/s/ (184 written or updated this run, 52 removed because their headline left the wire).
 
 | Feed | Section | Result | Items | With photo |
 |---|---|---|---|---|
-| BBC News: World | world | ok | 21 | 21 |
+| BBC News: World | world | ok | 22 | 22 |
 | BBC News: US & Canada | americas | ok | 26 | 26 |
 | BBC News: Latin America | americas | ok | 17 | 17 |
 | BBC News: Europe | europe | ok | 22 | 22 |
@@ -16,7 +16,7 @@ Story pages (trial, STORY_PAGES = True): 180 live in docs/s/ (180 written or upd
 | BBC News: Middle East | middle-east | ok | 28 | 28 |
 | BBC News: Asia | asia-pacific | ok | 17 | 17 |
 | BBC News: Business | business | ok | 49 | 49 |
-| BBC News: Entertainment & Arts | entertainment | ok | 20 | 20 |
+| BBC News: Entertainment & Arts | entertainment | ok | 21 | 21 |
 | Al Jazeera | world | ok | 25 | 0 |
 | The Guardian: World | world | ok | 45 | 45 |
 | The Guardian: Americas | americas | ok | 20 | 20 |
