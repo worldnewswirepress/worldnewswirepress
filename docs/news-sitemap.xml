@@ -2,6 +2,14 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://worldnewswirepress.com/germany-states-vote-review-afd-ban-bundesrat-working-group.html</loc>
+    <news:news>
+      <news:publication><news:name>World Newswire Press</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-18T13:49:00+00:00</news:publication_date>
+      <news:title>Germany’s States Vote to Study Banning the Far-Right AfD, the Country’s Most Popular Party, as 12 of 16 Back a Year-Long Review</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://worldnewswirepress.com/eu-fines-tiktok-record-1-9-billion-addictive-design-infinite-scroll.html</loc>
     <news:news>
       <news:publication><news:name>World Newswire Press</news:name><news:language>en</news:language></news:publication>
