@@ -2,6 +2,14 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://worldnewswirepress.com/ukraine-strikes-crimean-kerch-bridge-again-days-before-christmas-truce.html</loc>
+    <news:news>
+      <news:publication><news:name>World Newswire Press</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-19T03:50:00+00:00</news:publication_date>
+      <news:title>Ukraine Hits the Crimean Bridge Again, Russia Says, Halting Traffic on Putin’s Prize Link Days Before the Christmas Truces</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://worldnewswirepress.com/luigi-mangione-sentenced-35-years-federal-stalking-brian-thompson.html</loc>
     <news:news>
       <news:publication><news:name>World Newswire Press</news:name><news:language>en</news:language></news:publication>
