@@ -2,6 +2,14 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://worldnewswirepress.com/france-73000-protest-cost-of-living-370-arrests-70000-police.html</loc>
+    <news:news>
+      <news:publication><news:name>World Newswire Press</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-19T19:49:00+00:00</news:publication_date>
+      <news:title>73,000 March Across France on the Last Saturday Before Christmas as 70,000 Police Hold the Line and 370 Are Arrested</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://worldnewswirepress.com/rubio-clears-way-deport-4400-somali-refugees-without-green-cards.html</loc>
     <news:news>
       <news:publication><news:name>World Newswire Press</news:name><news:language>en</news:language></news:publication>
