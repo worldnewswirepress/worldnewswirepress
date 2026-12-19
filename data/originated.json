@@ -2,6 +2,26 @@
  "_note": "Our own stories. wire.py reads this list. A story appears on the site ONLY if signed_off_by is filled in and its embargo time (UTC, or null) has passed. kind: story | release. sponsored: true puts a SPONSORED label on every card and in the RSS title. lead: true makes it the homepage lead. Every image needs photo_credit, and its license is recorded in data/image-credits.json.",
  "articles": [
   {
+   "url": "france-73000-protest-cost-of-living-370-arrests-70000-police.html",
+   "kind": "story",
+   "section": "europe",
+   "tag": "Europe",
+   "lead": false,
+   "title": "73,000 March Across France on the Last Saturday Before Christmas as 70,000 Police Hold the Line and 370 Are Arrested",
+   "dek": "The Yellow Vests called it a ‘People’s Christmas’ and urged a repeat of October’s riots. Bans, checkpoints and water cannons kept the day mostly calm. Can a police wall answer anger over prices?",
+   "image": "img/wnp-france-protests-photo-web.jpg",
+   "image_alt": "The Monument to the Republic on Place de la République in Paris",
+   "photo_credit": "Photo: Léopold Morice, CC BY-SA 3.0, via Wikimedia Commons (Monument to the Republic, Place de la République, Paris; file photo)",
+   "social_image": "img/wnp-france-protests-photo-card.jpg",
+   "date": "2026-12-19",
+   "published": "2026-12-19T19:49:00+00:00",
+   "byline": "By the World Desk, World Newswire Press",
+   "byline_short": "World Desk",
+   "signed_off_by": "Terry Bryant (Breaking News Desk standing sign-off)",
+   "embargo": null,
+   "sponsored": false
+  },
+  {
    "url": "luigi-mangione-sentenced-35-years-federal-stalking-brian-thompson.html",
    "kind": "story",
    "section": "americas",
