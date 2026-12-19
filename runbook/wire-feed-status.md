@@ -2,9 +2,9 @@
 
 Rewritten by wire.py on every run. Plain English: which feeds answered on the latest run, which were dropped and why, and which of our stories are being held.
 
-Latest run: 2026-12-19 03:50 UTC. Feeds answering: 39 of 40. Wire items on the site: 2907.
+Latest run: 2026-12-19 07:56 UTC. Feeds answering: 38 of 40. Wire items on the site: 2823.
 
-Story pages (trial, STORY_PAGES = True): 200 live in docs/s/ (200 written or updated this run, 51 removed because their headline left the wire).
+Story pages (trial, STORY_PAGES = True): 199 live in docs/s/ (158 written or updated this run, 92 removed because their headline left the wire).
 
 | Feed | Section | Result | Items | With photo |
 |---|---|---|---|---|
@@ -16,7 +16,7 @@ Story pages (trial, STORY_PAGES = True): 200 live in docs/s/ (200 written or upd
 | BBC News: Middle East | middle-east | ok | 28 | 28 |
 | BBC News: Asia | asia-pacific | ok | 17 | 17 |
 | BBC News: Business | business | ok | 49 | 49 |
-| BBC News: Entertainment & Arts | entertainment | ok | 21 | 21 |
+| BBC News: Entertainment & Arts | entertainment | ok | 22 | 22 |
 | Al Jazeera | world | ok | 25 | 0 |
 | The Guardian: World | world | ok | 45 | 45 |
 | The Guardian: Americas | americas | ok | 20 | 20 |
@@ -46,7 +46,7 @@ Story pages (trial, STORY_PAGES = True): 200 live in docs/s/ (200 written or upd
 | Vatican News | faith-culture | ok | 50 | 50 |
 | BBC News: Technology | tech | ok | 21 | 21 |
 | Ars Technica | tech | ok | 20 | 20 |
-| The Register | tech | ok | 50 | 50 |
+| The Register | tech | dropped (no parseable items) | 0 | 0 |
 | TechCrunch | tech | ok | 20 | 0 |
 
 ## Held stories (not on any page, feed or sitemap)
