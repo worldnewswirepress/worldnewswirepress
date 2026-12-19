@@ -2,13 +2,13 @@
 
 Rewritten by wire.py on every run. Plain English: which feeds answered on the latest run, which were dropped and why, and which of our stories are being held.
 
-Latest run: 2026-12-19 18:29 UTC. Feeds answering: 38 of 40. Wire items on the site: 2645.
+Latest run: 2026-12-19 19:49 UTC. Feeds answering: 39 of 40. Wire items on the site: 2617.
 
-Story pages (trial, STORY_PAGES = True): 181 live in docs/s/ (177 written or updated this run, 117 removed because their headline left the wire).
+Story pages (trial, STORY_PAGES = True): 186 live in docs/s/ (186 written or updated this run, 39 removed because their headline left the wire).
 
 | Feed | Section | Result | Items | With photo |
 |---|---|---|---|---|
-| BBC News: World | world | ok | 26 | 26 |
+| BBC News: World | world | ok | 23 | 23 |
 | BBC News: US & Canada | americas | ok | 27 | 27 |
 | BBC News: Latin America | americas | ok | 17 | 17 |
 | BBC News: Europe | europe | ok | 22 | 22 |
@@ -32,7 +32,7 @@ Story pages (trial, STORY_PAGES = True): 181 live in docs/s/ (177 written or upd
 | CBC News: World | world | dropped (TimeoutError) | 0 | 0 |
 | Euronews | europe | ok | 50 | 0 |
 | Africanews | africa | ok | 50 | 50 |
-| ABC News (Australia) | asia-pacific | ok | 25 | 24 |
+| ABC News (Australia) | asia-pacific | ok | 25 | 25 |
 | South China Morning Post: World | world | ok | 50 | 50 |
 | South China Morning Post: Asia | asia-pacific | ok | 50 | 50 |
 | The Times of India: World | world | ok | 20 | 20 |
@@ -46,7 +46,7 @@ Story pages (trial, STORY_PAGES = True): 181 live in docs/s/ (177 written or upd
 | Vatican News | faith-culture | ok | 50 | 50 |
 | BBC News: Technology | tech | ok | 21 | 21 |
 | Ars Technica | tech | ok | 20 | 20 |
-| The Register | tech | dropped (HTTP 403) | 0 | 0 |
+| The Register | tech | ok | 50 | 50 |
 | TechCrunch | tech | ok | 20 | 0 |
 
 ## Held stories (not on any page, feed or sitemap)
