@@ -2,6 +2,78 @@
  "_note": "Last good wire items, so a run where every feed fails does not blank the site. Rewritten by wire.py every run.",
  "items": [
   {
+   "title": "France deploys police and imposes restrictions ahead of cost of living protests",
+   "link": "https://www.france24.com/en/france-deploys-police-and-imposes-restrictions-ahead-of-cost-of-living-protests",
+   "published": "2026-12-19T14:08:11+00:00",
+   "image": "https://s.france24.com/media/display/2f818458-fbb5-11f1-aab9-c96e65c7c051/w:1024/p:16x9/capture-442d3aa5.jpg",
+   "source": "France 24: World",
+   "section": "europe",
+   "summary": "Joseph Downing, Senior Lecturer in Politics and International Relations, is our guest."
+  },
+  {
+   "title": "War in Gaza: Displaced families face flooding and risk of disease",
+   "link": "https://www.france24.com/en/displaced-families-face-flooding-and-risk-of-disease-in-gaza",
+   "published": "2026-12-19T14:03:30+00:00",
+   "image": "https://s.france24.com/media/display/115b9ece-fbb4-11f1-a01e-dda51d11c6f2/w:1024/p:16x9/capture-a543ce83.jpg",
+   "source": "France 24: World",
+   "section": "middle-east",
+   "summary": "For several weeks, heavy rainfall has caused flooding across the Gaza Strip, where the humanitarian situation is already critical. More than one million Palestinians are currently living in tents, leaving them particularly vulnerable to the harsh weather conditions and their impact on infrastructure and health."
+  },
+  {
+   "title": "Refugee in Hull filmed beng kicked in face launches legal bid after police shut case",
+   "link": "https://www.theguardian.com/uk-news/2026/dec/19/sudanese-refugee-hull-legal-challenge-police-shut-assault-case",
+   "published": "2026-12-19T14:00:39+00:00",
+   "image": "https://i.guim.co.uk/img/media/651697c72be9f5fc5ff9203a4c66b4661d40a13e/527_0_5746_4596/master/5746.jpg?width=140&quality=85&auto=format&fit=max&s=766543d21aed66d83b1b46c30e6004bf",
+   "source": "The Guardian: World",
+   "section": "americas",
+   "summary": "Mustafa Yagoub Bashara was knocked unconscious by a white man in filmed attack Warning: this article contains graphic content that some people may find upsetting A Sudanese refugee who was kicked in the face by a white man and knocked unconscious has vowed to seek justice after police closed an investigation into the\u2026"
+  },
+  {
+   "title": "San Francisco hunger striker nears fourth week outside Anthropic: \u2018It\u2019s empowering\u2019",
+   "link": "https://www.theguardian.com/us-news/2026/dec/19/san-francisco-hunger-striker-anthropic",
+   "published": "2026-12-19T14:00:39+00:00",
+   "image": "https://i.guim.co.uk/img/media/44f13d3754e4dcc1611e79e468ce6683820f59c7/179_0_5356_4284/master/5356.jpg?width=140&quality=85&auto=format&fit=max&s=97f18d0468cf423f74ae02040fec867e",
+   "source": "The Guardian: World",
+   "section": "world",
+   "summary": "Elliot Callender, 22, says the OpenAI Hugging Face hack moved him to dedicate his time to activism Elliot Callender has been stationed on a busy street corner in downtown San Francisco for nearly a month. \u2026"
+  },
+  {
+   "title": "Joe and Lauren have jobs waiting in Australia. But thanks to visa go-slow, they\u2019re stuck in immigration limbo",
+   "link": "https://www.theguardian.com/australia-news/2026/dec/20/australia-uk-working-holiday-visa-rules-delays-processing-time-backpackers-albanese-labor-immigration",
+   "published": "2026-12-19T14:00:38+00:00",
+   "image": "https://i.guim.co.uk/img/media/cdd68f68a090bcf6adf848f66f380d78da21de2c/0_1460_3000_2400/master/3000.jpg?width=140&quality=85&auto=format&fit=max&s=a3e6dd33301233859d0d5ff3dc45ed80",
+   "source": "The Guardian: World",
+   "section": "asia-pacific",
+   "summary": "As Australia works to cut migration, young British travellers face personal and career turmoil amid delays on working holiday visas Hundreds of British working holidaymakers and young professionals have been waiting months to come to Australia, with a go-slow on visa approvals put in place by the Albanese government\u2026"
+  },
+  {
+   "title": "Modelling agencies urge fashion brands to disclose use of AI-generated models",
+   "link": "https://www.theguardian.com/technology/2026/dec/19/modelling-agencies-fears-fashion-brands-ai-generated-models",
+   "published": "2026-12-19T14:00:38+00:00",
+   "image": "https://i.guim.co.uk/img/media/1c9b166801e0c49e2bbada4d030d683e760d843c/0_334_1170_934/master/1170.jpg?width=140&quality=85&auto=format&fit=max&s=eb82542ed74431ecceaf897f2c915990",
+   "source": "The Guardian: World",
+   "section": "world",
+   "summary": "Models said to be worried for their futures as brands turn to the technology due to mounting cost pressures Leading modelling agencies say they are increasingly losing bookings because brand are choosing to use AI-generated images and are calling for brands to be forced to declare when the people advertising their\u2026"
+  },
+  {
+   "title": "China\u2019s Fujian carrier expands long-range strike mix with YJ-15 supersonic missile",
+   "link": "https://www.scmp.com/news/china/military/article/3378483/chinas-fujian-carrier-expands-long-range-strike-mix-yj-15-supersonic-missile",
+   "published": "2026-12-19T14:00:10+00:00",
+   "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/17/3824fc25-8e69-4dcd-bf9d-34299f69217f_af2e60d7.jpg?itok=42oYnb8a&v=1797498860",
+   "source": "South China Morning Post: World",
+   "section": "asia-pacific",
+   "summary": "China appears to have begun arming its carrier-based fighters with a new supersonic anti-ship missile, marking another step in the expansion of its naval aviation strike capabilities. \u2026"
+  },
+  {
+   "title": "Luigi Mangione sentenced to 35 years in prison for killing health insurance CEO",
+   "link": "https://www.france24.com/en/video/20261219-luigi-mangione-sentenced-to-35-years-in-prison-for-killing-health-insurance-ceo",
+   "published": "2026-12-19T13:52:17+00:00",
+   "image": "https://s.france24.com/media/display/d1179a2c-fbb1-11f1-8545-216aed18483f/w:1024/p:16x9/EN-20261219-141103-141228-CS.jpg",
+   "source": "France 24: World",
+   "section": "americas",
+   "summary": "Luigi Mangione was sentenced to more than 35 years in prison Friday for stalking and killing UnitedHealthcare CEO Brian Thompson, whose shooting rattled corporate America and tapped into the public\u2019s anger over the U.S. health insurance industry."
+  },
+  {
    "title": "Wang Yi calls for joint AI guard rails as China-led body holds first plenary session",
    "link": "https://www.scmp.com/news/china/diplomacy/article/3378722/wang-yi-calls-joint-ai-guard-rails-china-led-body-holds-first-plenary-session",
    "published": "2026-12-19T13:49:50+00:00",
@@ -11,16 +83,34 @@
    "summary": "Chinese Foreign Minister Wang Yi called for joint efforts to avoid unrestrained AI development as the World Artificial Intelligence Cooperation Organisation (Waico) held its inaugural council meeting in Shanghai on Saturday. \u2026"
   },
   {
+   "title": "Fresh nationwide protests in France, thousands of police officers deployed",
+   "link": "https://www.france24.com/en/fresh-nationwide-protests-in-france-thousands-of-police-officers-deployed",
+   "published": "2026-12-19T13:47:07+00:00",
+   "image": "https://s.france24.com/media/display/2a774edc-fbb2-11f1-8da0-c96e65c7c051/w:1024/p:16x9/EN-20261219-143103-143440-CS.jpg",
+   "source": "France 24: World",
+   "section": "europe",
+   "summary": "Carys Garland is live from Paris."
+  },
+  {
    "title": "EU chief condemns 'Russian drone attacks' on commercial vessels in Romanian waters",
    "link": "https://www.france24.com/en/europe/20261219-eu-chief-condemns-russian-drone-attacks-on-commercial-vessels-in-romanian-waters",
    "published": "2026-12-19T13:42:54+00:00",
    "image": "https://s.france24.com/media/display/37721ad8-fbb0-11f1-aec7-216aed18483f/w:1024/p:16x9/2026-12-18T155649Z-605160640-RC2FAPA138KO-RTRMADP-3-UKRAINE-CRISIS-ROMANIA-BLACKSEA.jpg",
    "source": "France 24: World",
    "section": "europe",
-   "summary": "EU's chief Antonio Costa on Saturday condemned drone attacks against three merchant ships in the Black Sea, off the coast of Romania. Russia was \u201c\u2060without a doubt\u2060\u201d behind the drone strikes which were carried out on Friday, Romanian President Nicusor Dan said earlier."
+   "summary": "The President of the European Council Antonio Costa on Saturday condemned drone attacks against three merchant ships in the Black Sea, off the coast of Romania. Russia was \u201c\u2060without a doubt\u2060\u201d behind the drone strikes which were carried out on Friday, Romanian President Nicusor Dan said earlier."
   },
   {
-   "title": "Married at First Sight UK contestants demand wider investigation into welfare on show",
+   "title": "Nepal, Syria press Israel for accountability over peacekeepers\u2019 deaths",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/19/nepal-syria-press-israel-for-accountability-over-peacekeepers-deaths?traffic_source=rss",
+   "published": "2026-12-19T13:41:45+00:00",
+   "image": "",
+   "source": "Al Jazeera",
+   "section": "middle-east",
+   "summary": "Nepal and Syria are demanding accountability from Israel over the killing of four Nepali peacekeepers this week."
+  },
+  {
+   "title": "Married at First Sight UK contestants demand wider investigation into show\u2019s welfare",
    "link": "https://www.theguardian.com/media/2026/dec/19/married-at-first-sight-uk-contestants-demand-wider-investigation-into-welfare-on-show",
    "published": "2026-12-19T13:34:33+00:00",
    "image": "https://i.guim.co.uk/img/media/a6b67ef3e1652e2fd5bcd2d331cbf005965d2bc1/66_0_4778_3824/master/4778.jpg?width=140&quality=85&auto=format&fit=max&s=82d5665e2c417e4046b6e722e1691a24",
@@ -791,7 +881,7 @@
    "image": "",
    "source": "DW: Top Stories",
    "section": "europe",
-   "summary": "Germany is honoring the victims of a terror attack on Christmas revelers 10 years ago. Chancellor Friedrich Merz says it \"left deep wounds.\" Berlin has also secured part ownership of Franco-German tank manufacturer KNDS."
+   "summary": "Germany is honoring the victims of a terror attack on Christmas revelers 10 years ago. Chancellor Friedrich Merz says it \"left deep wounds.\" DW has more."
   },
   {
    "title": "How a $10bn US veterans health records contract became $27bn with Oracle",
@@ -1514,13 +1604,13 @@
    "summary": ""
   },
   {
-   "title": "Live: New protests get under way across France amid fears of a repeat of October unrest",
+   "title": "Live: Police checks target French protest hotspots, gathering dispersed at Montmartre",
    "link": "https://www.france24.com/en/france/20261219-live-france-70-000-police-gendarmes-protests-october-17-unrest-demonstrations-cost-of-living-students",
    "published": "2026-12-19T07:29:50+00:00",
-   "image": "https://s.france24.com/media/display/cf7cf1da-fba7-11f1-9ea7-c96e65c7c051/w:1024/p:16x9/AP26353435243253.jpg",
+   "image": "https://s.france24.com/media/display/bcc7994e-fbb3-11f1-b7c9-93f4f5b28d02/w:1024/p:16x9/AFP-20261219-E2ZP62J-v1-HighRes-FranceSocialDemo.jpg",
    "source": "France 24: World",
    "section": "europe",
-   "summary": "Some 70,000 police officers were deployed across France on Saturday as authorities and shop owners braced for a new wave of protests that some organisers hope will become a \u201cnew October 17\u201d, in reference to the unrest that led to widespread violence and looting two months ago. \u2026"
+   "summary": "Some 70,000 police officers deployed across France on Saturday for a new round of protests amid fears of unrest that could rival that seen on October 17, the most violent single day since demonstrations began in September. \u2026"
   },
   {
    "title": "US says thousands of Somali refugees could be deported",
@@ -24471,222 +24561,6 @@
    "source": "The Times of India: Top Stories",
    "section": "asia-pacific",
    "summary": "Yashasvi Jaiswal was open to exploring a move away from Rajasthan Royals, with the franchise also holding discussions over his future, head coach Kumar Sangakkara has confirmed. \u2026"
-  },
-  {
-   "title": "Travelodge criticised for ending bookings for rough sleepers",
-   "link": "https://www.bbc.co.uk/news/articles/c91436106dleo?at_medium=RSS&at_campaign=rss",
-   "published": "2026-12-16T14:12:01+00:00",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2594/live/1f362970-f94c-11f1-91f0-89536d3253f4.jpg",
-   "source": "BBC News: Business",
-   "section": "business",
-   "summary": "The budget chain said their hotels were not suitable places to house people brought in from the streets who often had \"complex needs\"."
-  },
-  {
-   "title": "Cuba announces Presidential pardon for more than 700 prisoners for Christmas",
-   "link": "https://www.vaticannews.va/en/world/news/2026-12/cuba-announces-presidential-pardon-700-prisoners-for-christmas.html",
-   "published": "2026-12-16T14:11:00+00:00",
-   "image": "https://www.vaticannews.va/content/dam/vaticannews/agenzie/images/afp/2025/01/16/17/1737046425996.jpg/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
-   "source": "Vatican News",
-   "section": "faith-culture",
-   "summary": "The government passed the measure, also in view of the cordial relations between Cuba and the Holy See. Since 2011, almost 11,000 people are said to have benefited from similar pardons. Read all"
-  },
-  {
-   "title": "US police chase fleeing truck in California, recover $200m worth of stolen Nvidia chips",
-   "link": "https://timesofindia.indiatimes.com/world/us/us-police-chase-fleeing-truck-in-california-recover-200-million-worth-of-stolen-nvidia-chips/articleshow/136793600.cms",
-   "published": "2026-12-16T14:06:02+00:00",
-   "image": "",
-   "source": "The Times of India: Top Stories",
-   "section": "asia-pacific",
-   "summary": ""
-  },
-  {
-   "title": "How Gisele B\u00fcndchen\u2019s fearless choices helped Tom Brady grow beyond football",
-   "link": "https://timesofindia.indiatimes.com/sports/nfl/news/im-the-one-that-had-to-go-how-gisele-bndchens-fearless-spirit-and-unconventional-choices-helped-tom-brady-grow-beyond-football/articleshow/136779108.cms",
-   "published": "2026-12-16T14:05:00+00:00",
-   "image": "",
-   "source": "The Times of India: Top Stories",
-   "section": "asia-pacific",
-   "summary": "Tom Brady said Gisele B\u00fcndchen broadened his view of life beyond football. After leaving home at 14, moving to Japan at 16, and settling in New York at 17, she built a modelling career with a willingness to take risks. In a 2019 interview, Brady said her perspective challenged his preference for structure. \u2026"
-  },
-  {
-   "title": "Zelenskyy offers to step down: What will it take to end Russia-Ukraine war?",
-   "link": "https://www.aljazeera.com/news/2026/12/16/zelenskyy-offers-to-step-down-what-will-it-take-to-end-russia-ukraine-war?traffic_source=rss",
-   "published": "2026-12-16T14:04:07+00:00",
-   "image": "",
-   "source": "Al Jazeera",
-   "section": "europe",
-   "summary": "Both Russia and Ukraine agree to three 48-hour ceasefires to take place this month and January."
-  },
-  {
-   "title": "Cricket: Why IPL players are being poached by Pakistan",
-   "link": "https://www.dw.com/en/cricket-why-ipl-players-are-being-poached-by-pakistan/a-80239545?maca=en-rss-en-top-1022-rdf",
-   "published": "2026-12-16T14:03:00+00:00",
-   "image": "",
-   "source": "DW: Top Stories",
-   "section": "asia-pacific",
-   "summary": "Since its inception, the Indian Premier League (IPL) has been the preferred destination for the world's best T20 cricketers. But now the rival Pakistan Super League is luring top foreign talent away from India."
-  },
-  {
-   "title": "Elevated metal levels found in blood tests of residents near NSW goldmine, sparking calls for investigation",
-   "link": "https://www.theguardian.com/australia-news/2026/dec/17/elevated-metal-levels-found-in-blood-tests-of-residents-near-nsw-goldmine-sparking-calls-for-investigation",
-   "published": "2026-12-16T14:00:41+00:00",
-   "image": "https://i.guim.co.uk/img/media/657663fbc1e5be802d589d7a7a0d47af1ec43e33/296_0_4560_3648/master/4560.jpg?width=140&quality=85&auto=format&fit=max&s=08cf7926f3986ae750111348426970cf",
-   "source": "The Guardian: World",
-   "section": "asia-pacific",
-   "summary": "Cadia community group says \u2018we need to identify the source\u2019 after voluntary tests find raised levels of nickel and molybdenum Get our breaking news email , free app or daily news podcast Residents near a New South Wales goldmine have called for an independent investigation after voluntary blood tests detected elevated\u2026"
-  },
-  {
-   "title": "Cost of giving: games and console prices rise by 20% in past year, ABS finds",
-   "link": "https://www.theguardian.com/business/2026/dec/17/game-console-prices-rise-20-percent-abs-australia",
-   "published": "2026-12-16T14:00:40+00:00",
-   "image": "https://i.guim.co.uk/img/media/06cade57e20a1f1009ebd734d5e605a4bfb26d7a/634_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=663d6c9044de0868c11ba552a8c3b9e7",
-   "source": "The Guardian: World",
-   "section": "asia-pacific",
-   "summary": "Price of most categories of gifts rising at fraction of broader inflation \u2013 apart from one big exception, driven by booming demand for memory chips Get our breaking news email , free app or daily news podcast This Christmas is a great time to reintroduce your children and loved ones to books, buy them some new clothes\u2026"
-  },
-  {
-   "title": "Will Trump\u2019s olive branches on chips and Taiwan survive the new Congress?",
-   "link": "https://www.scmp.com/news/china/diplomacy/article/3378353/will-trumps-olive-branches-chips-and-taiwan-survive-new-congress",
-   "published": "2026-12-16T14:00:09+00:00",
-   "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/17/26b878a2-cebe-4b3e-bcc6-f4b624d06504_b5b165c1.jpg?itok=4F8e7Mpg&v=1797467385",
-   "source": "South China Morning Post: World",
-   "section": "asia-pacific",
-   "summary": "Chinese President Xi Jinping\u2019s fourth meeting of the year with Donald Trump ended with some conciliatory signals from the US leader on Taiwan and chip exports. This suggested both sides were committed to building what they have called a constructive relationship of strategic stability, analysts said, but that\u2026"
-  },
-  {
-   "title": "Microsoft extends classic Outlook's life support to at least 2035",
-   "link": "https://www.theregister.com/saas/2026/12/16/microsoft-extends-classic-outlooks-life-support-to-at-least-2035/5317008",
-   "published": "2026-12-16T14:00:00+00:00",
-   "image": "https://image.theregister.com/?imageId=5237731&width=800",
-   "source": "The Register",
-   "section": "tech",
-   "summary": "Automatic migration shelved as Redmond insists new client enjoys 'strong adoption'"
-  },
-  {
-   "title": "Adobe will let Photoshop and Lightroom users turn off generative AI",
-   "link": "https://techcrunch.com/2026/12/16/adobe-will-let-photoshop-and-lightroom-users-turn-off-generative-ai/",
-   "published": "2026-12-16T14:00:00+00:00",
-   "image": "",
-   "source": "TechCrunch",
-   "section": "tech",
-   "summary": "Adobe's new setting will turn off features like Generative Fill. The move follows complaints from photographers over AI editing tools and concerns about the authenticity of their images."
-  },
-  {
-   "title": "Cannes Grand Prix Winner Andrey Zvyagintsev Gets Complete Retrospective at New York\u2019s Metrograph (EXCLUSIVE)",
-   "link": "https://variety.com/2026/film/news/cannes-winner-andrey-zvyagintsev-metrograph-retrospective-1236976399/",
-   "published": "2026-12-16T14:00:00+00:00",
-   "image": "https://variety.com/wp-content/uploads/2026/12/Andrey-Zvyagintsev1.jpg",
-   "source": "Variety",
-   "section": "entertainment",
-   "summary": "Every feature Andrey Zvyagintsev has made, from his Venice Golden Lion-winning debut \u201cThe Return\u201d to his Cannes Grand Prix winner \u201cMinotaur,\u201d will screen at New York\u2019s Metrograph in a complete retrospective running Jan. 8 to Jan. 24. \u2026"
-  },
-  {
-   "title": "Celine Dion Follow-Up Documentary to Premiere on Prime Video",
-   "link": "https://variety.com/2026/music/news/celine-dion-documentary-prime-video-1236976346/",
-   "published": "2026-12-16T14:00:00+00:00",
-   "image": "https://variety.com/wp-content/uploads/2026/12/download_d174ec.png",
-   "source": "Variety",
-   "section": "entertainment",
-   "summary": "Prime Video has set a second documentary centered on Celine Dion, titled \u201cCeline Dion: I Will Go On,\u201d following the successful release of \u201cI Am: Celine Dion\u201d in 2024. The new documentary will pick up where the first left off and follow Dion\u2019s journey to her triumphant Paris return. \u2026"
-  },
-  {
-   "title": "Celine Dion Sets Another Documentary At Amazon",
-   "link": "https://deadline.com/2026/12/celine-dion-documentary-amazon-1237251536/",
-   "published": "2026-12-16T14:00:00+00:00",
-   "image": "https://deadline.com/wp-content/uploads/2026/12/split-image-1920_c4ed69.jpg",
-   "source": "Deadline",
-   "section": "entertainment",
-   "summary": "In 2024, Amazon debuted I Am: Celine Dion, which explored the singer\u2019s career and her health struggles. The streamer is now going back to the Dion well with another documentary about the Canadian star. It has set Celine Dion: I Will Go On from Irene Taylor, who directed I Am: Celine Dion, which, at the"
-  },
-  {
-   "title": "\u2018The Lincoln Lawyer\u2019 Sets Premiere Date For Fifth & Final Season As First-Look Images Drop",
-   "link": "https://deadline.com/2026/12/the-lincoln-lawyer-premiere-date-season-5-photos-1237251758/",
-   "published": "2026-12-16T14:00:00+00:00",
-   "image": "https://deadline.com/wp-content/uploads/2026/12/lincoln-lawyer.jpg",
-   "source": "Deadline",
-   "section": "entertainment",
-   "summary": "EXCLUSIVE: Manuel Garcia-Rulfo is back as Mickey Haller on The Lincoln Lawyer for one last season, premiering on February 11th on Netflix. The fifth and final season of the series, from Ted Humphrey and Dailyn Rodriguez, will consist of 10 episodes and will be inspired by the seventh book in The Lincoln Lawyer series\u2026"
-  },
-  {
-   "title": "\u2018King Coal\u2019 Filmmaker Elaine McMillion Sheldon To Curate Full Frame\u2019s 2027 Thematic Program",
-   "link": "https://deadline.com/2026/12/elaine-mcmillion-sheldon-full-frame-2027-thematic-program-1237251951/",
-   "published": "2026-12-16T14:00:00+00:00",
-   "image": "https://deadline.com/wp-content/uploads/2026/12/GettyImages-1458835112-e1797426914983.jpg",
-   "source": "Deadline",
-   "section": "entertainment",
-   "summary": "EXCLUSIVE: Documentary filmmaker Elaine McMillion Sheldon will curate the Full Frame Documentary Film Festival\u2019s 2027 Thematic Program. Each year, Full Frame chooses a different artist to helm its annual Thematic Program, inviting the guest curator to select a repertory film lineup centered around a unique theme. \u2026"
-  },
-  {
-   "title": "WGA East Reveals 2026 Showrunner Academy Graduates",
-   "link": "https://deadline.com/2026/12/wga-east-2026-showrunner-academy-graduates-1237251874/",
-   "published": "2026-12-16T14:00:00+00:00",
-   "image": "",
-   "source": "Deadline",
-   "section": "entertainment",
-   "summary": "EXCLUSIVE: The Writers Guild of America East has revealed the graduates of its 2026 Showrunner Academy. Deadline can exclusively unveil this year\u2019s graduating class: Adam Lowitt, Alexis Scheer, Ariana (Ari) Basile, Brendan Fitzgibbons, Daniel Campbell, Elias Plagianos, Emily Jenkins (aka E. \u2026"
-  },
-  {
-   "title": "Greetings from India's Himalayan village dotted with 'ghost houses'",
-   "link": "https://www.npr.org/2026/12/16/nx-s1-6079928/india-ghost-houses",
-   "published": "2026-12-16T13:58:16+00:00",
-   "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/1920x1080+0+0/resize/1920x1080!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F6d%2Fe0%2Fe6926a97438cbda8ba8ea964246f%2Ffarflungpostcard-ghosthouses.jpg",
-   "source": "NPR: World",
-   "section": "asia-pacific",
-   "summary": "In the Himalayas near India's border with China, clusters of concrete structures have sprung up that nobody lives in. The locals call them \"ghost houses.\""
-  },
-  {
-   "title": "Finland\u2019s food bank queues get longer as inflation, aid cuts bite",
-   "link": "https://www.scmp.com/news/world/europe/article/3378366/finlands-food-bank-queues-get-longer-inflation-aid-cuts-bite",
-   "published": "2026-12-16T13:56:57+00:00",
-   "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/16/802d4619-5497-4d4b-a88f-b0b494303821_9c347896.jpg?itok=nZ0atSvs&v=1797429412",
-   "source": "South China Morning Post: World",
-   "section": "americas",
-   "summary": "On a cold December afternoon, hundreds queued outside a church in central Helsinki, where welfare cuts have increased the number of people relying on food banks. \u2026"
-  },
-  {
-   "title": "\u2018Give Me Some Sugah\u2019 Review: Taraji P. Henson\u2019s Personality Powers a Netflix Confection of Faith, Family and Flour",
-   "link": "https://variety.com/2026/film/reviews/give-me-some-sugah-review-taraji-p-henson-1236976427/",
-   "published": "2026-12-16T13:56:16+00:00",
-   "image": "https://variety.com/wp-content/uploads/2026/12/MCDGIME_ZX007.jpg",
-   "source": "Variety",
-   "section": "entertainment",
-   "summary": "The signature recipe that helped propel Give Me Some Sugah \u2014 the real-life Chicago bakery that lends this cheery, Tyler Perry-produced Netflix original its name \u2014 and its founder Lenore Lindsey to viral fame was for pecan and potato chip cookies: a crunchy treat that took off on its apparently addictive balance of\u2026"
-  },
-  {
-   "title": "Indonesia: Four-year-old girl's unusual bond with a six-metre python",
-   "link": "http://www.africanews.com/2026/12/16/indonesia-four-year-old-girls-unusual-bond-with-a-six-metre-python/",
-   "published": "2026-12-16T13:54:55+00:00",
-   "image": "http://images.euronews.com/articles/stories/10/03/77/28/640x360_cmsv2_9475d8f7-6747-5730-a604-8c8b274d7668-10037728.jpg?1797428028",
-   "source": "Africanews",
-   "section": "africa",
-   "summary": "A six-metre-long python weighing 100 kilograms has become an unlikely attraction for children in the village of Cipeundeuy, near Subang, in West Java. Among them is four-year-old Neng Ambar, whose father, Abdul Azis Albar, has raised the reptile, named Abo, since it hatched 12 years ago."
-  },
-  {
-   "title": "Indonesia: Four-year-old girl's unusual bond with a six-metre python",
-   "link": "https://www.euronews.com/video/2026/12/16/indonesia-four-year-old-girls-unusual-bond-with-a-six-metre-python",
-   "published": "2026-12-16T13:54:46+00:00",
-   "image": "",
-   "source": "Euronews",
-   "section": "europe",
-   "summary": "A six-metre-long python weighing 100 kilograms has become an unlikely attraction for children in the village of Cipeundeuy, near Subang, in West Java. Among them is four-year-old Neng Ambar, whose father, Abdul Azis Albar, has raised the reptile, named Abo, since it hatched 12 years ago."
-  },
-  {
-   "title": "Mel Gibson\u2019s \u2018Resurrection of the Christ\u2019 Already Building Buzz With Italian Exhibitors, Says RAI Cinema Chief as 2027 Lineup Unveiled",
-   "link": "https://variety.com/2026/film/global/mel-gibson-resurrection-of-the-christ-buzz-rai-cinema-lineup-1236973783/",
-   "published": "2026-12-16T13:53:13+00:00",
-   "image": "https://variety.com/wp-content/uploads/2026/06/The-Resurrection-of-Christ.jpg",
-   "source": "Variety",
-   "section": "entertainment",
-   "summary": "Italian exhibitors have high expectations for Mel Gibson\u2019s \u201cThe Resurrection of the Christ,\u201d according to RAI Cinema chief Paolo Del Brocco. His recent lineup presentation included a promotional featurette with sneak peak footage, in which Gibson touts the two-part biblical drama shot at Rome\u2019s Cinecitt\u00e0 studios and\u2026"
-  },
-  {
-   "title": "UnitedHealth restructures PBM as standalone unit, issues mixed 2027 outlook",
-   "link": "https://www.cnbc.com/2026/12/15/unitedhealth-2027-financial-outlook.html",
-   "published": "2026-12-16T13:52:39+00:00",
-   "image": "",
-   "source": "CNBC: World Markets",
-   "section": "business",
-   "summary": ""
   }
  ]
 }
