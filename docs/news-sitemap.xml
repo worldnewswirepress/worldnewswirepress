@@ -57,12 +57,4 @@
       <news:title>‘Shop Normally’: Australia Tells Shoppers Not to Stockpile as a Wave of Cyber-Attacks Empties Woolworths Shelves and Shuts Its Online Store Into 2027</news:title>
     </news:news>
   </url>
-  <url>
-    <loc>https://worldnewswirepress.com/supreme-court-hear-trump-appeal-e-jean-carroll-83-million-defamation-verdict.html</loc>
-    <news:news>
-      <news:publication><news:name>World Newswire Press</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-16T23:56:00+00:00</news:publication_date>
-      <news:title>Supreme Court Agrees to Hear Trump’s Bid to Wipe Out E. Jean Carroll’s $83.3 Million Defamation Verdict</news:title>
-    </news:news>
-  </url>
 </urlset>
