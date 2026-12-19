@@ -2,6 +2,14 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://worldnewswirepress.com/tel-aviv-riot-netanyahu-vows-topple-eisenkot-government.html</loc>
+    <news:news>
+      <news:publication><news:name>World Newswire Press</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-19T23:50:00+00:00</news:publication_date>
+      <news:title>Netanyahu Vows to Bring Down Israel’s New Government as His Tel Aviv Rally Turns Violent, With Fires on the Highway and Dozens Hurt</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://worldnewswirepress.com/france-73000-protest-cost-of-living-370-arrests-70000-police.html</loc>
     <news:news>
       <news:publication><news:name>World Newswire Press</news:name><news:language>en</news:language></news:publication>
@@ -47,14 +55,6 @@
       <news:publication><news:name>World Newswire Press</news:name><news:language>en</news:language></news:publication>
       <news:publication_date>2026-12-18T03:50:00+00:00</news:publication_date>
       <news:title>Europe Hits TikTok With a Record €1.9 Billion Fine Over Its ‘Addictive’ Design and Orders It to Rein In Infinite Scroll</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://worldnewswirepress.com/lutnick-senate-hearing-nvidia-chips-china-alice-huang-indictment.html</loc>
-    <news:news>
-      <news:publication><news:name>World Newswire Press</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-17T23:50:00+00:00</news:publication_date>
-      <news:title>‘You’re Hurting Your Country’: Senators From Both Parties Grill Howard Lutnick Over How Nvidia’s AI Chips Ended Up in China</news:title>
     </news:news>
   </url>
 </urlset>
