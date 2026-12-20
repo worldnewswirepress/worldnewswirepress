@@ -2,9 +2,9 @@
 
 Rewritten by wire.py on every run. Plain English: which feeds answered on the latest run, which were dropped and why, and which of our stories are being held.
 
-Latest run: 2026-12-20 22:25 UTC. Feeds answering: 39 of 40. Wire items on the site: 2177.
+Latest run: 2026-12-20 23:48 UTC. Feeds answering: 38 of 40. Wire items on the site: 2150.
 
-Story pages (trial, STORY_PAGES = True): 189 live in docs/s/ (168 written or updated this run, 57 removed because their headline left the wire).
+Story pages (trial, STORY_PAGES = True): 192 live in docs/s/ (192 written or updated this run, 26 removed because their headline left the wire).
 
 | Feed | Section | Result | Items | With photo |
 |---|---|---|---|---|
@@ -23,10 +23,10 @@ Story pages (trial, STORY_PAGES = True): 189 live in docs/s/ (168 written or upd
 | The Guardian: Africa | africa | ok | 20 | 20 |
 | The Guardian: Middle East | middle-east | ok | 20 | 20 |
 | The Guardian: Asia-Pacific | asia-pacific | ok | 20 | 20 |
-| NPR: World | world | ok | 10 | 8 |
+| NPR: World | world | ok | 10 | 7 |
 | DW: Top Stories | world | ok | 21 | 0 |
 | DW: Business | business | ok | 20 | 0 |
-| France 24: World | world | ok | 24 | 23 |
+| France 24: World | world | dropped (no parseable items) | 0 | 0 |
 | France 24: Africa | africa | ok | 30 | 29 |
 | France 24: Middle East | middle-east | ok | 30 | 30 |
 | CBC News: World | world | dropped (TimeoutError) | 0 | 0 |
@@ -35,8 +35,8 @@ Story pages (trial, STORY_PAGES = True): 189 live in docs/s/ (168 written or upd
 | ABC News (Australia) | asia-pacific | ok | 25 | 25 |
 | South China Morning Post: World | world | ok | 50 | 50 |
 | South China Morning Post: Asia | asia-pacific | ok | 50 | 50 |
-| The Times of India: World | world | ok | 20 | 19 |
-| The Times of India: Top Stories | asia-pacific | ok | 47 | 0 |
+| The Times of India: World | world | ok | 20 | 20 |
+| The Times of India: Top Stories | asia-pacific | ok | 48 | 0 |
 | The Japan Times | asia-pacific | ok | 30 | 30 |
 | CNBC: World Markets | business | ok | 30 | 0 |
 | Variety | entertainment | ok | 10 | 10 |
