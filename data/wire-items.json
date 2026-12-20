@@ -2,13 +2,121 @@
  "_note": "Last good wire items, so a run where every feed fails does not blank the site. Rewritten by wire.py every run.",
  "items": [
   {
+   "title": "\ud83d\udd34 French authorities foiled attack targeting political figures and media outlets, interior minister says",
+   "link": "https://www.france24.com/en/france/20261220-french-interior-minister-nunez-says-foiled-terrorist-plot-targeted-political-figures-and-media-outlets",
+   "published": "2026-12-20T13:44:40+00:00",
+   "image": "",
+   "source": "France 24: World",
+   "section": "europe",
+   "summary": ""
+  },
+  {
    "title": "Israel security minister accuses Netanyahu of fuelling \u2018violence and chaos\u2019 after protesters injure police \u2013 latest updates",
    "link": "https://www.theguardian.com/world/live/2026/dec/20/israel-benjamin-netanyahu-protests-gadi-eisenkot-tel-aviv-yair-golan-police-injured-latest-news-updates",
-   "published": "2026-12-20T13:14:55+00:00",
+   "published": "2026-12-20T13:42:38+00:00",
    "image": "https://i.guim.co.uk/img/media/202b341a9a412a4f66b9f06855986cf44aae0e6d/500_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=edebd81e43469b8abaaf4b6af44f6274",
    "source": "The Guardian: Middle East",
    "section": "middle-east",
    "summary": "At least 45 people were injured after a night of protests stoked by former leader Benjamin Netanyahu We have video from the streets of Tel Aviv yesterday, where violent protesters wounded a number of police officers. \u2026"
+  },
+  {
+   "title": "Hezbollah supporters stream into Beirut for anti-government protest",
+   "link": "https://www.npr.org/2026/12/20/g-s1-160581/hezbollah-supporters-stream-into-beirut-anti-government-protest",
+   "published": "2026-12-20T13:41:34+00:00",
+   "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/7842x5228+0+0/resize/7842x5228!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F26%2F8a%2Fcfce4f3242f59b2aa318f796a9ee%2Fap26354332692069.jpg",
+   "source": "NPR: World",
+   "section": "middle-east",
+   "summary": "Thousands of supporters of the Lebanese militant group Hezbollah on Sunday held their largest anti-government demonstrations in weeks in Beirut as a power struggle between the two sides intensifies."
+  },
+  {
+   "title": "Christmas cheer in Indonesia masks fears for religious freedom",
+   "link": "https://www.france24.com/en/christmas-cheer-in-indonesia-masks-fears-for-religious-freedom",
+   "published": "2026-12-20T13:33:48+00:00",
+   "image": "https://s.france24.com/media/display/e1a432e8-fc78-11f1-8d86-dda51d11c6f2/w:1024/p:16x9/EN-20261220-132227-132401-CS.jpg",
+   "source": "France 24: World",
+   "section": "americas",
+   "summary": "Hijab-clad women sell tinsel and Santa hats for Christmas at a market in Jakarta -- a show of religious tolerance in the world's largest Muslim-majority country that critics say hides a painful reality."
+  },
+  {
+   "title": "US Vice President JD Vance booed and heckled during his speech",
+   "link": "https://www.france24.com/en/us-vice-president-jd-vance-booed-and-heckled-during-his-speech",
+   "published": "2026-12-20T13:31:31+00:00",
+   "image": "https://s.france24.com/media/display/a7ae8f08-fc77-11f1-91c3-dda51d11c6f2/w:1024/p:16x9/EN-20261220-140818-141008-CS.jpg",
+   "source": "France 24: World",
+   "section": "americas",
+   "summary": "Vice President JD Vance fought through boos and heckles on Saturday at Turning Point USA\u2019s annual convention as he acknowledged young conservatives' simmering disappointment, dismissed his critics as \u201ca few ankle biters\" and encouraged Republicans to confront corporate interests that he accused of taking advantage of\u2026"
+  },
+  {
+   "title": "Ukraine launches fresh attack on Kerch bridge as Russia-Europe tensions rise",
+   "link": "https://www.theguardian.com/world/2026/dec/20/ukraine-fresh-attack-kerch-bridge-russia-europe-tensions",
+   "published": "2026-12-20T13:30:12+00:00",
+   "image": "https://i.guim.co.uk/img/media/3163c314c6715f970868debfa10e8bd805cd52d0/1627_0_7062_5650/master/7062.jpg?width=140&quality=85&auto=format&fit=max&s=b75846d9becd9ffa8e04b41a3a57f517",
+   "source": "The Guardian: World",
+   "section": "europe",
+   "summary": "Series of incidents in Europe signal an apparent steep escalation of Moscow\u2019s war on Ukraine beyond the frontline Ukraine launched a fresh attack on the Kerch bridge connecting annexed Crimea to Russia on Sunday for the second time in three days, as a series of incidents elsewhere in Europe strongly indicated that\u2026"
+  },
+  {
+   "title": "Go vs. Rust: PlanetScale programmer helps you pick your poison",
+   "link": "https://www.theregister.com/devops/2026/12/20/go-vs-rust-planetscale-programmer-helps-you-pick-your-poison/5317840",
+   "published": "2026-12-20T13:30:00+00:00",
+   "image": "https://image.theregister.com/?imageId=5317854&width=800",
+   "source": "The Register",
+   "section": "tech",
+   "summary": "Sluggish builds or garbage-collected chaos"
+  },
+  {
+   "title": "US Senate confirms more than 100 Trump's executive branch nominees",
+   "link": "https://www.france24.com/en/us-senate-confirms-more-than-100-trump-s-executive-branch-nominees",
+   "published": "2026-12-20T13:28:53+00:00",
+   "image": "https://s.france24.com/media/display/f57c475c-fc77-11f1-834b-c96e65c7c051/w:1024/p:16x9/EN-20261220-121030-121205-CS.jpg",
+   "source": "France 24: World",
+   "section": "americas",
+   "summary": "The US Senate \u2060on Sunday confirmed Capital \u200bOne executive Brian Johnson to lead the Consumer Financial Protection Bureau, potentially allowing him to decide whether to pursue the \u200bTrump administration's court battle for permission to dismiss hundreds of employees and drastically shrink the agency."
+  },
+  {
+   "title": "Iran-backed Houthis strike Jeddah gas company, Saudi-led coalition says",
+   "link": "https://www.cnbc.com/2026/12/20/houthis-strike-saudi-gas-company.html",
+   "published": "2026-12-20T13:26:34+00:00",
+   "image": "",
+   "source": "CNBC: World Markets",
+   "section": "business",
+   "summary": "The coalition said the drone struck liquefied petroleum gas company Khazeen in the western Saudi Arabian port city of Jeddah."
+  },
+  {
+   "title": "Arsenal vs Manchester United LIVE: Premier League",
+   "link": "https://www.aljazeera.com/sports/liveblog/2026/12/20/arsenal-vs-manchester-united-live-english-premier-league?traffic_source=rss",
+   "published": "2026-12-20T13:24:25+00:00",
+   "image": "",
+   "source": "Al Jazeera",
+   "section": "world",
+   "summary": "Follow updates, with live buildup and team news coverage from our text commentary stream as Bruno Fernandes headlines."
+  },
+  {
+   "title": "Unvaccinated girl, 6, critical with flu as Hong Kong warns of winter surge",
+   "link": "https://www.scmp.com/news/hong-kong/health-environment/article/3378771/unvaccinated-girl-6-critical-flu-hong-kong-warns-winter-surge",
+   "published": "2026-12-20T13:23:52+00:00",
+   "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/20/19ed72ea-4b99-44bc-930d-ca4deb38322e_7c84ece7.jpg?itok=yuKRP3pC&v=1797772873",
+   "source": "South China Morning Post: World",
+   "section": "asia-pacific",
+   "summary": "An unvaccinated six-year-old girl is in critical condition with influenza, as Hong Kong authorities warn of a spike in flu activity during cold weather that could prolong the season\u2019s impact. \u2026"
+  },
+  {
+   "title": "US Senate passes major college sports overhaul and sends bill to Donald Trump",
+   "link": "https://timesofindia.indiatimes.com/sports/more-sports/others/new-era-for-us-college-sports-donald-trump-set-to-sign-major-overhaul-bill-after-71-27-senate-vote/articleshow/136894624.cms",
+   "published": "2026-12-20T13:17:23+00:00",
+   "image": "https://timesofindia.indiatimes.com/photo/136894624.cms",
+   "source": "The Times of India: World",
+   "section": "americas",
+   "summary": ""
+  },
+  {
+   "title": "Trump admin moves to deport Somali refugees: Why has it raised alarm?",
+   "link": "https://www.aljazeera.com/news/2026/12/20/trump-admin-moves-to-deport-somali-refugees-why-has-it-raised-alarm?traffic_source=rss",
+   "published": "2026-12-20T13:13:48+00:00",
+   "image": "",
+   "source": "Al Jazeera",
+   "section": "africa",
+   "summary": "The move could affect more than 4,400 Somalis who entered the country as refugees, according to the White House."
   },
   {
    "title": "Maldives says it has documents showing historic claim to Chagos Islands",
@@ -20,13 +128,22 @@
    "summary": "Its government releases documents dating back to the 16th Century it says support the historic claim."
   },
   {
-   "title": "Asia Cup: IND U19 women follow seniors' stand, refuse trophy from PAK's Mohsin Naqvi",
+   "title": "India U19 women refuse trophy from Pakistan's Mohsin Naqvi after Asia Cup win",
    "link": "https://timesofindia.indiatimes.com/sports/cricket/news/india-u19-women-follow-senior-teams-stand-refuse-trophy-from-mohsin-naqvi-after-asia-cup-victory/articleshow/136896781.cms",
    "published": "2026-12-20T13:11:21+00:00",
    "image": "",
    "source": "The Times of India: Top Stories",
    "section": "asia-pacific",
    "summary": "India completed a successful title defence with a 65-run victory over Sri Lanka at the ICC Academy Cricket Ground 2."
+  },
+  {
+   "title": "FDA approves clinical trial for Chinese national to inject cancer patients with bleach: \u2018This is insane\u2019",
+   "link": "https://www.theguardian.com/us-news/2026/dec/20/fda-approves-clinical-trial-cancer-bleach",
+   "published": "2026-12-20T13:10:23+00:00",
+   "image": "https://i.guim.co.uk/img/media/cc199185147afdd154fe78c7b6968f499bdf90f3/1451_0_4549_3642/master/4549.jpg?width=140&quality=85&auto=format&fit=max&s=39555ef738db6a7aca790967c2651b47",
+   "source": "The Guardian: World",
+   "section": "americas",
+   "summary": "Group greenlights Xuewu Liu, who calls himself \u2018an independent inventor\u2019, using chlorine dioxide on 100 people The US Food and Drug Administration (FDA) has given the green light to a clinical trial in which highly concentrated bleach solution will be injected directly into the tumors of up to 100 patients with\u2026"
   },
   {
    "title": "Airlines bet on the rich like never before to fuel profits for years to come",
@@ -81,6 +198,33 @@
    "source": "The Guardian: World",
    "section": "americas",
    "summary": "And why does he recommend industrial bleach and antiparasitics to treat Covid, flu and cancer? Viliam \u201cWilliam\u201d Makis lost his medical license in Canada in 2019 and was forbidden this year from referring to himself as a doctor in Alberta. \u2026"
+  },
+  {
+   "title": "Running shoes are booming. Wall Street isn't sold",
+   "link": "https://www.cnbc.com/2026/12/20/running-shoe-sales-on-deckers-stock.html",
+   "published": "2026-12-20T13:00:01+00:00",
+   "image": "",
+   "source": "CNBC: World Markets",
+   "section": "business",
+   "summary": "Running has been a bright spot in the footwear industry, but the stocks of some companies seeing growth in the category have lagged this year."
+  },
+  {
+   "title": "'We shouted but nobody woke up': Workers' desperate attempts to save 9 in Surat fire",
+   "link": "https://timesofindia.indiatimes.com/city/surat/desperate-shouts-stones-hurled-at-windows-and-unanswered-calls-neighbouring-workers-bid-to-save-9-in-surat-warehouse-fire/articleshow/136896188.cms",
+   "published": "2026-12-20T12:59:15+00:00",
+   "image": "",
+   "source": "The Times of India: Top Stories",
+   "section": "asia-pacific",
+   "summary": "Nine workers died from smoke inhalation after a fire broke out at Surat's furniture warehouse. Neighbours shouted and threw stones at windows, trying to wake sleeping workers upstairs, without success. Fire officials received calls about a blaze at RJD Textile Park in Surat's Ichhapore locality. \u2026"
+  },
+  {
+   "title": "Michael Dell on 45 years of using PCs: AI is changing how we use computers",
+   "link": "https://timesofindia.indiatimes.com/technology/tech-news/michael-dell-is-very-impressed-says-that-i-have-been-building-and-using-pcs-for-more-than-45-years-for-years-we-have-had-to-learn-how-to-use-computer-now-just-talk-to-your-pc-and-tell-it-/articleshow/136896595.cms",
+   "published": "2026-12-20T12:55:57+00:00",
+   "image": "",
+   "source": "The Times of India: Top Stories",
+   "section": "asia-pacific",
+   "summary": "Michael Dell says OpenAI and Anthropic AI tools are changing how people interact with computers. He compares these developments with the mouse introduction, marking a shift from learning software to giving instructions. \u2026"
   },
   {
    "title": "Hezbollah supporters in stage biggest anti-government protests in Beirut",
@@ -279,15 +423,6 @@
    "source": "The Guardian: World",
    "section": "europe",
    "summary": "Janette Rosing amassed large collection that chronicles familiar townscapes before a wave of technological change The images are haunting and lovely: fishing harbours crammed with sailing boats, beaches being explored by the first of the British seaside visitors, characterful town centres devoid of cars. \u2026"
-  },
-  {
-   "title": "FDA approves clinical trial for Chinese national to inject cancer patients with bleach: \u2018This is insane\u2019",
-   "link": "https://www.theguardian.com/us-news/2026/dec/20/fda-approves-clinical-trial-cancer-bleach",
-   "published": "2026-12-20T12:00:10+00:00",
-   "image": "https://i.guim.co.uk/img/media/cc199185147afdd154fe78c7b6968f499bdf90f3/1451_0_4549_3642/master/4549.jpg?width=140&quality=85&auto=format&fit=max&s=39555ef738db6a7aca790967c2651b47",
-   "source": "The Guardian: World",
-   "section": "americas",
-   "summary": "Group greenlights Xuewu Liu, who calls himself \u2018an independent inventor\u2019, using chlorine dioxide on 100 people The US Food and Drug Administration (FDA) has given the green light to a clinical trial in which highly concentrated bleach solution will be injected directly into the tumors of up to 100 patients with\u2026"
   },
   {
    "title": "Proposed changes to how personality disorders are classified could change treatment options",
@@ -2162,6 +2297,15 @@
    "summary": "Under the agreement, Japan's tariff-free quota will rise to about 891,000 tons annually from the current 798,000 tons."
   },
   {
+   "title": "MP village where married couples wear only white for life, on goddess's word",
+   "link": "https://timesofindia.indiatimes.com/city/bhopal/mandla-village-where-married-couples-wear-only-white-for-life-brides-get-just-2-yellow-sarees-for-wedding-and-villagers-say-gond-goddess-commanded-it-as-centuries-old-tradition-of-purity/articleshow/136888843.cms",
+   "published": "2026-12-20T03:33:14+00:00",
+   "image": "",
+   "source": "The Times of India: Top Stories",
+   "section": "asia-pacific",
+   "summary": "In Choughan village, about 25 km from Mandla district headquarters, married residents wear only white for the rest of their lives, a tradition villagers trace to the command of Gond goddess Rahdayani Mata. Brides wear two yellow sarees at the wedding and then only white. \u2026"
+  },
+  {
    "title": "5.7 magnitude earthquake hits eastern Turkiye",
    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/20/5-7-magnitude-earthquake-hits-eastern-turkiye?traffic_source=rss",
    "published": "2026-12-20T03:32:09+00:00",
@@ -3462,7 +3606,7 @@
    "link": "https://www.france24.com/en/nigeria-faces-widespread-electricity-outage",
    "published": "2026-12-19T21:17:44+00:00",
    "image": "https://s.france24.com/media/display/28697022-fb2e-11f1-bff2-c96e65c7c051/w:1024/p:16x9/DL00006196-VOD-00023691-01.jpg",
-   "source": "France 24: World",
+   "source": "France 24: Africa",
    "section": "africa",
    "summary": "In tonight's edition, Nigeria plunged again into darkness as a second national grid collapse in just 48 hours leaves much of the country without power. Also, war and drought are driving Sudan deeper into a food crisis, leaving millions at risk of famine. \u2026"
   },
@@ -3732,7 +3876,7 @@
    "link": "https://www.france24.com/en/middle-east/20261219-netanyahu-urges-protesters-in-tel-aviv-to-fight-new-israeli-government-everywhere",
    "published": "2026-12-19T20:17:34+00:00",
    "image": "https://s.france24.com/media/display/ab356808-fbf1-11f1-8fe5-93f4f5b28d02/w:1024/p:16x9/AFP-20261219-E32D8HM-v1-HighRes-IsraelPoliticsProtest.jpg",
-   "source": "France 24: World",
+   "source": "France 24: Middle East",
    "section": "middle-east",
    "summary": "Thousands of anti-government protesters in Tel Aviv gathered on Saturday for their largest rally yet since new Israeli Prime Minister Gadi Eisenkot took office earlier this month, while the government warned against protest violence targeting Arab citizens. \u2026"
   },
@@ -20844,186 +20988,6 @@
    "source": "The Times of India: Top Stories",
    "section": "asia-pacific",
    "summary": ""
-  },
-  {
-   "title": "'I'll slit your throat': Man attacks Bhopal shopkeeper with knife over phone dispute",
-   "link": "https://timesofindia.indiatimes.com/city/bhopal/will-slit-your-throat-cctv-captures-bhopal-shopkeeper-being-attacked-with-knife-after-refusing-to-finance-mobile-phone-for-accuseds-nephew/articleshow/136823893.cms",
-   "published": "2026-12-17T13:47:58+00:00",
-   "image": "",
-   "source": "The Times of India: Top Stories",
-   "section": "asia-pacific",
-   "summary": "A 29-year-old shopkeeper was injured in a knife attack at his store in Bhopal\u2019s Habibganj area. The accused, Shafiq Rangrez, allegedly attacked Ashish Singh after a dispute over financing a mobile phone for his nephew. \u2026"
-  },
-  {
-   "title": "Cybersecurity leaders are not all right",
-   "link": "https://techcrunch.com/2026/12/17/cybersecurity-leaders-are-not-alright/",
-   "published": "2026-12-17T13:45:00+00:00",
-   "image": "",
-   "source": "TechCrunch",
-   "section": "tech",
-   "summary": "A massive uptick in AI-driven cyberattacks has CISOs on notice, alarmed, and freaked out about their ability to defend against cybercriminal and government attackers. Some believe the worst is yet to come."
-  },
-  {
-   "title": "Pennsylvania records two more measles deaths as outbreak worsens",
-   "link": "https://www.theguardian.com/us-news/2026/dec/17/pennsylvania-measles-deaths",
-   "published": "2026-12-17T13:43:45+00:00",
-   "image": "https://i.guim.co.uk/img/media/f9672b1bb0c92e7395cc6f9f4e3c2b4cf790fb52/666_0_6658_5327/master/6658.jpg?width=140&quality=85&auto=format&fit=max&s=0a85c9e99197a8c37c8eb7ad1bb041a9",
-   "source": "The Guardian: World",
-   "section": "world",
-   "summary": "Latest fatalities, bringing state tally to 11, were in unvaccinated residents, with national death toll now 20 Health officials in Pennsylvania have reported two additional measles deaths, raising the state\u2019s total to 11 this year, amid an ongoing outbreak in the US. \u2026"
-  },
-  {
-   "title": "What's happening to UK interest rates and what does it mean for mortgages?",
-   "link": "https://www.bbc.co.uk/news/articles/c3dky111m40o?at_medium=RSS&at_campaign=rss",
-   "published": "2026-12-17T13:43:08+00:00",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/dfe8/live/54e10600-3e38-11f1-929e-dd2b5d4dae7a.jpg",
-   "source": "BBC News: Business",
-   "section": "business",
-   "summary": "The interest rate set by the Bank of England affects mortgage, loan and savings rates for millions."
-  },
-  {
-   "title": "Trump vetoes Epstein files transparency bill minutes before deadline",
-   "link": "https://www.france24.com/en/video/20261217-trump-vetoes-epstein-files-transparency-bill-minutes-before-deadline",
-   "published": "2026-12-17T13:42:41+00:00",
-   "image": "https://s.france24.com/media/display/407d4e96-fa15-11f1-9203-dda51d11c6f2/w:1024/p:16x9/EN-20261217-130627-130820-CS.jpg",
-   "source": "France 24: World",
-   "section": "americas",
-   "summary": "US President Donald Trump vetoed a bill that would have forced the release of more files on Jeffrey Epstein minutes before it was due to become law on Thursday, sparking fury among lawmakers who said they would vote on overriding his decision. \u2026"
-  },
-  {
-   "title": "Leonardo DiCaprio Narrating Doc About Chief Raoni With Angelina Jolie on Board as Executive Producer",
-   "link": "https://variety.com/2026/film/global/leonardo-dicaprio-doc-chief-raoni-angelina-jolie-1236977704/",
-   "published": "2026-12-17T13:38:42+00:00",
-   "image": "https://variety.com/wp-content/uploads/2026/12/Chief-Raoni.jpg",
-   "source": "Variety",
-   "section": "entertainment",
-   "summary": "Leonardo DiCaprio is narrating a doc about Chief Raoni Metukire, the iconic Kayap\u00f3 indigenous leader and Amazon conservation advocate who died on Dec. 14 in Peixoto de Azevedo, Mato Grosso, at an estimated age of 94. \u2026"
-  },
-  {
-   "title": "Leonardo DiCaprio Narrating Doc About Chief Raoni With Angelina Jolie on Board as Executive Producer",
-   "link": "https://variety.com/2026/film/news/leonardo-dicaprio-doc-chief-raoni-angelina-jolie-1236977704/",
-   "published": "2026-12-17T13:38:42+00:00",
-   "image": "https://variety.com/wp-content/uploads/2026/12/Chief-Raoni.jpg",
-   "source": "Variety",
-   "section": "entertainment",
-   "summary": "Leonardo DiCaprio is narrating a doc about Chief Raoni Metukire, the iconic Kayap\u00f3 indigenous leader and Amazon conservation advocate who died on Dec. 14 in Peixoto de Azevedo, Mato Grosso, at an estimated age of 94. \u2026"
-  },
-  {
-   "title": "EU hits TikTok with record fine over addictive design",
-   "link": "https://www.dw.com/en/eu-hits-tiktok-with-record-fine-over-addictive-design/a-80254730?maca=en-rss-en-top-1022-rdf",
-   "published": "2026-12-17T13:38:00+00:00",
-   "image": "",
-   "source": "DW: Top Stories",
-   "section": "europe",
-   "summary": "The EU has imposed a record \u20ac1.91 billion fine on TikTok over its addictive design. Regulators want the video-sharing platform to disable features that encourage compulsive use and disrupt children's sleep."
-  },
-  {
-   "title": "Staff and customers relieved budget retailer Poundland saved",
-   "link": "https://www.bbc.co.uk/news/videos/cq2d99j3e5lxo?at_medium=RSS&at_campaign=rss",
-   "published": "2026-12-17T13:35:42+00:00",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c52a/live/97add1f0-fa1e-11f1-83aa-1be806eb3ef7.jpg",
-   "source": "BBC News: Business",
-   "section": "business",
-   "summary": "The discount retailer has been bought in a last-minute deal that will save 10,500 jobs after it collapsed into administration last month, putting thousands of staff at risk."
-  },
-  {
-   "title": "Trump\u2019s new H-1B wage rule explained: The road to US job gets steep for Indian techies",
-   "link": "https://timesofindia.indiatimes.com/business/india-business/trumps-new-h-1b-wage-rule-explained-the-road-to-a-us-job-gets-steep-for-indian-techies/articleshow/136822876.cms",
-   "published": "2026-12-17T13:33:15+00:00",
-   "image": "",
-   "source": "The Times of India: Top Stories",
-   "section": "asia-pacific",
-   "summary": "The minimum wage benchmark has gone from the 17th to the 34th percentile, while the highest wage level rises from the 67th to the 88th percentile. The US Department of Labor estimates that prevailing wages for H-1B visa workers could increase by 21% to 33%, depending on the job level. \u2026"
-  },
-  {
-   "title": "HSBC prevents AI agents from accessing customer accounts",
-   "link": "https://www.theguardian.com/business/2026/dec/17/hsbc-prevents-ai-agents-from-accessing-customer-accounts",
-   "published": "2026-12-17T13:33:05+00:00",
-   "image": "https://i.guim.co.uk/img/media/de38ed069a25b74ed73272559d522330463e1147/292_30_3679_2942/master/3679.jpg?width=140&quality=85&auto=format&fit=max&s=c88f234ffce2fa0266d72302365121e8",
-   "source": "The Guardian: World",
-   "section": "americas",
-   "summary": "Lender says autonomous assistants could \u2018go astray\u2019 and banking needs \u2018safe route\u2019 before it fully embraces technology HSBC is preventing AI agents from accessing its customers\u2019 accounts after warning that autonomous assistants could \u201cgo astray\u201d. \u2026"
-  },
-  {
-   "title": "3,000-year-old goldworker\u2019s toolkit unearthed in a British archaeological first",
-   "link": "https://timesofindia.indiatimes.com/world/uk/metal-detectorist-unearths-3000-year-old-goldworkers-toolkit-in-an-english-field-rare-hammer-and-anvil-with-traces-of-gold-mark-a-british-archaeological-first/articleshow/136821770.cms",
-   "published": "2026-12-17T13:30:29+00:00",
-   "image": "",
-   "source": "The Times of India: Top Stories",
-   "section": "asia-pacific",
-   "summary": ""
-  },
-  {
-   "title": "Why Bessent warned the Fed against over-tightening \u2013 and what it means for China",
-   "link": "https://www.scmp.com/economy/global-economy/article/3378477/why-bessent-warned-fed-against-over-tightening-and-what-it-means-china",
-   "published": "2026-12-17T13:30:08+00:00",
-   "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/17/71d6d1b7-fad4-4574-bfbf-b98dc1eb8563_8c1f4b0e.jpg?itok=kaMEyQMX&v=1797498276",
-   "source": "South China Morning Post: World",
-   "section": "americas",
-   "summary": "United States Treasury Secretary Scott Bessent\u2019s warning against excessive Federal Reserve tightening comes amid rising costs of servicing government debt, with analysts saying Beijing retains room to ease monetary policy even as further rate increases by the US central bank put downward pressure on the yuan. \u2026"
-  },
-  {
-   "title": "Robin Roberts Looks Back At \u2018The Year: 2026\u2019 With Pedro Pascal, Paul Anthony Kelly, Maura Higgins & More",
-   "link": "https://deadline.com/2026/12/robin-roberts-the-year-2026-abc-news-trailer-video-1237252809/",
-   "published": "2026-12-17T13:30:00+00:00",
-   "image": "https://deadline.com/wp-content/uploads/2026/12/robin-roberts-the-year-2026.jpg",
-   "source": "Deadline",
-   "section": "entertainment",
-   "summary": "Robin Roberts will revisit The Year: 2026 in the annual ABC News special airing Wednesday, December 30, at 8 p.m. ET/PT. The Good Morning America host will feature some of the year\u2019s biggest moments, including Bad Bunny\u2019s joyously unapologetic Super Bowl performance, Taylor Swift and Travis Kelce\u2019s top-secret\u2026"
-  },
-  {
-   "title": "'A great catastrophe': Senegalese survivor recounts ordeal of deadly migrant crossing",
-   "link": "http://www.africanews.com/2026/12/17/a-great-catastrophe-senegalese-survivor-recounts-ordeal-of-deadly-migrant-crossing/",
-   "published": "2026-12-17T13:28:38+00:00",
-   "image": "http://images.euronews.com/articles/stories/10/03/89/30/640x360_cmsv2_5cf57b78-b1ff-599e-8b24-0862f6190a5a-10038930.jpg?1797507153",
-   "source": "Africanews",
-   "section": "africa",
-   "summary": "On November 19, Mamadou Moussa Diop boarded a pirogue in his hometown of Bargny, Senegal. The traditional wooden boat was carrying migrants hoping to reach Europe. A total of 395 migrants left Bargny that day. Only 176 survived."
-  },
-  {
-   "title": "Taylor Swift's former '1989' recording mansion sells for $6.9 million",
-   "link": "https://timesofindia.indiatimes.com/real-estate/news/taylor-swifts-former-beverly-hills-mansion-where-she-recorded-1989-sells-for-6-9-million-after-being-listed-for-nearly-8-million-singer-had-bought-it-in-2011-and-sold-it-for-4-million-in-2018/articleshow/136823080.cms",
-   "published": "2026-12-17T13:26:32+00:00",
-   "image": "",
-   "source": "The Times of India: Top Stories",
-   "section": "asia-pacific",
-   "summary": "Taylor Swift's former Beverly Hills mansion, where she worked on her 2014 album '1989', has reportedly sold for $6.9 million, two months after being listed for nearly $8 million. Swift bought the estate in 2011 and sold it in 2018 for a reported $4 million. \u2026"
-  },
-  {
-   "title": "Canadian judge rejects buyer\u2019s claim to railway land after 1990 registry error surfaces",
-   "link": "https://timesofindia.indiatimes.com/world/canada/a-canadian-man-bought-two-neighbouring-properties-in-2008-and-sold-one-in-2024-exposing-a-land-registry-error-dating-to-1990-a-judge-has-rejected-the-buyers-claim-to-the-larger-of-two-former-railway-parcels/articleshow/136821927.cms",
-   "published": "2026-12-17T13:24:01+00:00",
-   "image": "https://timesofindia.indiatimes.com/photo/136821927.cms",
-   "source": "The Times of India: World",
-   "section": "asia-pacific",
-   "summary": ""
-  },
-  {
-   "title": "BBC board discussing \u00a3150 licence fee plan as director general welcomes 'clarity'",
-   "link": "https://www.bbc.co.uk/news/articles/cqpv99ky8l7vo?at_medium=RSS&at_campaign=rss",
-   "published": "2026-12-17T13:22:47+00:00",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c6e2/live/a38c45f0-f9fc-11f1-8fa1-a54610e984de.jpg",
-   "source": "BBC News: Entertainment & Arts",
-   "section": "entertainment",
-   "summary": "The BBC's board meets amid a political row and some negative reaction to a plan for a new \u00a3150 fee."
-  },
-  {
-   "title": "Senate passes bill banning Chinese automakers in U.S. until at least 2042",
-   "link": "https://www.cnbc.com/2026/12/16/connected-vehicle-security-act-china-cars.html",
-   "published": "2026-12-17T13:22:18+00:00",
-   "image": "",
-   "source": "CNBC: World Markets",
-   "section": "business",
-   "summary": "The Senate passed a bill restricting connected vehicles and technology tied to China and other foreign adversaries."
-  },
-  {
-   "title": "'Never taken for granted': Livingstone retires from IPL with 'immediate effect'",
-   "link": "https://timesofindia.indiatimes.com/sports/cricket/ipl/ipl-2027/never-taken-for-granted-liam-livingstone-retires-from-ipl-with-immediate-effect/articleshow/136823262.cms",
-   "published": "2026-12-17T13:22:11+00:00",
-   "image": "",
-   "source": "The Times of India: Top Stories",
-   "section": "asia-pacific",
-   "summary": "Liam Livingstone announced immediate IPL retirement, citing changed family circumstances and a need to spend more time at home. After eight rewarding years in international and franchise cricket, he withdrew before the 2027 season, following his trade from Sunrisers Hyderabad to Chennai Super Kings. \u2026"
   }
  ]
 }
