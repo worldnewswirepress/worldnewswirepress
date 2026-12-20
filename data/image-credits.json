@@ -256,5 +256,17 @@
   "source": "https://commons.wikimedia.org/wiki/File:Ayalon_Highway_-_Tel_Aviv%2C_January_2025_05.jpg",
   "license": "CC BY-SA 4.0",
   "caption": "Ayalon Highway sign, Tel Aviv, January 2025 (file photo)"
+ },
+ "img/wnp-starship-flight-16-scrub-photo-web.jpg": {
+  "credit": "Mobilus In Mobili, CC BY-SA 2.0",
+  "source": "https://commons.wikimedia.org/wiki/File:SpaceX_Starship_Superheavy_Testing_February_2023_(cropped_horizontal).jpg",
+  "license": "CC BY-SA 2.0",
+  "caption": "Super Heavy booster in the launch tower, Starbase, Texas, February 2023 (file photo)"
+ },
+ "img/wnp-starship-flight-16-scrub-photo-card.jpg": {
+  "credit": "Mobilus In Mobili, CC BY-SA 2.0",
+  "source": "https://commons.wikimedia.org/wiki/File:SpaceX_Starship_Superheavy_Testing_February_2023_(cropped_horizontal).jpg",
+  "license": "CC BY-SA 2.0",
+  "caption": "Super Heavy booster in the launch tower, Starbase, Texas, February 2023 (file photo)"
  }
 }
