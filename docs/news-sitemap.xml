@@ -2,6 +2,14 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://worldnewswirepress.com/saudi-coalition-strikes-sanaa-houthis-hit-saudi-power-stations-jazan.html</loc>
+    <news:news>
+      <news:publication><news:name>World Newswire Press</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-20T03:50:00+00:00</news:publication_date>
+      <news:title>Saudi-Led Jets Pound Sanaa as the Houthis Say They Hit Three Saudi Power Stations and Tell Red Sea Ports to Evacuate</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://worldnewswirepress.com/tel-aviv-riot-netanyahu-vows-topple-eisenkot-government.html</loc>
     <news:news>
       <news:publication><news:name>World Newswire Press</news:name><news:language>en</news:language></news:publication>
