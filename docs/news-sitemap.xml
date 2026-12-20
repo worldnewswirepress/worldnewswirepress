@@ -2,6 +2,14 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://worldnewswirepress.com/spacex-scrubs-starship-flight-16-ground-fuel-leak-double-catch.html</loc>
+    <news:news>
+      <news:publication><news:name>World Newswire Press</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-20T23:47:00+00:00</news:publication_date>
+      <news:title>SpaceX Scrubs Starship’s 16th Test Flight Minutes Before Launch as a Ground Fuel Leak Halts the Countdown in Texas</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://worldnewswirepress.com/hezbollah-biggest-beirut-rally-gunfire-two-killed-qassem-expel-us-ambassador.html</loc>
     <news:news>
       <news:publication><news:name>World Newswire Press</news:name><news:language>en</news:language></news:publication>
