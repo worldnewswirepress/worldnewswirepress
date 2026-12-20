@@ -1128,6 +1128,26 @@
    "signed_off_by": "Terry Bryant (Breaking News Desk standing sign-off)",
    "embargo": null,
    "sponsored": false
+  },
+  {
+   "url": "australia-home-affairs-cyberattack-portals-offline-kmart-aldi.html",
+   "kind": "story",
+   "section": "asia-pacific",
+   "tag": "Asia-Pacific",
+   "lead": false,
+   "title": "Hackers Hit Australia’s Home Affairs Department, Knocking Online Forms Offline a Day After Kmart and Aldi Were Attacked",
+   "dek": "The department that runs Australia’s borders and visas says it caught and contained a “cyber incident.” It is the latest blow in a December wave of attacks. Who is behind it?",
+   "image": "img/wnp-home-affairs-cyber-photo-web.jpg",
+   "image_alt": "Twin concrete spans of Commonwealth Avenue Bridge over Lake Burley Griffin in Canberra, with Parliament House in the distance",
+   "photo_credit": "Photo: Dietmar Rabich, CC BY-SA 4.0, via Wikimedia Commons (Commonwealth Avenue Bridge, Canberra; file photo)",
+   "social_image": "img/wnp-home-affairs-cyber-photo-card.jpg",
+   "date": "2026-12-20",
+   "published": "2026-12-20T13:49:00+00:00",
+   "byline": "By the World Desk, World Newswire Press",
+   "byline_short": "World Desk",
+   "signed_off_by": "Terry Bryant (Breaking News Desk standing sign-off)",
+   "embargo": null,
+   "sponsored": false
   }
  ]
 }
