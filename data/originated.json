@@ -2,6 +2,26 @@
  "_note": "Our own stories. wire.py reads this list. A story appears on the site ONLY if signed_off_by is filled in and its embargo time (UTC, or null) has passed. kind: story | release. sponsored: true puts a SPONSORED label on every card and in the RSS title. lead: true makes it the homepage lead. Every image needs photo_credit, and its license is recorded in data/image-credits.json.",
  "articles": [
   {
+   "url": "spacex-scrubs-starship-flight-16-ground-fuel-leak-double-catch.html",
+   "kind": "story",
+   "section": "tech",
+   "tag": "Tech & Space",
+   "lead": false,
+   "title": "SpaceX Scrubs Starship’s 16th Test Flight Minutes Before Launch as a Ground Fuel Leak Halts the Countdown in Texas",
+   "dek": "The world’s biggest rocket was nearly half-fueled when leaking ground equipment stopped the clock. Musk blamed weather, stray ships and pad glitches too. Will the first “double catch” fly before Christmas?",
+   "image": "img/wnp-starship-flight-16-scrub-photo-web.jpg",
+   "image_alt": "A SpaceX Super Heavy booster in the launch tower at Starbase, Texas",
+   "photo_credit": "Photo: Mobilus In Mobili, CC BY-SA 2.0, via Wikimedia Commons (Super Heavy booster at Starbase, February 2023; file photo)",
+   "social_image": "img/wnp-starship-flight-16-scrub-photo-card.jpg",
+   "date": "2026-12-20",
+   "published": "2026-12-20T23:47:00+00:00",
+   "byline": "By the World Desk, World Newswire Press",
+   "byline_short": "World Desk",
+   "signed_off_by": "Terry Bryant (Breaking News Desk standing sign-off)",
+   "embargo": null,
+   "sponsored": false
+  },
+  {
    "url": "france-73000-protest-cost-of-living-370-arrests-70000-police.html",
    "kind": "story",
    "section": "europe",
