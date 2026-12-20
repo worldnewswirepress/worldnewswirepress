@@ -2,6 +2,14 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://worldnewswirepress.com/australia-home-affairs-cyberattack-portals-offline-kmart-aldi.html</loc>
+    <news:news>
+      <news:publication><news:name>World Newswire Press</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-20T13:49:00+00:00</news:publication_date>
+      <news:title>Hackers Hit Australia’s Home Affairs Department, Knocking Online Forms Offline a Day After Kmart and Aldi Were Attacked</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://worldnewswirepress.com/saudi-coalition-strikes-sanaa-houthis-hit-saudi-power-stations-jazan.html</loc>
     <news:news>
       <news:publication><news:name>World Newswire Press</news:name><news:language>en</news:language></news:publication>
@@ -47,14 +55,6 @@
       <news:publication><news:name>World Newswire Press</news:name><news:language>en</news:language></news:publication>
       <news:publication_date>2026-12-18T23:47:00+00:00</news:publication_date>
       <news:title>Luigi Mangione Is Sentenced to 35 Years in Federal Prison for Stalking and Killing UnitedHealthcare CEO Brian Thompson</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://worldnewswirepress.com/germany-states-vote-review-afd-ban-bundesrat-working-group.html</loc>
-    <news:news>
-      <news:publication><news:name>World Newswire Press</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-18T13:49:00+00:00</news:publication_date>
-      <news:title>Germany’s States Vote to Study Banning the Far-Right AfD, the Country’s Most Popular Party, as 12 of 16 Back a Year-Long Review</news:title>
     </news:news>
   </url>
 </urlset>
