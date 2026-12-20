@@ -57,12 +57,4 @@
       <news:title>Ukraine Hits the Crimean Bridge Again, Russia Says, Halting Traffic on Putin’s Prize Link Days Before the Christmas Truces</news:title>
     </news:news>
   </url>
-  <url>
-    <loc>https://worldnewswirepress.com/luigi-mangione-sentenced-35-years-federal-stalking-brian-thompson.html</loc>
-    <news:news>
-      <news:publication><news:name>World Newswire Press</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-18T23:47:00+00:00</news:publication_date>
-      <news:title>Luigi Mangione Is Sentenced to 35 Years in Federal Prison for Stalking and Killing UnitedHealthcare CEO Brian Thompson</news:title>
-    </news:news>
-  </url>
 </urlset>
