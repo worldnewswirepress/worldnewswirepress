@@ -2,9 +2,9 @@
 
 Rewritten by wire.py on every run. Plain English: which feeds answered on the latest run, which were dropped and why, and which of our stories are being held.
 
-Latest run: 2026-12-20 23:48 UTC. Feeds answering: 38 of 40. Wire items on the site: 2150.
+Latest run: 2026-12-21 02:08 UTC. Feeds answering: 39 of 40. Wire items on the site: 2136.
 
-Story pages (trial, STORY_PAGES = True): 192 live in docs/s/ (192 written or updated this run, 26 removed because their headline left the wire).
+Story pages (trial, STORY_PAGES = True): 196 live in docs/s/ (167 written or updated this run, 63 removed because their headline left the wire).
 
 | Feed | Section | Result | Items | With photo |
 |---|---|---|---|---|
@@ -14,7 +14,7 @@ Story pages (trial, STORY_PAGES = True): 192 live in docs/s/ (192 written or upd
 | BBC News: Europe | europe | ok | 22 | 22 |
 | BBC News: Africa | africa | ok | 30 | 30 |
 | BBC News: Middle East | middle-east | ok | 29 | 29 |
-| BBC News: Asia | asia-pacific | ok | 18 | 18 |
+| BBC News: Asia | asia-pacific | ok | 17 | 17 |
 | BBC News: Business | business | ok | 49 | 49 |
 | BBC News: Entertainment & Arts | entertainment | ok | 28 | 28 |
 | Al Jazeera | world | ok | 25 | 0 |
@@ -26,7 +26,7 @@ Story pages (trial, STORY_PAGES = True): 192 live in docs/s/ (192 written or upd
 | NPR: World | world | ok | 10 | 7 |
 | DW: Top Stories | world | ok | 21 | 0 |
 | DW: Business | business | ok | 20 | 0 |
-| France 24: World | world | dropped (no parseable items) | 0 | 0 |
+| France 24: World | world | ok | 24 | 23 |
 | France 24: Africa | africa | ok | 30 | 29 |
 | France 24: Middle East | middle-east | ok | 30 | 30 |
 | CBC News: World | world | dropped (TimeoutError) | 0 | 0 |
