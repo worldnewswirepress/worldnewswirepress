@@ -2,6 +2,14 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://worldnewswirepress.com/eurostar-cyberattack-customer-travel-details-renfe-phishing-warning.html</loc>
+    <news:news>
+      <news:publication><news:name>World Newswire Press</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-21T13:48:00+00:00</news:publication_date>
+      <news:title>Eurostar Says Hackers Got Passengers’ Names, Routes and Booking Details Through a Supplier, Days After Spain’s Renfe Was Also Hit</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://worldnewswirepress.com/us-intelligence-russia-gru-serbia-prva-iskra-factory-blasts.html</loc>
     <news:news>
       <news:publication><news:name>World Newswire Press</news:name><news:language>en</news:language></news:publication>
