@@ -2,31 +2,31 @@
 
 Rewritten by wire.py on every run. Plain English: which feeds answered on the latest run, which were dropped and why, and which of our stories are being held.
 
-Latest run: 2026-12-21 19:51 UTC. Feeds answering: 39 of 40. Wire items on the site: 2140.
+Latest run: 2026-12-21 23:49 UTC. Feeds answering: 39 of 40. Wire items on the site: 2134.
 
-Story pages (trial, STORY_PAGES = True): 180 live in docs/s/ (180 written or updated this run, 31 removed because their headline left the wire).
+Story pages (trial, STORY_PAGES = True): 172 live in docs/s/ (172 written or updated this run, 138 removed because their headline left the wire).
 
 | Feed | Section | Result | Items | With photo |
 |---|---|---|---|---|
-| BBC News: World | world | ok | 33 | 33 |
-| BBC News: US & Canada | americas | ok | 25 | 25 |
+| BBC News: World | world | ok | 37 | 37 |
+| BBC News: US & Canada | americas | ok | 30 | 30 |
 | BBC News: Latin America | americas | ok | 17 | 17 |
-| BBC News: Europe | europe | ok | 23 | 23 |
+| BBC News: Europe | europe | ok | 26 | 26 |
 | BBC News: Africa | africa | ok | 31 | 31 |
-| BBC News: Middle East | middle-east | ok | 30 | 30 |
+| BBC News: Middle East | middle-east | ok | 31 | 31 |
 | BBC News: Asia | asia-pacific | ok | 17 | 17 |
 | BBC News: Business | business | ok | 49 | 49 |
-| BBC News: Entertainment & Arts | entertainment | ok | 18 | 18 |
+| BBC News: Entertainment & Arts | entertainment | ok | 20 | 20 |
 | Al Jazeera | world | ok | 25 | 0 |
 | The Guardian: World | world | ok | 45 | 45 |
 | The Guardian: Americas | americas | ok | 20 | 20 |
 | The Guardian: Africa | africa | ok | 20 | 20 |
 | The Guardian: Middle East | middle-east | ok | 20 | 20 |
 | The Guardian: Asia-Pacific | asia-pacific | ok | 20 | 20 |
-| NPR: World | world | ok | 10 | 6 |
+| NPR: World | world | ok | 10 | 5 |
 | DW: Top Stories | world | ok | 21 | 0 |
 | DW: Business | business | ok | 20 | 0 |
-| France 24: World | world | ok | 24 | 22 |
+| France 24: World | world | ok | 24 | 21 |
 | France 24: Africa | africa | ok | 30 | 29 |
 | France 24: Middle East | middle-east | ok | 30 | 30 |
 | CBC News: World | world | dropped (TimeoutError) | 0 | 0 |
