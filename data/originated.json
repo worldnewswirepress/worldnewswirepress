@@ -1208,6 +1208,26 @@
    "signed_off_by": "Terry Bryant (Breaking News Desk standing sign-off)",
    "embargo": null,
    "sponsored": false
+  },
+  {
+   "url": "eurostar-cyberattack-customer-travel-details-renfe-phishing-warning.html",
+   "kind": "story",
+   "section": "europe",
+   "tag": "Europe",
+   "lead": false,
+   "title": "Eurostar Says Hackers Got Passengers’ Names, Routes and Booking Details Through a Supplier, Days After Spain’s Renfe Was Also Hit",
+   "dek": "The Channel Tunnel operator spotted “unauthorised activity” on Dec. 17 and says no passport, payment or password data was taken. It hasn’t said how many people are affected. Would you still book online?",
+   "image": "img/wnp-eurostar-hack-photo-web.jpg",
+   "image_alt": "A Eurostar train at London St Pancras International",
+   "photo_credit": "Photo: Amanda Slater, CC BY-SA 4.0, via Wikimedia Commons (London St Pancras; file photo)",
+   "social_image": "img/wnp-eurostar-hack-photo-card.jpg",
+   "date": "2026-12-21",
+   "published": "2026-12-21T13:48:00+00:00",
+   "byline": "By the World Desk, World Newswire Press",
+   "byline_short": "World Desk",
+   "signed_off_by": "Terry Bryant (Breaking News Desk standing sign-off)",
+   "embargo": null,
+   "sponsored": false
   }
  ]
 }
