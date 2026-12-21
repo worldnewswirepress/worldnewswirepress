@@ -2,6 +2,14 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://worldnewswirepress.com/seattle-snow-storm-sea-tac-runways-closed-power-outages-christmas-travel.html</loc>
+    <news:news>
+      <news:publication><news:name>World Newswire Press</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-21T19:51:00+00:00</news:publication_date>
+      <news:title>Seattle Gets Most of a Year’s Snow in One Day, Shutting All Three Sea-Tac Runways and Cutting Power to More Than 500,000</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://worldnewswirepress.com/eurostar-cyberattack-customer-travel-details-renfe-phishing-warning.html</loc>
     <news:news>
       <news:publication><news:name>World Newswire Press</news:name><news:language>en</news:language></news:publication>
@@ -55,14 +63,6 @@
       <news:publication><news:name>World Newswire Press</news:name><news:language>en</news:language></news:publication>
       <news:publication_date>2026-12-19T23:50:00+00:00</news:publication_date>
       <news:title>Netanyahu Vows to Bring Down Israel’s New Government as His Tel Aviv Rally Turns Violent, With Fires on the Highway and Dozens Hurt</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://worldnewswirepress.com/france-73000-protest-cost-of-living-370-arrests-70000-police.html</loc>
-    <news:news>
-      <news:publication><news:name>World Newswire Press</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-19T19:49:00+00:00</news:publication_date>
-      <news:title>73,000 March Across France on the Last Saturday Before Christmas as 70,000 Police Hold the Line and 370 Are Arrested</news:title>
     </news:news>
   </url>
 </urlset>
