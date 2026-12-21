@@ -2,6 +2,14 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://worldnewswirepress.com/us-intelligence-russia-gru-serbia-prva-iskra-factory-blasts.html</loc>
+    <news:news>
+      <news:publication><news:name>World Newswire Press</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-21T03:56:00+00:00</news:publication_date>
+      <news:title>U.S. Intelligence Points to Russia’s GRU Behind the Serbian Explosives Factory Blasts That Killed at Least 16</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://worldnewswirepress.com/spacex-scrubs-starship-flight-16-ground-fuel-leak-double-catch.html</loc>
     <news:news>
       <news:publication><news:name>World Newswire Press</news:name><news:language>en</news:language></news:publication>
@@ -55,14 +63,6 @@
       <news:publication><news:name>World Newswire Press</news:name><news:language>en</news:language></news:publication>
       <news:publication_date>2026-12-19T13:50:00+00:00</news:publication_date>
       <news:title>Rubio Clears the Way to Deport About 4,400 Somali Refugees Who Never Got Green Cards, Calling Them a Foreign Policy Risk</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://worldnewswirepress.com/ukraine-strikes-crimean-kerch-bridge-again-days-before-christmas-truce.html</loc>
-    <news:news>
-      <news:publication><news:name>World Newswire Press</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-19T03:50:00+00:00</news:publication_date>
-      <news:title>Ukraine Hits the Crimean Bridge Again, Russia Says, Halting Traffic on Putin’s Prize Link Days Before the Christmas Truces</news:title>
     </news:news>
   </url>
 </urlset>
