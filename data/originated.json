@@ -2,6 +2,26 @@
  "_note": "Our own stories. wire.py reads this list. A story appears on the site ONLY if signed_off_by is filled in and its embargo time (UTC, or null) has passed. kind: story | release. sponsored: true puts a SPONSORED label on every card and in the RSS title. lead: true makes it the homepage lead. Every image needs photo_credit, and its license is recorded in data/image-credits.json.",
  "articles": [
   {
+   "url": "iran-claims-missile-strike-us-patriot-kuwait-ali-al-salem-sirens.html",
+   "kind": "story",
+   "section": "middle-east",
+   "tag": "Middle East",
+   "lead": false,
+   "title": "Iran Says It Fired Missiles at a U.S. Patriot Battery in Kuwait as Sirens Sound Across the Country",
+   "dek": "It is the second strike Tehran has claimed on Ali Al Salem Air Base this month. Kuwait’s army says it is responding to “hostile drone and missile threats” but has not named the attacker. Can Kuwait stay out of this war?",
+   "image": "img/wnp-iran-patriot-kuwait-photo-web.jpg",
+   "image_alt": "A tan Patriot missile launcher on a truck in the open desert of Kuwait",
+   "photo_credit": "Photo: U.S. Department of Defense, Public domain, via Wikimedia Commons (U.S. Army Patriot launcher near Camp Doha, Kuwait; undated archive photo)",
+   "social_image": "img/wnp-iran-patriot-kuwait-photo-card.jpg",
+   "date": "2026-12-22",
+   "published": "2026-12-22T03:52:00+00:00",
+   "byline": "By the World Desk, World Newswire Press",
+   "byline_short": "World Desk",
+   "signed_off_by": "Terry Bryant (Breaking News Desk standing sign-off)",
+   "embargo": null,
+   "sponsored": false
+  },
+  {
    "url": "house-331-0-ai-chip-export-controls-bill-nvidia-china-trump-desk.html",
    "kind": "story",
    "section": "tech",
