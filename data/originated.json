@@ -2,6 +2,26 @@
  "_note": "Our own stories. wire.py reads this list. A story appears on the site ONLY if signed_off_by is filled in and its embargo time (UTC, or null) has passed. kind: story | release. sponsored: true puts a SPONSORED label on every card and in the RSS title. lead: true makes it the homepage lead. Every image needs photo_credit, and its license is recorded in data/image-credits.json.",
  "articles": [
   {
+   "url": "maradona-medical-team-convicted-luque-10-years-cosachov-forlini-san-isidro-verdict.html",
+   "kind": "story",
+   "section": "americas",
+   "tag": "Americas",
+   "lead": false,
+   "title": "Maradona’s Doctor Gets 10 Years as an Argentine Court Convicts Six of His Medical Team Over the Soccer Legend’s Death",
+   "dek": "Judges in San Isidro were unanimous, six years after he died at a rented house following brain surgery. But nobody goes to prison yet. Is it justice?",
+   "image": "img/wnp-maradona-verdict-photo-web.jpg",
+   "image_alt": "A painted wall mural of a soccer player in Argentina’s number 10 shirt on the front of a white building as two people walk past",
+   "photo_credit": "Photo: J Dimas, CC BY 2.0, via Wikimedia Commons (A street mural of Diego Maradona in Argentina’s number 10 shirt (file photo))",
+   "social_image": "img/wnp-maradona-verdict-photo-card.jpg",
+   "date": "2026-12-22",
+   "published": "2026-12-22T19:51:00+00:00",
+   "byline": "By the World Desk, World Newswire Press",
+   "byline_short": "World Desk",
+   "signed_off_by": "Terry Bryant (Breaking News Desk standing sign-off)",
+   "embargo": null,
+   "sponsored": false
+  },
+  {
    "url": "hmrc-hack-8-5-million-people-not-told-uk-tax-office-data.html",
    "kind": "story",
    "section": "europe",
