@@ -2,14 +2,14 @@
 
 Rewritten by wire.py on every run. Plain English: which feeds answered on the latest run, which were dropped and why, and which of our stories are being held.
 
-Latest run: 2026-12-22 21:59 UTC. Feeds answering: 39 of 40. Wire items on the site: 2396.
+Latest run: 2026-12-22 23:57 UTC. Feeds answering: 39 of 40. Wire items on the site: 2396.
 
-Story pages (trial, STORY_PAGES = True): 168 live in docs/s/ (163 written or updated this run, 101 removed because their headline left the wire).
+Story pages (trial, STORY_PAGES = True): 174 live in docs/s/ (174 written or updated this run, 56 removed because their headline left the wire).
 
 | Feed | Section | Result | Items | With photo |
 |---|---|---|---|---|
 | BBC News: World | world | ok | 30 | 30 |
-| BBC News: US & Canada | americas | ok | 23 | 23 |
+| BBC News: US & Canada | americas | ok | 24 | 24 |
 | BBC News: Latin America | americas | ok | 17 | 17 |
 | BBC News: Europe | europe | ok | 23 | 23 |
 | BBC News: Africa | africa | ok | 31 | 31 |
@@ -41,7 +41,7 @@ Story pages (trial, STORY_PAGES = True): 168 live in docs/s/ (163 written or upd
 | CNBC: World Markets | business | ok | 30 | 0 |
 | Variety | entertainment | ok | 10 | 10 |
 | Deadline | entertainment | ok | 12 | 11 |
-| Religion News Service | faith-culture | ok | 10 | 5 |
+| Religion News Service | faith-culture | ok | 10 | 4 |
 | Christianity Today | faith-culture | ok | 10 | 0 |
 | Vatican News | faith-culture | ok | 50 | 50 |
 | BBC News: Technology | tech | ok | 21 | 21 |
