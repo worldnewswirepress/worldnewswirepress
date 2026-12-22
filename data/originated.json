@@ -2,6 +2,26 @@
  "_note": "Our own stories. wire.py reads this list. A story appears on the site ONLY if signed_off_by is filled in and its embargo time (UTC, or null) has passed. kind: story | release. sponsored: true puts a SPONSORED label on every card and in the RSS title. lead: true makes it the homepage lead. Every image needs photo_credit, and its license is recorded in data/image-credits.json.",
  "articles": [
   {
+   "url": "hmrc-hack-8-5-million-people-not-told-uk-tax-office-data.html",
+   "kind": "story",
+   "section": "europe",
+   "tag": "Europe",
+   "lead": false,
+   "title": "Hackers Took the Names and Addresses of 8.5 Million People From Britain’s Tax Office, and It Never Told Them",
+   "dek": "The U.K. privacy watchdog says HMRC left a known flaw unpatched and the 2023 theft “could have been avoided.” The tax office denies a cover-up. Would you want to be told?",
+   "image": "img/wnp-hmrc-hack-photo-web.jpg",
+   "image_alt": "The stone front of the HM Revenue and Customs building in London at dusk, lit in red, white and blue",
+   "photo_credit": "Photo: HM Revenue & Customs, OGL v3, via Wikimedia Commons (HMRC’s London headquarters lit up on Brexit Day, January 2020; file photo)",
+   "social_image": "img/wnp-hmrc-hack-photo-card.jpg",
+   "date": "2026-12-22",
+   "published": "2026-12-22T13:51:00+00:00",
+   "byline": "By the World Desk, World Newswire Press",
+   "byline_short": "World Desk",
+   "signed_off_by": "Terry Bryant (Breaking News Desk standing sign-off)",
+   "embargo": null,
+   "sponsored": false
+  },
+  {
    "url": "iran-claims-missile-strike-us-patriot-kuwait-ali-al-salem-sirens.html",
    "kind": "story",
    "section": "middle-east",
