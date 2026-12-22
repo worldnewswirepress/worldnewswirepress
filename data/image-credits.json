@@ -292,5 +292,17 @@
   "source": "https://commons.wikimedia.org/wiki/File:NVIDIA_Headquarters.jpg",
   "license": "CC BY-SA 4.0",
   "caption": "Nvidia headquarters, Santa Clara, California (file photo)"
+ },
+ "img/wnp-iran-patriot-kuwait-photo-web.jpg": {
+  "credit": "U.S. Department of Defense, Public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:A_U.S._Army_four-round_Patriot_surface-to-air_M901_missile_launcher_deployed_near_Camp_Doha_in_the_desert_of_Kuwait._The_launcher_station_is_mounted_on_an_Oshkosh_palletized_load_sy_-_DPLA_-_56e896a94263287e80af0e9acbad5025.jpeg",
+  "license": "Public domain",
+  "caption": "U.S. Army Patriot launcher near Camp Doha, Kuwait; undated archive photo"
+ },
+ "img/wnp-iran-patriot-kuwait-photo-card.jpg": {
+  "credit": "U.S. Department of Defense, Public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:A_U.S._Army_four-round_Patriot_surface-to-air_M901_missile_launcher_deployed_near_Camp_Doha_in_the_desert_of_Kuwait._The_launcher_station_is_mounted_on_an_Oshkosh_palletized_load_sy_-_DPLA_-_56e896a94263287e80af0e9acbad5025.jpeg",
+  "license": "Public domain",
+  "caption": "U.S. Army Patriot launcher near Camp Doha, Kuwait; undated archive photo"
  }
 }
