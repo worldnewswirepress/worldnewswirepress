@@ -2,20 +2,20 @@
 
 Rewritten by wire.py on every run. Plain English: which feeds answered on the latest run, which were dropped and why, and which of our stories are being held.
 
-Latest run: 2026-12-22 03:53 UTC. Feeds answering: 39 of 40. Wire items on the site: 2148.
+Latest run: 2026-12-22 08:56 UTC. Feeds answering: 39 of 40. Wire items on the site: 2211.
 
-Story pages (trial, STORY_PAGES = True): 207 live in docs/s/ (207 written or updated this run, 66 removed because their headline left the wire).
+Story pages (trial, STORY_PAGES = True): 192 live in docs/s/ (186 written or updated this run, 146 removed because their headline left the wire).
 
 | Feed | Section | Result | Items | With photo |
 |---|---|---|---|---|
-| BBC News: World | world | ok | 37 | 37 |
+| BBC News: World | world | ok | 38 | 38 |
 | BBC News: US & Canada | americas | ok | 24 | 24 |
 | BBC News: Latin America | americas | ok | 17 | 17 |
-| BBC News: Europe | europe | ok | 26 | 26 |
+| BBC News: Europe | europe | ok | 23 | 23 |
 | BBC News: Africa | africa | ok | 31 | 31 |
-| BBC News: Middle East | middle-east | ok | 31 | 31 |
+| BBC News: Middle East | middle-east | ok | 30 | 30 |
 | BBC News: Asia | asia-pacific | ok | 17 | 17 |
-| BBC News: Business | business | ok | 49 | 49 |
+| BBC News: Business | business | ok | 50 | 50 |
 | BBC News: Entertainment & Arts | entertainment | ok | 20 | 20 |
 | Al Jazeera | world | ok | 25 | 0 |
 | The Guardian: World | world | ok | 45 | 45 |
@@ -23,7 +23,7 @@ Story pages (trial, STORY_PAGES = True): 207 live in docs/s/ (207 written or upd
 | The Guardian: Africa | africa | ok | 20 | 20 |
 | The Guardian: Middle East | middle-east | ok | 20 | 20 |
 | The Guardian: Asia-Pacific | asia-pacific | ok | 20 | 20 |
-| NPR: World | world | ok | 10 | 6 |
+| NPR: World | world | ok | 10 | 5 |
 | DW: Top Stories | world | ok | 21 | 0 |
 | DW: Business | business | ok | 20 | 0 |
 | France 24: World | world | ok | 24 | 22 |
@@ -36,12 +36,12 @@ Story pages (trial, STORY_PAGES = True): 207 live in docs/s/ (207 written or upd
 | South China Morning Post: World | world | ok | 50 | 50 |
 | South China Morning Post: Asia | asia-pacific | ok | 50 | 50 |
 | The Times of India: World | world | ok | 20 | 20 |
-| The Times of India: Top Stories | asia-pacific | ok | 47 | 0 |
+| The Times of India: Top Stories | asia-pacific | ok | 44 | 0 |
 | The Japan Times | asia-pacific | ok | 30 | 30 |
 | CNBC: World Markets | business | ok | 30 | 0 |
 | Variety | entertainment | ok | 10 | 10 |
 | Deadline | entertainment | ok | 12 | 12 |
-| Religion News Service | faith-culture | ok | 10 | 1 |
+| Religion News Service | faith-culture | ok | 10 | 3 |
 | Christianity Today | faith-culture | ok | 10 | 0 |
 | Vatican News | faith-culture | ok | 50 | 50 |
 | BBC News: Technology | tech | ok | 21 | 21 |
