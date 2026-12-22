@@ -6,8 +6,20 @@
 <atom:link href="https://worldnewswirepress.com/feed.xml" rel="self" type="application/rss+xml"/>
 <description>Giving the world a voice. World news from every region.</description>
 <language>en</language>
-<lastBuildDate>Tue, 22 Dec 2026 01:27:16 +0000</lastBuildDate>
+<lastBuildDate>Tue, 22 Dec 2026 03:53:32 +0000</lastBuildDate>
 <image><url>https://worldnewswirepress.com/img/logo-512.png</url><title>World Newswire Press</title><link>https://worldnewswirepress.com/</link></image>
+<item>
+<title>Iran Says It Fired Missiles at a U.S. Patriot Battery in Kuwait as Sirens Sound Across the Country</title>
+<link>https://worldnewswirepress.com/iran-claims-missile-strike-us-patriot-kuwait-ali-al-salem-sirens.html</link>
+<guid isPermaLink="true">https://worldnewswirepress.com/iran-claims-missile-strike-us-patriot-kuwait-ali-al-salem-sirens.html</guid>
+<pubDate>Tue, 22 Dec 2026 03:52:00 +0000</pubDate>
+<dc:creator>By the World Desk, World Newswire Press</dc:creator>
+<category>Middle East</category>
+<description>It is the second strike Tehran has claimed on Ali Al Salem Air Base this month. Kuwait’s army says it is responding to “hostile drone and missile threats” but has not named the attacker. Can Kuwait stay out of this war?</description>
+<media:content url="https://worldnewswirepress.com/img/wnp-iran-patriot-kuwait-photo-web.jpg" medium="image" type="image/jpeg">
+<media:credit>Photo: U.S. Department of Defense, Public domain, via Wikimedia Commons (U.S. Army Patriot launcher near Camp Doha, Kuwait; undated archive photo)</media:credit>
+</media:content>
+</item>
 <item>
 <title>Congress Sends Trump a Sweeping AI Chip Export Bill on a 331-0 House Vote After Nvidia’s Technology Reached China</title>
 <link>https://worldnewswirepress.com/house-331-0-ai-chip-export-controls-bill-nvidia-china-trump-desk.html</link>
@@ -354,18 +366,6 @@
 <description>The ‘Band of Gold’ singer, whose career has taken her from Detroit to stages across Europe and Australia, joined a star-studded celebration of the Fabulous Palm Springs Follies.</description>
 <media:content url="https://worldnewswirepress.com/img/freda-payne-palm-springs-web.jpg" medium="image" type="image/jpeg">
 <media:credit>Photo: World Newswire Press</media:credit>
-</media:content>
-</item>
-<item>
-<title>Putin Tells the G20 Russia Did Not ‘Invade’ Ukraine as Britain’s Burnham Answers: ‘End This War Now’</title>
-<link>https://worldnewswirepress.com/putin-g20-video-speech-denies-invasion-burnham-end-this-war.html</link>
-<guid isPermaLink="true">https://worldnewswirepress.com/putin-g20-video-speech-denies-invasion-burnham-end-this-war.html</guid>
-<pubDate>Mon, 14 Dec 2026 19:55:00 +0000</pubDate>
-<dc:creator>By the World Desk, World Newswire Press</dc:creator>
-<category>Americas</category>
-<description>Speaking by video from his Valdai residence to Trump’s summit at Doral, Putin called the nearly five-year war a matter of ‘self-determination’ and attacked Western sanctions. Britain’s prime minister had vowed to stay in the room and call him out.</description>
-<media:content url="https://worldnewswirepress.com/img/wnp-g20-putin-video-photo-web.jpg" medium="image" type="image/jpeg">
-<media:credit>Photo: Andreas Sandberg, CC BY-SA 3.0, via Wikimedia Commons</media:credit>
 </media:content>
 </item>
 </channel>
