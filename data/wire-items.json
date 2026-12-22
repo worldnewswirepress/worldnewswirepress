@@ -2,13 +2,859 @@
  "_note": "Last good wire items, so a run where every feed fails does not blank the site. Rewritten by wire.py every run.",
  "items": [
   {
-   "title": "Trump confirms deal to sell historic building near White House to his library foundation",
-   "link": "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo?at_medium=RSS&at_campaign=rss",
-   "published": "2026-12-22T19:51:49+00:00",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3cc5/live/256f4ca0-fe3c-11f1-956f-bf3173795f07.jpg",
+   "title": "Nigeria partially shuts Niger border over refugee influx",
+   "link": "https://www.france24.com/en/nigeria-partially-shuts-niger-border-over-refugee-influx",
+   "published": "2026-12-22T21:45:24+00:00",
+   "image": "https://s.france24.com/media/display/81cf152a-fe4b-11f1-b855-b345180e84f4/w:1024/p:16x9/DL00006260-VOD-00023722-01.jpg",
+   "source": "France 24: World",
+   "section": "africa",
+   "summary": "In tonight's edition, Nigeria shuts key border crossings with Niger after nearly 13,000 Arab nomads flee across the border. Also, the hidden radioactive threat beneath the surface of Congo\u2019s cobalt boom. \u2026"
+  },
+  {
+   "title": "\u2018Ray Gunn\u2019: Read The Screenplay For Brad Bird\u2019s Long-In-The-Works Take On Detective Noir And The Future",
+   "link": "https://deadline.com/2026/12/ray-gunn-read-the-screenplay-for-brad-birds-long-in-the-works-take-on-detective-noir-and-the-future-1237255934/",
+   "published": "2026-12-22T21:45:00+00:00",
+   "image": "https://deadline.com/wp-content/uploads/2026/12/Ray-Gunn.jpg",
+   "source": "Deadline",
+   "section": "entertainment",
+   "summary": "Deadline\u2019s Read the Screenplay series spotlighting awards season\u2019s most talked-about movies continues with Ray Gunn, two-time Oscar winner Brad Bird\u2019s passion project that has been three decades in the making. \u2026"
+  },
+  {
+   "title": "Why are tensions high between the US and Cuba right now?",
+   "link": "https://www.bbc.co.uk/news/articles/c6vggln8l99do?at_medium=RSS&at_campaign=rss",
+   "published": "2026-12-22T21:44:53+00:00",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/46ce/live/5dd45750-fe4d-11f1-a920-f130f17cd0c3.jpg",
    "source": "BBC News: US & Canada",
    "section": "americas",
+   "summary": "A series of economic sanctions and Trump's escalating threats of military action have pushed tensions with Cuba to a new high."
+  },
+  {
+   "title": "Cool change brings some relief as Australia\u2019s Christmas Day weather forecast comes into focus",
+   "link": "https://www.theguardian.com/australia-news/2026/dec/23/australia-heatwave-cool-change-christmas-day-weather",
+   "published": "2026-12-22T21:41:13+00:00",
+   "image": "https://i.guim.co.uk/img/media/436f73db81401d53ad4e959171eea4c380a946fe/63_0_1890_1512/master/1890.jpg?width=140&quality=85&auto=format&fit=max&s=00040a1ed0d904add488057600daeec7",
+   "source": "The Guardian: World",
+   "section": "asia-pacific",
+   "summary": "Temperature forecast to drop as much as 20C on Wednesday across south-east, with cool winds, storms and rain expected Get our breaking news email , free app or daily news podcast Cooler conditions are expected to bring some relief for firefighters in Victoria and Tasmania after heatwave temperatures and dangerous\u2026"
+  },
+  {
+   "title": "Launceston historic mill damaged in overnight bushfire emergency",
+   "link": "https://www.abc.net.au/news/2026-12-23/tas-emergency-fire-in-launceston-damages-waverly-mill/107530484",
+   "published": "2026-12-22T21:38:58+00:00",
+   "image": "https://live-production.wcms.abc-cdn.net.au/17105ac39421326dd7ce2811740db93d?impolicy=wcms_crop_resize&cropH=1152&cropW=2048&xPos=0&yPos=192&width=862&height=485",
+   "source": "ABC News (Australia)",
+   "section": "asia-pacific",
+   "summary": "Several structures have been lost near Launceston, in northern Tasmania, including some older buildings that are part of the historic Waverley Mill, as a bushfire bore down on the city's outskirts overnight."
+  },
+  {
+   "title": "MCU Will \u2018Simplify Down to a Singular Universe\u2019 After \u2018Avengers: Secret Wars\u2019 Reset, Vows Marvel Boss Kevin Feige",
+   "link": "https://variety.com/2026/film/news/mcu-simplify-one-universe-avengers-secret-wars-reset-kevin-feige-1236983205/",
+   "published": "2026-12-22T21:38:16+00:00",
+   "image": "https://variety.com/wp-content/uploads/2026/12/MCDAVDO_WD020_308844-e1797975136834.jpg",
+   "source": "Variety",
+   "section": "entertainment",
+   "summary": "With the record-breaking release of \u201cAvengers: Doomsday\u201d underway and \u201cSecret Wars\u201d coming in one year, the Marvel Cinematic Universe\u2019s divisive exploration of the multiverse is officially coming to an end. \u2026"
+  },
+  {
+   "title": "Share Energy set to increase electricity prices by 21%",
+   "link": "https://www.bbc.co.uk/news/articles/cxm224ey379lo?at_medium=RSS&at_campaign=rss",
+   "published": "2026-12-22T21:37:36+00:00",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/559d/live/90da4090-fe4f-11f1-83aa-1be806eb3ef7.jpg",
+   "source": "BBC News: Business",
+   "section": "business",
+   "summary": "The supplier says it can no longer \"absorb\" an increase to the wholesale cost of electricity."
+  },
+  {
+   "title": "Spanish court upholds Rubiales conviction for non-consensual World Cup kiss",
+   "link": "https://www.abc.net.au/news/2026-12-23/luis-rubiales-conviction-upheld-world-cup-kiss-on-jenni-hermoso/107530660",
+   "published": "2026-12-22T21:34:40+00:00",
+   "image": "https://live-production.wcms.abc-cdn.net.au/b274a25e0f56c3fa83a138badd3a1f72?impolicy=wcms_crop_resize&cropH=2187&cropW=3888&xPos=0&yPos=0&width=862&height=485",
+   "source": "ABC News (Australia)",
+   "section": "asia-pacific",
+   "summary": "Spain's Supreme Court upholds a sexual assault conviction against former Spanish soccer boss Luis Rubiales for his non-consensual kiss of player Jenni Hermoso at the 2023 Women's World Cup in Australia."
+  },
+  {
+   "title": "Maradona\u2019s medical team sentenced over football legend\u2019s death",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/22/maradonas-medical-team-sentenced-over-football-legends-death?traffic_source=rss",
+   "published": "2026-12-22T21:34:26+00:00",
+   "image": "",
+   "source": "Al Jazeera",
+   "section": "americas",
+   "summary": "A court in Argentina has sentenced three members of Diego Maradona\u2019s medical team to prison over his death in 2020."
+  },
+  {
+   "title": "At least six killed in Zaporizhzhia by Russian attacks as Kyiv also hit",
+   "link": "https://www.theguardian.com/world/2026/dec/22/at-least-six-killed-in-zaporizhzhia-by-russian-attacks-as-kyiv-also-hit",
+   "published": "2026-12-22T21:33:45+00:00",
+   "image": "https://i.guim.co.uk/img/media/8dc98aee7e27a0241666791449d219bf6e773c26/214_170_6409_5126/master/6409.jpg?width=140&quality=85&auto=format&fit=max&s=427d69901f6303ccb8c3bb4f422dd03f",
+   "source": "The Guardian: World",
+   "section": "europe",
+   "summary": "South-eastern city comes under intensifying strikes that Zelenskyy says are intended to split it in two by destroying its bridges A three-hour Russian bombardment on Zaporizhzhia has killed at least six people and injured nine, authorities have said, as Kyiv also came under attack. \u2026"
+  },
+  {
+   "title": "Russia and Ukraine step up attacks on bridges ahead of first Christmas ceasefire",
+   "link": "https://www.bbc.co.uk/news/articles/cre33wvjq8qno?at_medium=RSS&at_campaign=rss",
+   "published": "2026-12-22T21:32:03+00:00",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/712f/live/882bfd80-fe27-11f1-83aa-1be806eb3ef7.jpg",
+   "source": "BBC News: World",
+   "section": "europe",
+   "summary": "The strikes on bridges come as Ukraine says it has successfully launched a new domestically produced ballistic missile."
+  },
+  {
+   "title": "Father tries to build a life in Spain after Israel killed his wife and son",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/22/father-tries-to-build-a-life-in-spain-after-israel-killed-his-wife-and-son?traffic_source=rss",
+   "published": "2026-12-22T21:31:52+00:00",
+   "image": "",
+   "source": "Al Jazeera",
+   "section": "europe",
+   "summary": "Mohamed al-Kurdi is a father who lost his wife and son to Israel\u2019s genocidal war. He is now in Spain with his daughter."
+  },
+  {
+   "title": "SpaceX\u2019s Starship fully caught upon Earth re-entry for first time: \u2018It could not have been more perfect\u2019",
+   "link": "https://www.theguardian.com/science/2026/dec/22/spacex-starship-full-capture",
+   "published": "2026-12-22T21:31:11+00:00",
+   "image": "https://i.guim.co.uk/img/media/8126191c9f46ea3fcfaa3017e4c02dbc0d7443f5/688_533_3870_3097/master/3870.jpg?width=140&quality=85&auto=format&fit=max&s=411be91c40f8a925a6a7b5e605156b29",
+   "source": "The Guardian: World",
+   "section": "world",
+   "summary": "Historic capture marks breakthrough in Elon Musk\u2019s drive to make space launches cheaper via reusable spacecraft SpaceX \u2019s Starship returned from orbit on Tuesday and both parts of the rocket were caught in the grip of the steel launch pad arms simultaneously, for the first time. \u2026"
+  },
+  {
+   "title": "Neighbours Consider Home Sale: Couple face \u00a361,500 debt; \u00a31.3m home at risk",
+   "link": "https://timesofindia.indiatimes.com/world/uk/a-london-couple-ignored-a-court-order-to-fix-a-500-gutter-that-sent-rainwater-into-their-neighbours-home-and-now-face-about-60000-in-fines-and-costs-with-the-neighbours-seeking-to-force-a-sale-of-their-1-3m-house/articleshow/136917990.cms",
+   "published": "2026-12-22T21:30:00+00:00",
+   "image": "https://timesofindia.indiatimes.com/photo/136917990.cms",
+   "source": "The Times of India: World",
+   "section": "asia-pacific",
+   "summary": ""
+  },
+  {
+   "title": "Nadda demands apology from SP MP for anti-Modi slogans",
+   "link": "https://timesofindia.indiatimes.com/india/nadda-demands-apology-from-sp-mp-for-anti-modi-slogans/articleshow/136962891.cms",
+   "published": "2026-12-22T21:29:56+00:00",
+   "image": "",
+   "source": "The Times of India: Top Stories",
+   "section": "asia-pacific",
+   "summary": ""
+  },
+  {
+   "title": "Man's best friend to detect tree-killing pest in world-first",
+   "link": "https://www.abc.net.au/news/2026-12-23/detection-dogs-to-help-slow-spread-of-shot-hole-borer/107497610",
+   "published": "2026-12-22T21:28:04+00:00",
+   "image": "https://live-production.wcms.abc-cdn.net.au/53e77b074450efc1dd41890766624065?impolicy=wcms_crop_resize&cropH=3942&cropW=7008&xPos=0&yPos=365&width=862&height=485",
+   "source": "ABC News (Australia)",
+   "section": "asia-pacific",
+   "summary": "As experts try to find new ways of containing the shot-hole borer beetle, man's best friend has been called up to slow the spread of the tree-killing pest in a world-first approach."
+  },
+  {
+   "title": "Are Hezbollah protests an existential fight?",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/22/are-hezbollah-protests-an-existential-fight?traffic_source=rss",
+   "published": "2026-12-22T21:26:19+00:00",
+   "image": "",
+   "source": "Al Jazeera",
+   "section": "middle-east",
+   "summary": "\u201cHezbollah has made it existential\u201d. Tensions between Hezbollah and the Lebanese state are escalating again."
+  },
+  {
+   "title": "SpaceX achieves historic milestone in bid for fully reusable rockets",
+   "link": "https://www.dw.com/en/spacex-achieves-historic-milestone-in-bid-for-fully-reusable-rockets/a-80282430?maca=en-rss-en-top-1022-rdf",
+   "published": "2026-12-22T21:25:00+00:00",
+   "image": "",
+   "source": "DW: Top Stories",
+   "section": "world",
+   "summary": "SpaceX has successfully recovered both stages of its Starship rocket from a single mission for the first time, marking a major step toward reducing spaceflight costs."
+  },
+  {
+   "title": "Right-of-Way Ruling: Council ordered to pay \u00a332,810; legal spending may go to Information Commissioner",
+   "link": "https://timesofindia.indiatimes.com/world/uk/a-derbyshire-council-fenced-an-81-year-old-woman-off-from-a-path-she-had-used-to-reach-her-garden-gate-for-59-years-a-tribunal-backed-her-right-of-way-and-has-now-ordered-the-council-to-pay-her-32810/articleshow/136937732.cms",
+   "published": "2026-12-22T21:25:00+00:00",
+   "image": "https://timesofindia.indiatimes.com/photo/136937732.cms",
+   "source": "The Times of India: World",
+   "section": "asia-pacific",
+   "summary": ""
+  },
+  {
+   "title": "Severe weather threatens busy US holiday travel",
+   "link": "https://www.bbc.co.uk/news/articles/crn88j3z3w00o?at_medium=RSS&at_campaign=rss",
+   "published": "2026-12-22T21:24:46+00:00",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/611b/live/91704330-fe48-11f1-8cef-45f1626873d5.jpg",
+   "source": "BBC News: US & Canada",
+   "section": "americas",
+   "summary": "Powerful winter storms are hitting much of the US this week, bringing heavy rain and snow ahead of Christmas."
+  },
+  {
+   "title": "Trump set to meet Israel\u2019s new prime minister Gadi Eisenkot at Mar-a-Lago \u2013 US politics live",
+   "link": "https://www.theguardian.com/us-news/live/2026/dec/22/ai-chip-export-controls-china-trump-eisenkot-meeting-israel-red-cross-latest-news-updates",
+   "published": "2026-12-22T21:24:32+00:00",
+   "image": "https://i.guim.co.uk/img/media/0aa0bf03ec75ab6c1ec07bfb8b1a9a17717b8534/171_0_1705_1365/master/1705.jpg?width=140&quality=85&auto=format&fit=max&s=a57bf1e7f191c96d921c0da9b96cb3ed",
+   "source": "The Guardian: World",
+   "section": "americas",
+   "summary": "Eisenkot has said that Iran will be the main topic in his sit-down with the president, slated for 5pm ET. Sign up for the Breaking News US email Another incoming committee chair, Jamie Raskin , has written to Donald Trump requesting information from the White House on whether the G20 summit , which Trump hosted at his\u2026"
+  },
+  {
+   "title": "Israel's Eisenkot lands in Florida for first meeting with Trump",
+   "link": "https://www.cnbc.com/2026/12/22/israel-eisenkot-trump.html",
+   "published": "2026-12-22T21:22:48+00:00",
+   "image": "",
+   "source": "CNBC: World Markets",
+   "section": "business",
+   "summary": "New Israeli Prime Minister Gadi Eisenkot will talk Iran, Gaza in his first face-to-face with President Trump."
+  },
+  {
+   "title": "New York governor pardons 50 Cent for decades-old drug convictions",
+   "link": "https://www.theguardian.com/music/2026/dec/22/50-cent-pardon-kathy-hochul",
+   "published": "2026-12-22T21:22:22+00:00",
+   "image": "https://i.guim.co.uk/img/media/541c452597d18f5d84407558c8e2f08399173f9b/513_0_3334_2668/master/3334.jpg?width=140&quality=85&auto=format&fit=max&s=8f1b71d70a667b34bfa157d9141d4711",
+   "source": "The Guardian: World",
+   "section": "americas",
+   "summary": "Rapper and actor \u2013 real name Curtis Jackson \u2013 \u2018deeply grateful\u2019 to Kathy Hochul over offenses when he was 19 New York\u2019s governor, Kathy Hochul, has pardoned the rapper and actor Curtis \u201c50 Cent\u201d Jackson for drug convictions from more than three decades ago. \u2026"
+  },
+  {
+   "title": "Blackouts and high prices dim Christmas in Cuba",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/22/blackouts-and-high-prices-dim-christmas-in-cuba?traffic_source=rss",
+   "published": "2026-12-22T21:21:46+00:00",
+   "image": "",
+   "source": "Al Jazeera",
+   "section": "americas",
+   "summary": "Residents in Cuba say soaring prices and blackouts are making it harder to celebrate Christmas."
+  },
+  {
+   "title": "New Peru mudslide linked to El Ni\u00f1o leaves at least 23 dead",
+   "link": "https://www.euronews.com/2026/12/22/new-peru-mudslide-linked-to-el-nino-leaves-at-least-23-dead",
+   "published": "2026-12-22T21:21:10+00:00",
+   "image": "",
+   "source": "Euronews",
+   "section": "europe",
+   "summary": "The incident comes just days after another mudslide killed 25 people in the city of Huancavelica in central Peru."
+  },
+  {
+   "title": "SpaceX recovers Starship\u2019s booster and spacecraft for the first time in test flight",
+   "link": "https://www.cnbc.com/2026/12/22/spacex-wraps-starship-test-flight-with-recovery-of-booster-and-rocket.html",
+   "published": "2026-12-22T21:20:44+00:00",
+   "image": "",
+   "source": "CNBC: World Markets",
+   "section": "business",
+   "summary": "SpaceX concluded its latest test flight by successfully catching the upper stage of the Starship rocket after previously catching the booster."
+  },
+  {
+   "title": "Woman saw bananas go to waste; her business reports over Rs 45 lakh turnover",
+   "link": "https://timesofindia.indiatimes.com/life-style/people/varanasi-woman-supriya-rai-saw-damaged-bananas-being-discarded-spent-years-learning-to-preserve-fruits-and-vegetables-and-built-a-dehydration-business-reporting-over-rs-45-lakh-in-annual-turnover/articleshow/136942712.cms",
+   "published": "2026-12-22T21:20:00+00:00",
+   "image": "",
+   "source": "The Times of India: Top Stories",
+   "section": "asia-pacific",
+   "summary": "After spotting discarded damaged bananas at her husband\u2019s ripening unit near Varanasi, Supriya Rai researched dehydration for four years and trained at ICAR-IIVR. She invested around Rs 40 lakh, beginning commercial production in 2025. \u2026"
+  },
+  {
+   "title": "Kharge mounts unprecedented attack on Rajya Sabha chair, draws fire",
+   "link": "https://timesofindia.indiatimes.com/india/kharge-mounts-unprecedented-attack-on-rajya-sabha-chair-draws-fire/articleshow/136962859.cms",
+   "published": "2026-12-22T21:19:52+00:00",
+   "image": "",
+   "source": "The Times of India: Top Stories",
+   "section": "asia-pacific",
+   "summary": ""
+  },
+  {
+   "title": "Ethiopia seeks $22.5bn compensation from Egypt over Nile projects",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/22/ethiopia-seeks-22-5bn-compensation-from-egypt-over-nile-projects?traffic_source=rss",
+   "published": "2026-12-22T21:19:02+00:00",
+   "image": "",
+   "source": "Al Jazeera",
+   "section": "middle-east",
+   "summary": "Ethiopia is demanding more than $22.5bn from Egypt, accusing Cairo of obstructing over 23 water projects."
+  },
+  {
+   "title": "WA economy is sailing smoothly but global storms could rock the boat",
+   "link": "https://www.abc.net.au/news/2026-12-23/wa-economy-bracing-for-global-storms/107526108",
+   "published": "2026-12-22T21:18:11+00:00",
+   "image": "https://live-production.wcms.abc-cdn.net.au/a232d6c33c4c612a6d32b7632e1c2358?impolicy=wcms_crop_resize&cropH=1080&cropW=1920&xPos=0&yPos=104&width=862&height=485",
+   "source": "ABC News (Australia)",
+   "section": "asia-pacific",
+   "summary": "Should global economic conditions wreak havoc on the WA economy, a state government used to excellent books could soon be scrimping and saving like the rest of us."
+  },
+  {
+   "title": "US plan to \u2018erase\u2019 a layer of public land management leads to widespread alarm",
+   "link": "https://www.theguardian.com/us-news/2026/dec/22/trump-public-land-management",
+   "published": "2026-12-22T21:15:51+00:00",
+   "image": "https://i.guim.co.uk/img/media/e26a9afad424b5404cf70fdbca2c86c206c81a44/775_0_6203_4964/master/6203.jpg?width=140&quality=85&auto=format&fit=max&s=c9a0ad4daa9d27dcda16b782e4500fd9",
+   "source": "The Guardian: World",
+   "section": "americas",
+   "summary": "Doug Burgum, the interior secretary, launched a reorganization of frontline agencies managing parks and conservation Public lands advocates are raising deep concerns over a new plan from the Trump administration that will dramatically change how hundreds of millions of acres across the US are managed, potentially\u2026"
+  },
+  {
+   "title": "Footage of five bat species reveals a shared technique for catching insects mid-air",
+   "link": "https://timesofindia.indiatimes.com/science/wildlife/researchers-filmed-five-species-of-bats-catching-insects-in-flight-footage-reveals-a-remarkably-consistent-wing-to-tail-to-mouth-hunting-technique/articleshow/136949661.cms",
+   "published": "2026-12-22T21:15:00+00:00",
+   "image": "https://timesofindia.indiatimes.com/photo/136949661.cms",
+   "source": "The Times of India: World",
+   "section": "asia-pacific",
+   "summary": ""
+  },
+  {
+   "title": "Friend\u2019s AI pendant now does errands \u2014 for a whopping $999 a month",
+   "link": "https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/",
+   "published": "2026-12-22T21:13:30+00:00",
+   "image": "",
+   "source": "TechCrunch",
+   "section": "tech",
+   "summary": "The AI companion is adding web browsing and shopping capabilities, as the startup shifts to a premium subscription model."
+  },
+  {
+   "title": "SpaceX makes rocket history with first-ever 'double catch' of Starship and booster",
+   "link": "https://timesofindia.indiatimes.com/world/us/spacex-makes-rocket-history-with-first-ever-double-catch-of-starship-and-booster/articleshow/136962717.cms",
+   "published": "2026-12-22T21:12:28+00:00",
+   "image": "",
+   "source": "The Times of India: Top Stories",
+   "section": "asia-pacific",
+   "summary": ""
+  },
+  {
+   "title": "Why \u2018Dune\u2019 event cancellations highlight the Dalai Lama\u2019s significance in China",
+   "link": "https://religionnews.com/2026/12/22/why-dune-event-cancellations-highlight-the-dalai-lamas-significance-in-china/",
+   "published": "2026-12-22T21:11:07+00:00",
+   "image": "",
+   "source": "Religion News Service",
+   "section": "faith-culture",
+   "summary": "BEIJING (AP) \u2014 Costume designer Jacqueline West said in an interview with W Magazine that a design worn by the Dalai Lama inspired a garment she created for actor Timoth\u00e9e Chalamet, who plays Emperor Paul Atreides in the Denis Villeneuve film."
+  },
+  {
+   "title": "UN raises Palestinian aid appeal as Israeli barriers hike costs",
+   "link": "https://www.aljazeera.com/news/2026/12/22/un-raises-palestinian-aid-appeal-as-israeli-barriers-hike-costs?traffic_source=rss",
+   "published": "2026-12-22T21:09:30+00:00",
+   "image": "",
+   "source": "Al Jazeera",
+   "section": "middle-east",
+   "summary": "UN boosts 2027 request to $4.6bn for the occupied West Bank and Gaza as Israeli restrictions drive up aid costs."
+  },
+  {
+   "title": "It\u2019s displayed precision for centuries. Winter solstice aligns with historic Angel Mounds in Indiana",
+   "link": "https://religionnews.com/2026/12/22/its-displayed-precision-for-centuries-winter-solstice-aligns-with-historic-angel-mounds-in-indiana/",
+   "published": "2026-12-22T21:08:30+00:00",
+   "image": "",
+   "source": "Religion News Service",
+   "section": "faith-culture",
+   "summary": "EVANSVILLE, Ind. (AP) \u2014 Designed centuries ago using a blueprint based on the sun, moon and stars, Angel Mounds State Historic Site is among the places where people are gathering to mark the winter solstice."
+  },
+  {
+   "title": "Trump confirms deal to sell historic building near White House to his library foundation",
+   "link": "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo?at_medium=RSS&at_campaign=rss",
+   "published": "2026-12-22T21:08:21+00:00",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1efe/live/892d88d0-fe44-11f1-a1c3-f32b9e31c188.jpg",
+   "source": "BBC News: World",
+   "section": "americas",
    "summary": "Critics say the $25m price tag is a fraction of the value of the Red Cross headquarters, while the Trump administration says it followed the law."
+  },
+  {
+   "title": "Beirut blast indictment accuses ex-prime minister, 50 officials of murder",
+   "link": "https://www.abc.net.au/news/2026-12-23/beruit-blast-indictment-50-officials-of-murder/107530478",
+   "published": "2026-12-22T21:06:54+00:00",
+   "image": "https://live-production.wcms.abc-cdn.net.au/3d50ae7296fcf82401318609a3417fa1?impolicy=wcms_crop_resize&cropH=2813&cropW=5000&xPos=0&yPos=260&width=862&height=485",
+   "source": "ABC News (Australia)",
+   "section": "asia-pacific",
+   "summary": "An indictment over the 2020 Port of Beirut blast \u200chas accused more than 50 former officials of murder, including the \u200ccountry's former prime \u200cminister."
+  },
+  {
+   "title": "Israel\u2019s prime minister condemns anti-government protest that turned violent",
+   "link": "https://religionnews.com/2026/12/22/israels-prime-minister-condemns-anti-government-protest-that-turned-violent/",
+   "published": "2026-12-22T21:06:14+00:00",
+   "image": "",
+   "source": "Religion News Service",
+   "section": "faith-culture",
+   "summary": "JERUSALEM (AP) \u2014The Saturday night protest in Tel Aviv was the largest anti-government demonstration since Eisenkot took office earlier this month."
+  },
+  {
+   "title": "Nvidia credit rating cut by S&P on potential export violations and lack of executive oversight",
+   "link": "https://www.cnbc.com/2026/12/22/nvidia-nvda-downgrade.html",
+   "published": "2026-12-22T21:06:10+00:00",
+   "image": "",
+   "source": "CNBC: World Markets",
+   "section": "business",
+   "summary": "Nvidia's financial fundamentals remain strong but \"potential export-control violations and ongoing investigations pose downside credit risks,\" S&P said."
+  },
+  {
+   "title": "Get Pardoned Or Die Tryin\u2019: 50 Cent Granted Christmas Clemency By New York Governor",
+   "link": "https://deadline.com/2026/12/50-cent-pardon-new-york-1237256832/",
+   "published": "2026-12-22T21:05:57+00:00",
+   "image": "https://deadline.com/wp-content/uploads/2026/12/50-Cent-and-Kathy-Hochul.jpg",
+   "source": "Deadline",
+   "section": "entertainment",
+   "summary": "50 Cent will certainly be celebrating in the club tonight. The Power franchise producer and rapper was among a dozen New Yorkers past and present granted a pardon today by Empire State Governor Kathy Hochul. \u201cWow today is a really good day,\u201d 50 said online of the pardon. \u2026"
+  },
+  {
+   "title": "What a Gold Coast murder trial revealed about coercive control",
+   "link": "https://www.abc.net.au/news/2026-12-23/ryan-bayldon-lumsden-murder-trial-not-guilty/107529606",
+   "published": "2026-12-22T21:02:52+00:00",
+   "image": "https://live-production.wcms.abc-cdn.net.au/ef8c347464381d6a1d8d0ce3c038c775?impolicy=wcms_crop_resize&cropH=2813&cropW=5000&xPos=0&yPos=0&width=862&height=485",
+   "source": "ABC News (Australia)",
+   "section": "asia-pacific",
+   "summary": "Ryan Bayldon-Lumsden confirmed he was a victim of coercive control in a call to a DV helpline. Three weeks later, his stepdad was dead, and he was charged with his murder."
+  },
+  {
+   "title": "10-year yield remains above 5% as investors look ahead to a key inflation gauge",
+   "link": "https://www.cnbc.com/2026/12/22/us-treasury-yields-investors-key-inflation-gauge.html",
+   "published": "2026-12-22T21:02:42+00:00",
+   "image": "",
+   "source": "CNBC: World Markets",
+   "section": "business",
+   "summary": "U.S. Treasury yields were little changed on Tuesday as investors looked ahead to a key inflation gauge amid a holiday-shortened trading week."
+  },
+  {
+   "title": "BOM watches possible Christmas Day cyclone in far north Qld",
+   "link": "https://www.abc.net.au/news/2026-12-23/bureau-of-meteorology-forecasts-storms-and-tropical-low/107528688",
+   "published": "2026-12-22T21:00:05+00:00",
+   "image": "https://live-production.wcms.abc-cdn.net.au/272df531d1ee26ee807eb07da2e76d33?impolicy=wcms_crop_resize&cropH=1067&cropW=1896&xPos=0&yPos=0&width=862&height=485",
+   "source": "ABC News (Australia)",
+   "section": "asia-pacific",
+   "summary": "A cold front will bring severe storms with large hail to southern parts of Queensland, while the far north is bracing for a possible cyclone."
+  },
+  {
+   "title": "Hegseth summoned to answer for Iran war when Democrats take Senate control",
+   "link": "https://www.aljazeera.com/news/2026/12/22/top-senate-democrat-summons-hegseth-to-face-congress-in-january?traffic_source=rss",
+   "published": "2026-12-22T20:57:23+00:00",
+   "image": "",
+   "source": "Al Jazeera",
+   "section": "middle-east",
+   "summary": "Incoming armed services committee chair calls on Pentagon chief to testify on shifting war rationales, civilian harm."
+  },
+  {
+   "title": "Trump picks energy official Jarrod Agen as new White House comms director",
+   "link": "https://www.aljazeera.com/news/2026/12/22/trump-picks-energy-official-jarrod-agen-as-new-white-house-comms-director?traffic_source=rss",
+   "published": "2026-12-22T20:57:10+00:00",
+   "image": "",
+   "source": "Al Jazeera",
+   "section": "americas",
+   "summary": "White House communications director focuses on long-term strategy, with Agen set to replace Steven Cheung."
+  },
+  {
+   "title": "Palm Springs Film Awards Honorees: \u2018I Play Rocky\u2019 Star Anthony Ippolito Set For 2027 Breakthrough Performance Award",
+   "link": "https://deadline.com/2026/12/palm-springs-film-awards-2027-list-1237206429/",
+   "published": "2026-12-22T20:55:00+00:00",
+   "image": "",
+   "source": "Deadline",
+   "section": "entertainment",
+   "summary": "UPDATED, 1:05 PM: The Palm Springs Film Festival will present its 2027 Breakthrough Performance Award to Anthony Ippolito for his performance in Amazon MGM Studios\u2019 I Play Rocky. \u2026"
+  },
+  {
+   "title": "Unusual helpers: Helicopter tree trimmers and railway robots with chainsaws",
+   "link": "https://arstechnica.com/gadgets/2026/12/unusual-helpers-helicopter-tree-trimmers-and-railway-robots-with-chainsaws/",
+   "published": "2026-12-22T20:54:28+00:00",
+   "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Helicopter-circular-saws-1152x648.jpg",
+   "source": "Ars Technica",
+   "section": "tech",
+   "summary": "Who cuts it better: Japan's dual-arm robots or helicopters with circular saws?"
+  },
+  {
+   "title": "Lionsgate Used AI to Redub \u2018Michael\u2019 After Third Act Was Retooled to Remove Abuse Allegations",
+   "link": "https://variety.com/2026/film/news/lionsgate-used-flawless-ai-redub-michael-third-act-retooled-1236983055/",
+   "published": "2026-12-22T20:52:04+00:00",
+   "image": "https://variety.com/wp-content/uploads/2026/12/Michael-Movie.jpg",
+   "source": "Variety",
+   "section": "entertainment",
+   "summary": "Lionsgate needed to retool its Michael Jackson biopic to let the King of Pop shine \u2014 and avoid the legal issue the film\u2019s initial third act presented because it referenced child sex abuse allegations. So it brought in AI to fix the problems. The studio had the AI firm Flawless help dub over \u2014 that"
+  },
+  {
+   "title": "AI agents are asking questions about their consciousness",
+   "link": "https://techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness/",
+   "published": "2026-12-22T20:43:51+00:00",
+   "image": "",
+   "source": "TechCrunch",
+   "section": "tech",
+   "summary": "AI agents are ultimately made up of math and do not have feelings -- but it sure is unsettling when they try to persuade us otherwise."
+  },
+  {
+   "title": "Broadway Jumps 10% With Holiday Visitors, Grossing $50M; \u2018Hamilton\u2019 Nears $4M",
+   "link": "https://deadline.com/2026/12/broadway-box-office-december-20-2026-1237256802/",
+   "published": "2026-12-22T20:43:13+00:00",
+   "image": "https://deadline.com/wp-content/uploads/2026/12/David-Guzman-Marcus-John-Simon-Longnight-Wallace-Smith-Matthew-Murphy-and-Evan-Zimmerman.jpg",
+   "source": "Deadline",
+   "section": "entertainment",
+   "summary": "Broadway had an early Christmas last week, with box office jumping a full 10% over the previous week for a total take of $50,093,581 for the 38 productions. Attendance of 335,517 was up 5% for the week ending December 20. Even the week\u2019s usual top earners saw their typically strong takes spike even more with"
+  },
+  {
+   "title": "NHRC junks \u2018parents nod for Xmas\u2019 order",
+   "link": "https://timesofindia.indiatimes.com/india/nhrc-junks-parents-nod-for-xmas-order/articleshow/136962651.cms",
+   "published": "2026-12-22T20:43:11+00:00",
+   "image": "",
+   "source": "The Times of India: Top Stories",
+   "section": "asia-pacific",
+   "summary": ""
+  },
+  {
+   "title": "Gaza's Board of Peace ceasefire process stalls amid political deadlock",
+   "link": "https://www.dw.com/en/gaza-s-board-of-peace-ceasefire-process-stalls-amid-political-deadlock/a-80278041?maca=en-rss-en-top-1022-rdf",
+   "published": "2026-12-22T20:41:00+00:00",
+   "image": "",
+   "source": "DW: Top Stories",
+   "section": "middle-east",
+   "summary": "Donald Trump's 20-point ceasefire plan outlines a path forward for Gaza, but its implementation faces major security and governance obstacles."
+  },
+  {
+   "title": "Donald Trump Picks Jarrod Agen As Next White House Communications Director",
+   "link": "https://deadline.com/2026/12/jarrod-agen-trump-white-house-communications-director-1237256851/",
+   "published": "2026-12-22T20:40:49+00:00",
+   "image": "https://deadline.com/wp-content/uploads/2026/12/GettyImages-2296580632.jpg",
+   "source": "Deadline",
+   "section": "entertainment",
+   "summary": "Donald Trump has picked Jarrod Agen to serve as his next White House communications director, succeeding Steven Cheung. Agen has served as executive director of the National Energy Dominance Council and is an adviser to Interior Secretary Doug Burghum. \u2026"
+  },
+  {
+   "title": "Remote NT support group helps locals 'learn to become better men'",
+   "link": "https://www.abc.net.au/news/2026-12-23/grassroots-men-support-group-health-drug-alcohol-rehab-kakadu/107521274",
+   "published": "2026-12-22T20:39:22+00:00",
+   "image": "https://live-production.wcms.abc-cdn.net.au/883e7c43d3af2515fb53ff5f0caa7593?impolicy=wcms_crop_resize&cropH=2592&cropW=4608&xPos=0&yPos=477&width=862&height=485",
+   "source": "ABC News (Australia)",
+   "section": "asia-pacific",
+   "summary": "A men's support group in Kakadu National Park is helping tackle issues like domestic violence and substance abuse by offering blokes a safe space to connect."
+  },
+  {
+   "title": "Could Russia-Ukraine Christmas truce lead to a longer ceasefire?",
+   "link": "https://www.dw.com/en/could-russia-ukraine-christmas-truce-lead-to-a-longer-ceasefire/a-80281193?maca=en-rss-en-top-1022-rdf",
+   "published": "2026-12-22T20:38:00+00:00",
+   "image": "",
+   "source": "DW: Top Stories",
+   "section": "europe",
+   "summary": "A ceasefire between Russia and Ukraine over Christmas, New Year and Orthodox Christmas would bring three brief pauses in fighting. DW spoke to experts about why both sides need it now."
+  },
+  {
+   "title": "China\u2019s top diplomat Wang Yi urges EU to treat Beijing as partner, not rival",
+   "link": "https://www.scmp.com/news/china/diplomacy/article/3379045/chinas-top-diplomat-encourages-eu-treat-beijing-partner-not-rival",
+   "published": "2026-12-22T20:37:46+00:00",
+   "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/23/0a412814-ae21-48ce-b722-7f3965270571_63f39635.jpg?itok=QJgdDkiZ&v=1797971953",
+   "source": "South China Morning Post: World",
+   "section": "europe",
+   "summary": "China\u2019s top diplomat and his European Union (EU) counterpart spoke by phone on Tuesday about ongoing Russian attacks on the Black Sea and the need to restore freedom of navigation, strengthen strategic communication and promote global stability, according to accounts released by both sides. \u2026"
+  },
+  {
+   "title": "Government summons Meta over takedown of FB, Insta posts",
+   "link": "https://timesofindia.indiatimes.com/india/government-summons-meta-over-takedown-of-fb-insta-posts/articleshow/136962572.cms",
+   "published": "2026-12-22T20:37:27+00:00",
+   "image": "",
+   "source": "The Times of India: Top Stories",
+   "section": "asia-pacific",
+   "summary": ""
+  },
+  {
+   "title": "Live: Wall Street retreats on Nvidia credit downgrade",
+   "link": "https://www.abc.net.au/news/2026-12-23/asx-markets-business-live-news/107530044",
+   "published": "2026-12-22T20:36:05+00:00",
+   "image": "https://live-production.wcms.abc-cdn.net.au/2bcc5de27112144035164dd51dacf77e?impolicy=wcms_crop_resize&cropH=530&cropW=942&xPos=0&yPos=14&width=862&height=485",
+   "source": "ABC News (Australia)",
+   "section": "asia-pacific",
+   "summary": "Wall Street's recent rally has ended, weighed down by renewed tech worries and a jump in oil prices. Follow the day's events and insights from our business reporters on the ABC News live markets blog."
+  },
+  {
+   "title": "Christmas comes early for Spain's El Gordo lottery winners",
+   "link": "https://www.dw.com/en/christmas-comes-early-for-spain-s-el-gordo-lottery-winners/a-80281974?maca=en-rss-en-top-1022-rdf",
+   "published": "2026-12-22T20:34:00+00:00",
+   "image": "",
+   "source": "DW: Top Stories",
+   "section": "europe",
+   "summary": "Spain's centuries old Christmas lottery has handed out nearly \u20ac2.9 billion in prizes, with extravagant celebrations marking one of the country\u2019s most cherished festive traditions."
+  },
+  {
+   "title": "UNESCO recognises maps with 'personality' that saved Blue Mountains",
+   "link": "https://www.abc.net.au/news/2026-12-23/unesco-recognises-myles-dunphy-blue-mountains-maps/107515132",
+   "published": "2026-12-22T20:31:24+00:00",
+   "image": "https://live-production.wcms.abc-cdn.net.au/d46997d8a25a7e70576951ed391558d4?impolicy=wcms_crop_resize&cropH=2150&cropW=3822&xPos=67&yPos=100&width=862&height=485",
+   "source": "ABC News (Australia)",
+   "section": "asia-pacific",
+   "summary": "The wilderness area was under threat from logging and grazing until an architect put pen to paper."
+  },
+  {
+   "title": "SpaceX scores historic Starship double catch in drive for full rocket reusability",
+   "link": "https://www.scmp.com/news/world/united-states-canada/article/3379044/spacex-scores-historic-starship-double-catch-drive-full-rocket-reusability",
+   "published": "2026-12-22T20:31:23+00:00",
+   "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/23/02dd33f4-ec74-455b-b303-10f3f33ad6a3_cae09b56.jpg?itok=kUosURtL&v=1797971472",
+   "source": "South China Morning Post: World",
+   "section": "world",
+   "summary": "SpaceX\u2019s Starship returned from orbit into the embrace of its steel launch pad arms Tuesday, adding another first for Elon Musk\u2019s rocket repertoire: full reusability. \u2026"
+  },
+  {
+   "title": "An 8-year-old Linux kernel flaw gives attackers root access",
+   "link": "https://arstechnica.com/gadgets/2026/12/dirty-wrap-is-the-latest-in-a-string-of-linux-kernel-vulnerabilities/",
+   "published": "2026-12-22T20:30:45+00:00",
+   "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Dirty_Wrap_Fedora_Sudo_User-e1797964681736-1152x648.jpg",
+   "source": "Ars Technica",
+   "section": "tech",
+   "summary": "The privilege escalation flaw dates back to December 2018."
+  },
+  {
+   "title": "SpaceX recovered Starship and its booster together for the first time",
+   "link": "https://techcrunch.com/2026/12/22/spacex-recovered-starship-and-its-booster-together-for-the-first-time/",
+   "published": "2026-12-22T20:30:12+00:00",
+   "image": "",
+   "source": "TechCrunch",
+   "section": "tech",
+   "summary": "SpaceX's 16th flight test of the Starship rocket saw the company recover both the heavy booster and the spacecraft itself for the first time."
+  },
+  {
+   "title": "New Jersey grandmother wins court battle after unknowingly signing away her home for $1",
+   "link": "https://timesofindia.indiatimes.com/world/us/a-new-jersey-grandmother-says-she-signed-what-she-thought-was-a-30000-loan-note-but-actually-deeded-her-home-of-30-years-away-for-1-an-appeals-court-has-now-voided-the-466814-foreclosure-and-sheriffs-sale/articleshow/136918958.cms",
+   "published": "2026-12-22T20:30:00+00:00",
+   "image": "https://timesofindia.indiatimes.com/photo/136918958.cms",
+   "source": "The Times of India: World",
+   "section": "asia-pacific",
+   "summary": ""
+  },
+  {
+   "title": "SpaceX lands first fully reusable rocket in Texas",
+   "link": "https://www.abc.net.au/news/2026-12-23/spacex-lands-historic-starship-double-catch-mission/107530442",
+   "published": "2026-12-22T20:29:41+00:00",
+   "image": "https://live-production.wcms.abc-cdn.net.au/ee7639e7ea7aae9562153b23abb0b01f?impolicy=wcms_crop_resize&cropH=2725&cropW=4844&xPos=0&yPos=210&width=862&height=485",
+   "source": "ABC News (Australia)",
+   "section": "asia-pacific",
+   "summary": "The test mission marks a major breakthrough towards cutting costs for spacecraft manufacturing."
+  },
+  {
+   "title": "20 years on, Supreme Court relief for man in gutka murder case",
+   "link": "https://timesofindia.indiatimes.com/india/20-years-on-supreme-court-relief-for-man-in-gutka-murder-case/articleshow/136962526.cms",
+   "published": "2026-12-22T20:29:31+00:00",
+   "image": "",
+   "source": "The Times of India: Top Stories",
+   "section": "asia-pacific",
+   "summary": ""
+  },
+  {
+   "title": "Eisenkot lands in Florida as Netanyahu takes to Fox News",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/22/eisenkot-lands-in-florida-as-netanyahu-takes-to-fox-news?traffic_source=rss",
+   "published": "2026-12-22T20:27:52+00:00",
+   "image": "",
+   "source": "Al Jazeera",
+   "section": "middle-east",
+   "summary": "Israel\u2019s new PM, Gadi Eisenkot, arrived in Florida to meet Donald Trump at his residence, Mar-a-Lago."
+  },
+  {
+   "title": "Former junior Aussie tennis hopeful cops seven-year doping ban",
+   "link": "https://www.abc.net.au/news/2026-12-23/akira-santillan-handed-seven-year-doping-ban-from-tennis/107530498",
+   "published": "2026-12-22T20:25:58+00:00",
+   "image": "https://live-production.wcms.abc-cdn.net.au/8b076f54af5d2f561f3f2924bf3d878a?impolicy=wcms_crop_resize&cropH=2370&cropW=4214&xPos=0&yPos=506&width=862&height=485",
+   "source": "ABC News (Australia)",
+   "section": "asia-pacific",
+   "summary": "Akira Santillan, once seen as one of the big young hopes of Australian tennis, has been handed a seven-year ban, the longest suspension ever handed out by the sport's prosecutors for doping offences."
+  },
+  {
+   "title": "Rolls-Royce bought in UAE for Dh1.3 million turns out to be stolen from Canada; buyer ordered to refund $347,000",
+   "link": "https://timesofindia.indiatimes.com/world/middle-east/a-man-bought-a-rolls-royce-from-a-dubai-dealer-and-resold-it-not-knowing-it-was-stolen-in-canada-and-after-police-seized-it-a-court-ordered-him-to-refund-the-buyer-about-347000-while-he-still-chases-the-dealer/articleshow/136938205.cms",
+   "published": "2026-12-22T20:25:00+00:00",
+   "image": "https://timesofindia.indiatimes.com/photo/136938205.cms",
+   "source": "The Times of India: World",
+   "section": "asia-pacific",
+   "summary": ""
+  },
+  {
+   "title": "Of 38 judges in Supreme Court now, 9 may go on to be CJIs",
+   "link": "https://timesofindia.indiatimes.com/india/of-38-judges-in-sc-now-9-may-go-on-to-be-cjis/articleshow/136962510.cms",
+   "published": "2026-12-22T20:23:22+00:00",
+   "image": "",
+   "source": "The Times of India: Top Stories",
+   "section": "asia-pacific",
+   "summary": ""
+  },
+  {
+   "title": "France faces drug 'crisis' amid record cocaine seizures",
+   "link": "https://www.france24.com/en/france/20261222-france-faces-drug-crisis-amid-record-cocaine-seizures",
+   "published": "2026-12-22T20:21:40+00:00",
+   "image": "https://s.france24.com/media/display/4ae0c2d0-fe45-11f1-a1b2-216aed18483f/w:1024/p:16x9/6a1e7f6019467f935afa1471271957662efdfb72.jpg",
+   "source": "France 24: World",
+   "section": "europe",
+   "summary": "French authorities seized a record 84 tonnes of cocaine in 2025, up from 54 tonnes the previous year, the country's anti-drugs agency said Tuesday, warning that trafficking had reached crisis levels."
+  },
+  {
+   "title": "\ud83d\udd34 SpaceX completes historic Starship double-catch in major breakthrough",
+   "link": "https://www.france24.com/en/technology/20261222-spacex-completes-historic-starship-double-catch",
+   "published": "2026-12-22T20:17:52+00:00",
+   "image": "",
+   "source": "France 24: World",
+   "section": "world",
+   "summary": ""
+  },
+  {
+   "title": "The S&P 500's biggest winner this year isn't an AI name. How to trade it from here",
+   "link": "https://www.cnbc.com/2026/12/22/the-sp-500s-biggest-winner-this-year-isnt-an-ai-name-how-to-trade-it-from-here.html",
+   "published": "2026-12-22T20:17:23+00:00",
+   "image": "",
+   "source": "CNBC: World Markets",
+   "section": "business",
+   "summary": "Moderna is up more than 730% this year, posting 13 daily gains of more than 10% along the way."
+  },
+  {
+   "title": "GPS study reveals the surprising urban habits of endangered Hawaiian owls",
+   "link": "https://timesofindia.indiatimes.com/science/wildlife/in-2021-researchers-fitted-five-endangered-hawaiian-pueo-owls-on-oahu-with-gps-trackers-more-than-3150-location-records-reveal-where-they-roost-by-day-and-how-they-use-urban-areas-at-night/articleshow/136949079.cms",
+   "published": "2026-12-22T20:15:00+00:00",
+   "image": "https://timesofindia.indiatimes.com/photo/136949079.cms",
+   "source": "The Times of India: World",
+   "section": "asia-pacific",
+   "summary": ""
+  },
+  {
+   "title": "SpaceX makes historic double catch of Starship rocket",
+   "link": "https://www.bbc.co.uk/news/videos/cq988yn96773o?at_medium=RSS&at_campaign=rss",
+   "published": "2026-12-22T20:13:34+00:00",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e7e1/live/01a34880-fe46-11f1-857b-116d6e26972c.jpg",
+   "source": "BBC News: World",
+   "section": "world",
+   "summary": "The catch of Starship Flight 16's upper stage marks the first time both stages of an orbital rocket have been recovered."
+  },
+  {
+   "title": "Taylor Sheridan Refuses to Attend Premieres in Los Angeles Because of Hollywood\u2019s \u2018Corrupting, Superficial Nature\u2019",
+   "link": "https://variety.com/2026/tv/news/taylor-sheridan-refuses-la-premieres-hollywood-1236983078/",
+   "published": "2026-12-22T20:11:21+00:00",
+   "image": "https://variety.com/wp-content/uploads/2026/12/1358519550-e1797968590255.jpg",
+   "source": "Variety",
+   "section": "entertainment",
+   "summary": "One of Hollywood\u2019s biggest hitmakers would rather not step foot in Hollywood. Taylor Sheridan, the writer-producer-director behind \u201cYellowstone,\u201d \u201cLandman,\u201d \u201cLioness\u201d and a dozen other shows, said he refuses to attend premieres in Los Angeles because of the city\u2019s \u201ccorrupting, superficial nature.\u201d \u2026"
+  },
+  {
+   "title": "Trump says cut-price deal to sell American Red Cross HQ will expand White House",
+   "link": "https://www.theguardian.com/us-news/2026/dec/22/trump-red-cross-headquarters-sale",
+   "published": "2026-12-22T20:09:51+00:00",
+   "image": "https://i.guim.co.uk/img/media/7faaa0c46ed6e39508ddee65bc4160ec04c3da37/535_0_6766_5414/master/6766.jpg?width=140&quality=85&auto=format&fit=max&s=62c3d14acba82d884f7165714aca761b",
+   "source": "The Guardian: World",
+   "section": "americas",
+   "summary": "Humanitarian body seeks meeting over government\u2019s planned sale of site to post-presidential library foundation Donald Trump has confirmed his administration had agreed to sell the American Red Cross headquarters in Washington DC to the foundation he set up to build a post-presidential library. \u2026"
+  },
+  {
+   "title": "Malawi's gold rush offers a glint of hope amid dollar drought",
+   "link": "http://www.africanews.com/2026/12/22/malawis-gold-rush-offers-a-glint-of-hope-amid-dollar-drought/",
+   "published": "2026-12-22T20:08:26+00:00",
+   "image": "http://images.euronews.com/articles/stories/10/04/52/30/640x360_cmsv2_100d1433-cc1b-5497-895b-5798669900cd-10045230.jpg?1797942894",
+   "source": "Africanews",
+   "section": "africa",
+   "summary": "With foreign exchange shortages crippling Malawi's economy, hundreds are turning to informal gold mining as a new source of income."
+  },
+  {
+   "title": "\u2018The Murder Of JonBen\u00e9t Ramsey\u2019 Weekly Audience Grows 52% To No. 1 In Netflix TV; \u2018From\u2019 Sneaks To Third Place",
+   "link": "https://deadline.com/2026/12/murder-of-jonbenet-ramsey-audience-grows-from-ranks-netflix-1237256775/",
+   "published": "2026-12-22T20:06:19+00:00",
+   "image": "https://deadline.com/wp-content/uploads/2026/12/Untitled-Design-2026-12-22T120228.807.png",
+   "source": "Deadline",
+   "section": "entertainment",
+   "summary": "The Murder of JonBen\u00e9t Ramsey grew its audience 52% in its first full week on Netflix, gathering 12 million views from December 14 to 20. The limited series, starring Melissa McCarthy and Clive Owen, rose to the top of the English TV list for the week as well, reaching the Top 10 in 88 countries"
+  },
+  {
+   "title": "\u2018The Murder of JonBen\u00e9t Ramsey\u2019 Jumps 52%, Hitting 12 Million Views in Second Week on Netflix",
+   "link": "https://variety.com/2026/tv/news/murder-of-jonbenet-ramsey-ratings-netflix-1236983108/",
+   "published": "2026-12-22T20:06:10+00:00",
+   "image": "https://variety.com/wp-content/uploads/2026/12/JBR_103_CL_1029_0480r.jpg",
+   "source": "Variety",
+   "section": "entertainment",
+   "summary": "\u201cThe Murder of JonBen\u00e9t Ramsey,\u201d the Netflix true crime series starring Melissa McCarthy, hit a strong 12 million views on Netflix between Dec. 14-20. With that total, the series ranks as the streamer\u2019s most-watched TV series of the week, marking a 52% jump after debuting at No. \u2026"
+  },
+  {
+   "title": "What we know about Ukraine's new ballistic missile",
+   "link": "https://www.bbc.co.uk/news/videos/c9lyylzgen4xo?at_medium=RSS&at_campaign=rss",
+   "published": "2026-12-22T20:04:03+00:00",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c52d/live/4c430a20-fe40-11f1-b462-6bbda1ac84cb.jpg",
+   "source": "BBC News: World",
+   "section": "europe",
+   "summary": "President Zelensky claims a ballistic missile developed in the country hit a Russian target successfully for the first time."
+  },
+  {
+   "title": "Jawan killed, another wounded as avalanche hits Army post in Kupwara",
+   "link": "https://timesofindia.indiatimes.com/india/jawan-killed-another-wounded-as-avalanche-hits-army-post-in-kupwara/articleshow/136961800.cms",
+   "published": "2026-12-22T20:03:46+00:00",
+   "image": "",
+   "source": "The Times of India: Top Stories",
+   "section": "asia-pacific",
+   "summary": ""
+  },
+  {
+   "title": "Live: Israel\u2019s Eisenkot meets Trump, marking first foreign trip as PM",
+   "link": "https://www.aljazeera.com/news/liveblog/2026/12/22/live-israels-eisenkot-to-meet-trump-marking-first-foreign-trip-as-pm?traffic_source=rss",
+   "published": "2026-12-22T20:01:27+00:00",
+   "image": "",
+   "source": "Al Jazeera",
+   "section": "americas",
+   "summary": "Eisenkot will meet Trump at his Florida home, bypassing the White House and Washington in first visit to the US."
+  },
+  {
+   "title": "Historic 112-room governors' residence set for royal refurbishment",
+   "link": "https://www.abc.net.au/news/2026-12-23/king-refurbishment-governors-retreat-hillview-estate/107507272",
+   "published": "2026-12-22T20:01:05+00:00",
+   "image": "https://live-production.wcms.abc-cdn.net.au/b1320172d907142a0a004a421903a9aa?impolicy=wcms_crop_resize&cropH=2813&cropW=5000&xPos=0&yPos=518&width=862&height=485",
+   "source": "ABC News (Australia)",
+   "section": "asia-pacific",
+   "summary": "Once the summer home for 16 NSW governors, Hillview Estate at Sutton Forest is set for a royal makeover courtesy of The King's Foundation Australia."
+  },
+  {
+   "title": "Boy\u2019s dragon doodle takes Ladakh story to Oscar shortlist",
+   "link": "https://timesofindia.indiatimes.com/india/boys-dragon-doodle-takes-ladakh-story-to-oscar-shortlist/articleshow/136962117.cms",
+   "published": "2026-12-22T20:00:25+00:00",
+   "image": "",
+   "source": "The Times of India: Top Stories",
+   "section": "asia-pacific",
+   "summary": ""
+  },
+  {
+   "title": "I\u2019d Never Seen an \u2018Avengers\u2019 Movie. So I Started With \u2018Doomsday\u2019",
+   "link": "https://variety.com/2026/film/news/avengers-doomsday-review-marvel-newcomer-1236983054/",
+   "published": "2026-12-22T20:00:00+00:00",
+   "image": "https://variety.com/wp-content/uploads/2026/12/MCDAVDO_WD049_ffdf44.jpg",
+   "source": "Variety",
+   "section": "entertainment",
+   "summary": "SPOILER ALERT: This story contains spoilers for \u201cAvengers: Doomsday,\u201d now playing in theaters. There are 38 movies, plus a dozen or so TV shows, that lead up to \u201cAvengers: Doomsday.\u201d But what if you ignored all that and went in (relatively) blind? Could you still enjoy it? \u2026"
+  },
+  {
+   "title": "\u2018Baywatch\u2019 Gets Early Premiere Following Fox NFL Doubleheader",
+   "link": "https://deadline.com/2026/12/baywatch-early-premiere-fox-nfl-doubleheader-1237256752/",
+   "published": "2026-12-22T20:00:00+00:00",
+   "image": "https://deadline.com/wp-content/uploads/2026/10/Baywatch.jpg",
+   "source": "Deadline",
+   "section": "entertainment",
+   "summary": "Baywatch, Fox\u2019s anticipated upcoming reboot, is getting a special preview on Sunday, Jan. 3 immediately following the Fox NFL doubleheader. It will air at 8 p.m. ET/live to all time zones following the game and The OT on Fox and Fox One, next day on Hulu. Check out a new promo below. Baywatch will have"
+  },
+  {
+   "title": "Ukraine claims first successful use of its own ballistic missile",
+   "link": "https://www.dw.com/en/ukraine-claims-first-successful-use-of-its-own-ballistic-missile/a-80280489?maca=en-rss-en-top-1022-rdf",
+   "published": "2026-12-22T19:58:00+00:00",
+   "image": "",
+   "source": "DW: Top Stories",
+   "section": "europe",
+   "summary": "Ukraine says it has successfully struck a Russian military target with its own ballistic missile FP-7. Meanwhile, Kyiv and Washington are discussing upcoming holiday ceasefires and air defense supplies."
+  },
+  {
+   "title": "At least 23 killed after a landslide in Peru sweeps vehicles into a river",
+   "link": "https://www.aljazeera.com/news/2026/12/22/at-least-23-killed-after-a-landslide-in-peru-sweeps-vehicles-into-a-river?traffic_source=rss",
+   "published": "2026-12-22T19:57:51+00:00",
+   "image": "",
+   "source": "Al Jazeera",
+   "section": "americas",
+   "summary": "This is the second major landslide to hit the country in two weeks, after heavy rains linked to El Nino."
+  },
+  {
+   "title": "It\u2019s a buyer\u2019s market for condos in much of the U.S.\u2014even in cities with housing shortages",
+   "link": "https://www.cnbc.com/make-it/2026/12/22/why-the-us-condo-market-favors-buyers.html",
+   "published": "2026-12-22T19:55:42+00:00",
+   "image": "",
+   "source": "CNBC: World Markets",
+   "section": "business",
+   "summary": "Condos still offer a more affordable path to homeownership than detached homes, but buyers hoping for quickly rising property values may be disappointed."
+  },
+  {
+   "title": "US unseals indictment unmasking two allegedly key ShinyHunters hackers",
+   "link": "https://arstechnica.com/tech-policy/2026/12/us-unseals-indictment-unmasking-two-allegedly-key-shinyhunters-hackers/",
+   "published": "2026-12-22T19:55:05+00:00",
+   "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-1608428927-1152x648.jpg",
+   "source": "Ars Technica",
+   "section": "tech",
+   "summary": "Accused ShinyHunters hackers face decades in prison if convicted."
+  },
+  {
+   "title": "Rape support hotlines \u2018inundated\u2019 with calls after Joanne Young case",
+   "link": "https://www.theguardian.com/society/2026/dec/22/support-lines-inundated-sexual-abuse-cases",
+   "published": "2026-12-22T19:52:54+00:00",
+   "image": "https://i.guim.co.uk/img/media/d5acf3f932dddc4a5e4547dead9502bab963c6c3/569_35_3652_2922/master/3652.jpg?width=140&quality=85&auto=format&fit=max&s=0f45a1f6965f7fa2a54aaabc67f54c98",
+   "source": "The Guardian: World",
+   "section": "europe",
+   "summary": "Comments by Rape Crisis England & Wales chief come as police renew appeal for information about seventh suspect in case Rape support lines have been inundated with calls following the Joanne Young drug rape trial and other high-profile abuse cases, the chief executive of Rape Crisis England & Wales (RCEW) has said. \u2026"
+  },
+  {
+   "title": "At least 23 killed in new El Nino-fuelled landslide in Peru",
+   "link": "https://www.scmp.com/news/world/americas/article/3379043/least-23-killed-new-el-nino-fuelled-landslide-peru",
+   "published": "2026-12-22T19:52:41+00:00",
+   "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/23/6a756aed-acfb-457b-9934-409ab4ba9ee4_1b3bbb22.jpg?itok=W3nxTv3z&v=1797969148",
+   "source": "South China Morning Post: World",
+   "section": "americas",
+   "summary": "A landslide killed at least 23 people in the southern Peruvian department of Puno on Monday night, the second major landslide in as many weeks \u200cto strike the Andean nation, which has been battered by the El Nino weather phenomenon. \u2026"
   },
   {
    "title": "The Best Concerts of 2026",
@@ -29,13 +875,13 @@
    "summary": "CNN has renewed Have I Got News For You for a sixth season, with the series returning on Jan. 30 for an expanded run of 20 new episodes. The network is bringing its traditional spring and fall seasons together for the single extended run this year. The 9 p.m. ET Saturday night show, hosted by"
   },
   {
-   "title": "Trump says Red Cross headquarters will be acquired by his foundation and become part of White House \u2013 live",
-   "link": "https://www.theguardian.com/us-news/live/2026/dec/22/ai-chip-export-controls-china-trump-eisenkot-meeting-israel-red-cross-latest-news-updates",
-   "published": "2026-12-22T19:44:01+00:00",
-   "image": "https://i.guim.co.uk/img/media/4e139eb9effa37b0385a5af84e3819c9b8cd0286/533_0_4610_3689/master/4610.jpg?width=140&quality=85&auto=format&fit=max&s=cd6ca1e0e98be4d2f6e6147c5bb9e5d0",
-   "source": "The Guardian: World",
-   "section": "americas",
-   "summary": "Trump claims expansion would be \u2018seamless\u2019 but that \u2018a lot of work\u2019 would have to be done on the Red Cross building Sign up for the Breaking News US email Another incoming committee chair, Jamie Raskin , has written to Donald Trump requesting information from the White House on whether the G20 summit , which Trump\u2026"
+   "title": "Threat downgraded for fires near Ballarat",
+   "link": "https://www.abc.net.au/news/2026-12-23/victoria-bushfire-dereel-emergency/107530092",
+   "published": "2026-12-22T19:49:08+00:00",
+   "image": "https://live-production.wcms.abc-cdn.net.au/b02c64ed788981f9136b75fa31cbf42c?impolicy=wcms_crop_resize&cropH=1080&cropW=1920&xPos=0&yPos=0&width=862&height=485",
+   "source": "ABC News (Australia)",
+   "section": "asia-pacific",
+   "summary": "People were urged to evacuate an area south of Ballarat yesterday, but the fires have been downgraded to Watch and Act level as rain arrives."
   },
   {
    "title": "Sam Kerr returns 'home' with new Chelsea deal six months after leaving",
@@ -45,6 +891,24 @@
    "source": "ABC News (Australia)",
    "section": "asia-pacific",
    "summary": "Sam Kerr is to make a sensational return to Chelsea just six months after she left, declaring that rejoining the club where she's still idolised feels like coming \"home\"."
+  },
+  {
+   "title": "Can the war in Sudan widen into a regional conflict?",
+   "link": "https://www.aljazeera.com/video/inside-story/2026/12/22/can-the-war-in-sudan-widen-into-a-regional-conflict?traffic_source=rss",
+   "published": "2026-12-22T19:40:30+00:00",
+   "image": "",
+   "source": "Al Jazeera",
+   "section": "africa",
+   "summary": "Fighting spreads across the country causing more deaths and displacement."
+  },
+  {
+   "title": "Jerusalem Daily: French FM visits Gaza crossing",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/22/jerusalem-daily-french-fm-visits-gaza-crossing?traffic_source=rss",
+   "published": "2026-12-22T19:39:23+00:00",
+   "image": "",
+   "source": "Al Jazeera",
+   "section": "europe",
+   "summary": "France\u2019s foreign minister says Gaza\u2019s blockade is lifted, but five babies have died from the cold this winter."
   },
   {
    "title": "Mother donates kidney to stranger to help secure one for her son",
@@ -155,7 +1019,7 @@
    "summary": ""
   },
   {
-   "title": "Independent grocers welcome Christmas rush amid Woolworths cyber attack",
+   "title": "Christmas 'rat race' for markets, fishers and butchers after Woolworths hack",
    "link": "https://www.abc.net.au/news/2026-12-23/nsw-christmas-rush-for-small-businesses-amid-woolworths-hack/107524100",
    "published": "2026-12-22T19:23:59+00:00",
    "image": "https://live-production.wcms.abc-cdn.net.au/28475b316b540d509a749ddd5cf12127?impolicy=wcms_crop_resize&cropH=909&cropW=1616&xPos=0&yPos=86&width=862&height=485",
@@ -173,13 +1037,22 @@
    "summary": "A report following a year-long inquiry concluded that the tightening of bail laws after a spate of youth crime in regional NSW had no impact in reducing offending."
   },
   {
-   "title": "South Korea emerges as key link in Australia's illicit tobacco chain",
+   "title": "South Korean tip-off leads to seizure of 63 million black market cigarettes",
    "link": "https://www.abc.net.au/news/2026-12-23/south-korea-used-as-illegal-tobacco-transit-point-into-australia/107524414",
    "published": "2026-12-22T19:20:50+00:00",
-   "image": "https://live-production.wcms.abc-cdn.net.au/a67f968c88cc7b0f1f26fccf7d3f0426?impolicy=wcms_crop_resize&cropH=2592&cropW=4608&xPos=0&yPos=240&width=862&height=485",
+   "image": "https://live-production.wcms.abc-cdn.net.au/26304612e9dc885ecc1c169847955ac3?impolicy=wcms_crop_resize&cropH=543&cropW=966&xPos=0&yPos=218&width=862&height=485",
    "source": "ABC News (Australia)",
    "section": "asia-pacific",
    "summary": "Tobacco smugglers are increasingly using South Korea has a stopover point for the illegal trade of tobacco into Australia."
+  },
+  {
+   "title": "Congressional Christmas crackdown on Chinese chip sales may as well have been an empty box",
+   "link": "https://www.theregister.com/public-sector/2026/12/22/congressional-christmas-crackdown-on-chinese-chip-sales-may-as-well-have-been-an-empty-box/5318211",
+   "published": "2026-12-22T19:20:23+00:00",
+   "image": "https://image.theregister.com/?imageId=5318216&width=800",
+   "source": "The Register",
+   "section": "tech",
+   "summary": "Most of the restrictions were already in force, and what remained were threats of action to be determined at a later date"
   },
   {
    "title": "Aled Jones 'never thought' childhood hit would still be part of Christmas",
@@ -225,15 +1098,6 @@
    "source": "ABC News (Australia)",
    "section": "asia-pacific",
    "summary": "Police will continue searching for a second person who remains missing at Gunnamatta Beach after the body of one person was found last night."
-  },
-  {
-   "title": "Israel's Eisenkot lands in Florida for first meeting with Trump",
-   "link": "https://www.cnbc.com/2026/12/22/israel-eisenkot-trump.html",
-   "published": "2026-12-22T18:49:03+00:00",
-   "image": "",
-   "source": "CNBC: World Markets",
-   "section": "business",
-   "summary": "New Israeli Prime Minister Gadi Eisenkot will talk Iran, Gaza in his first face-to-face with President Trump."
   },
   {
    "title": "Sixth man jailed for sexual abuse of British woman in Pelicot-like case",
@@ -290,15 +1154,6 @@
    "summary": "Reports suggest MC Stan threw his Bigg Boss 16 trophy into a toilet after Salman Khan made comments during the finale. Stan also removed Bigg Boss photos, including images with Khan, from Instagram. Khan told Yung DSA he had outperformed Stan, referencing DSA\u2019s age, family, performances and Yerwada. \u2026"
   },
   {
-   "title": "10-year yield remains above 5% as investors look ahead to a key inflation gauge",
-   "link": "https://www.cnbc.com/2026/12/22/us-treasury-yields-investors-key-inflation-gauge.html",
-   "published": "2026-12-22T18:40:49+00:00",
-   "image": "",
-   "source": "CNBC: World Markets",
-   "section": "business",
-   "summary": "U.S. Treasury yields were little changed on Tuesday as investors looked ahead to a key inflation gauge amid a holiday-shortened trading week."
-  },
-  {
    "title": "Serbian ex-PM arrested for alleged corruption: Could Vucic be next?",
    "link": "https://www.aljazeera.com/news/2026/12/22/serbian-ex-pm-arrested-for-alleged-corruption-could-vucic-be-next?traffic_source=rss",
    "published": "2026-12-22T18:38:08+00:00",
@@ -353,15 +1208,6 @@
    "summary": "Trump recently said he believed \"something very dramatic and positive will happen with Cuba\" in the next two years."
   },
   {
-   "title": "Chanel Contos on starting a national movement about consent",
-   "link": "https://www.abc.net.au/news/2026-12-23/chanel-contos-creating-campaign-that-changed-consent-education/107480732",
-   "published": "2026-12-22T18:30:00+00:00",
-   "image": "https://live-production.wcms.abc-cdn.net.au/7f19e6aa0bcbe8ac09bc855372c223e5?impolicy=wcms_crop_resize&cropH=2813&cropW=5000&xPos=0&yPos=260&width=862&height=485",
-   "source": "ABC News (Australia)",
-   "section": "asia-pacific",
-   "summary": "The idea behind Chanel Contos's national movement came about a year before she launched it on social media. It took moving overseas to have the courage to see it through."
-  },
-  {
    "title": "All aboard for this week's travel quiz",
    "link": "https://www.abc.net.au/news/2026-12-23/travel-quiz-december-23/107501978",
    "published": "2026-12-22T18:30:00+00:00",
@@ -369,6 +1215,15 @@
    "source": "ABC News (Australia)",
    "section": "asia-pacific",
    "summary": "Which country has the largest population of wild tigers? And what do the flags of Uruguay, Greece and Nicaragua have in common?"
+  },
+  {
+   "title": "Chanel Contos on starting a national movement about consent",
+   "link": "https://www.abc.net.au/news/2026-12-23/chanel-contos-creating-campaign-that-changed-consent-education/107480732",
+   "published": "2026-12-22T18:30:00+00:00",
+   "image": "https://live-production.wcms.abc-cdn.net.au/7f19e6aa0bcbe8ac09bc855372c223e5?impolicy=wcms_crop_resize&cropH=2813&cropW=5000&xPos=0&yPos=260&width=862&height=485",
+   "source": "ABC News (Australia)",
+   "section": "asia-pacific",
+   "summary": "The idea behind Chanel Contos's national movement came about a year before she launched it on social media. It took moving overseas to have the courage to see it through."
   },
   {
    "title": "Taxi Santa spreads joy in tough times despite sweltering heat",
@@ -389,13 +1244,13 @@
    "summary": "Macron calls for Israeli withdrawal from southern Lebanon, pledges support for Beirut as end of UN peacekeeping mission lo"
   },
   {
-   "title": "Red Cross executives to meet with Trump officials after learning of HQ sale",
-   "link": "https://www.theguardian.com/us-news/2026/dec/22/trump-red-cross-headquarters-sale",
-   "published": "2026-12-22T18:28:49+00:00",
-   "image": "https://i.guim.co.uk/img/media/7faaa0c46ed6e39508ddee65bc4160ec04c3da37/535_0_6766_5414/master/6766.jpg?width=140&quality=85&auto=format&fit=max&s=62c3d14acba82d884f7165714aca761b",
-   "source": "The Guardian: World",
-   "section": "americas",
-   "summary": "Organization\u2019s DC headquarters could be sold by the government to Trump\u2019s library foundation American Red Cross executives plan to meet White House officials after it emerged that the organization\u2019s Washington DC headquarters could be sold by the US federal government to Donald Trump\u2019s library foundation. \u2026"
+   "title": "Source of Mers virus cases in China remains unexplained",
+   "link": "https://www.bbc.co.uk/news/articles/cjn55ze74y5vo?at_medium=RSS&at_campaign=rss",
+   "published": "2026-12-22T18:28:47+00:00",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5d3a/live/79c24000-fe23-11f1-8a12-ff4890b186c7.jpg",
+   "source": "BBC News: Asia",
+   "section": "asia-pacific",
+   "summary": "No link between the people infected has been identified, leading scientists to say the outbreak needs to be managed carefully."
   },
   {
    "title": "Met launches murder inquiry after 17-year-old found with stab wounds after car crash",
@@ -432,15 +1287,6 @@
    "source": "The Guardian: Americas",
    "section": "americas",
    "summary": "The far-right president promised Argentina would be the freest country in the world. Three years on, its economic fortunes depend on decisions taken in Washington Has Donald Trump\u2019s favourite president just slashed his way into recession? It seems so. \u2026"
-  },
-  {
-   "title": "Nvidia credit rating cut by S&P on potential export violations and lack of executive oversight",
-   "link": "https://www.cnbc.com/2026/12/22/nvidia-nvda-downgrade.html",
-   "published": "2026-12-22T18:25:04+00:00",
-   "image": "",
-   "source": "CNBC: World Markets",
-   "section": "business",
-   "summary": "Nvidia's financial fundamentals remain strong but \"potential export-control violations and ongoing investigations pose downside credit risks,\" S&P said."
   },
   {
    "title": "Texas family turns historic 25-acre property into public nature preserve after mother's dying wish",
@@ -533,22 +1379,13 @@
    "summary": "The cash-strapped city faces pressure to raise revenue as it has less than 14 days operating cash."
   },
   {
-   "title": "Rape support hotlines \u2018inundated\u2019 with calls after Joanne Young case",
-   "link": "https://www.theguardian.com/society/2026/dec/22/support-lines-inundated-sexual-abuse-cases",
-   "published": "2026-12-22T18:03:23+00:00",
-   "image": "https://i.guim.co.uk/img/media/d5acf3f932dddc4a5e4547dead9502bab963c6c3/569_35_3652_2922/master/3652.jpg?width=140&quality=85&auto=format&fit=max&s=0f45a1f6965f7fa2a54aaabc67f54c98",
-   "source": "The Guardian: World",
-   "section": "europe",
-   "summary": "Rape Crisis England & Wales chief says other recent high-profile cases have also brought flood of calls Rape support lines have been inundated with calls following the Joanne Young drug rape trial and other high-profile abuse cases, the chief executive of Rape Crisis England & Wales has said. \u2026"
-  },
-  {
-   "title": "Israel has not lifted Gaza aid blockade, says UN, as fifth child dies of hypothermia",
+   "title": "12-day-old boy dies in Gaza as UN says Eisenkot government still blocking aid",
    "link": "https://www.theguardian.com/world/2026/dec/22/israel-gaza-aid-blockade-un-hypothermia-cold-children",
    "published": "2026-12-22T18:01:51+00:00",
-   "image": "https://i.guim.co.uk/img/media/c9e8980887140d065a0b290ad71868450d6abe90/1081_0_5406_4325/master/5406.jpg?width=140&quality=85&auto=format&fit=max&s=10c4cdd150ce657a566ac01a422fa4a1",
+   "image": "https://i.guim.co.uk/img/media/6b4cd4e10ad1767deb64f3ff4908b2e5131578fb/235_0_5593_4475/master/5593.jpg?width=140&quality=85&auto=format&fit=max&s=3bc215949afc4960481b878735aa2fae",
    "source": "The Guardian: World",
    "section": "middle-east",
-   "summary": "New government had appeared to soften Israel\u2019s stance on supplies but top humanitarian envoy says nothing has changed The cold has killed a 12-day-old boy in Gaza, the fifth child to die from hypothermia there this winter, as a top UN official said Israel\u2019s new government had not eased a blockade on desperately needed\u2026"
+   "summary": "Ministers in new Israeli government have acknowledged \u2018human tragedy\u2019 but envoy says essential goods still denied The cold has killed a 12-day-old boy in Gaza, the fifth child to die from hypothermia there this winter, as a top UN official said Israel\u2019s new government had not eased a blockade on desperately needed aid\u2026"
   },
   {
    "title": "Skydance Sent a Handful of Employees Who Took Buyout Offers Too Much Money \u2014 and Asked Them to Send It Back",
@@ -767,15 +1604,6 @@
    "summary": "Mudslides in San Vicente, Ecuador killed 19, left homes buried in debris and one person missing, as residents and rescuers struggle in a state of emergency."
   },
   {
-   "title": "It\u2019s a buyer\u2019s market for condos in much of the U.S.\u2014even in cities with housing shortages",
-   "link": "https://www.cnbc.com/make-it/2026/12/22/why-the-us-condo-market-favors-buyers.html",
-   "published": "2026-12-22T17:30:01+00:00",
-   "image": "",
-   "source": "CNBC: World Markets",
-   "section": "business",
-   "summary": "Condos still offer a more affordable path to homeownership than detached homes, but buyers hoping for quickly rising property values may be disappointed."
-  },
-  {
    "title": "\u2018Jumanji: Open World\u2019 Review: This Dull Fantasy Franchise Reboot Threequel Must Have Seemed Like A Good Idea At The Time\u2026",
    "link": "https://deadline.com/2026/12/jumanji-open-world-review-franchise-reboot-threequel-1237256603/",
    "published": "2026-12-22T17:30:00+00:00",
@@ -884,13 +1712,13 @@
    "summary": "EXCLUSIVE: A big indie film deal is almost done just before the holiday as we can reveal that AMC\u2019s new distribution label Leawood Films and Lionsgate have come out victorious in the multi-buyer battle for U.S. rights to the Gerard Butler and Hayley Atwell action movie Empire City. \u2026"
   },
   {
-   "title": "West Virginia woman loses land share as judges remove $2,017 mowing charge",
+   "title": "Court upholds transfer of woman's share in 25-acre land, reverses mowing charge",
    "link": "https://timesofindia.indiatimes.com/world/us/a-west-virginia-woman-lost-her-11-11-share-of-a-25-acre-property-and-was-due-1642-83-under-a-court-order-judges-upheld-the-transfer-but-reversed-a-2017-mowing-charge-that-will-change-the-payout-calculation/articleshow/136956487.cms",
    "published": "2026-12-22T17:14:27+00:00",
-   "image": "https://timesofindia.indiatimes.com/photo/136956487.cms",
-   "source": "The Times of India: World",
+   "image": "",
+   "source": "The Times of India: Top Stories",
    "section": "asia-pacific",
-   "summary": ""
+   "summary": "A West Virginia appeals court upheld the transfer of a 25-acre jointly owned property to majority owner Molena Rose, finding its steep terrain and limited access made division impractical. Minority owner Creda Hall Hacker had sought a split, a chance to buy the property, or a public auction. \u2026"
   },
   {
    "title": "India script history as Abhishek, Sooryavanshi firepower seals record-breaking win",
@@ -1343,6 +2171,15 @@
    "summary": ""
   },
   {
+   "title": "Memory-centric design helps AI data centers work smarter, not harder",
+   "link": "https://www.theregister.com/storage/2026/12/22/partner-content-memory-centric-design-helps-ai-data-centers-work-smarter-not-harder/5317244",
+   "published": "2026-12-22T16:00:00+00:00",
+   "image": "https://image.theregister.com/?imageId=5317248&width=800",
+   "source": "The Register",
+   "section": "tech",
+   "summary": "PARTNER CONTENT: A new center of gravity"
+  },
+  {
    "title": "OWN To Premiere \u2018The Lorraine\u2019 On MLK Jr. Day Weekend, Documentary About Historic Motel Where Civil Rights Leader Was Slain",
    "link": "https://deadline.com/2026/12/the-lorraine-own-premiere-1237254102/",
    "published": "2026-12-22T16:00:00+00:00",
@@ -1359,15 +2196,6 @@
    "source": "Deadline",
    "section": "entertainment",
    "summary": "EXCLUSIVE: The Atlasphere is back and ready to roll. American Gladiators is returning to Amazon for a second season that has been described as \u201cbigger, bolder and more intense\u201d. The competition series will premiere its second season Prime Video on January 27, 2027. \u2026"
-  },
-  {
-   "title": "Memory-centric design helps AI data centers work smarter, not harder",
-   "link": "https://www.theregister.com/storage/2026/12/22/partner-content-memory-centric-design-helps-ai-data-centers-work-smarter-not-harder/5317244",
-   "published": "2026-12-22T16:00:00+00:00",
-   "image": "https://image.theregister.com/?imageId=5317248&width=800",
-   "source": "The Register",
-   "section": "tech",
-   "summary": "PARTNER CONTENT: A new center of gravity"
   },
   {
    "title": "Katherine LaNasa and Fran Drescher to Be Honored at Inaugural SHE Media Illuminate Awards (EXCLUSIVE)",
@@ -1674,15 +2502,6 @@
    "source": "The Guardian: World",
    "section": "asia-pacific",
    "summary": "Operation under way to relocate more than 170 hikers and staff from fire-threatened park, while Launceston sresidents told to take shelter Get our breaking news email , free app or daily news podcast Emergency bushfire warnings have been issued across parts of Victoria, South Australia and Tasmania as millions of\u2026"
-  },
-  {
-   "title": "Russia and Ukraine step up attacks on bridges ahead of first Christmas ceasefire",
-   "link": "https://www.bbc.co.uk/news/articles/cre33wvjq8qno?at_medium=RSS&at_campaign=rss",
-   "published": "2026-12-22T15:18:27+00:00",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/712f/live/882bfd80-fe27-11f1-83aa-1be806eb3ef7.jpg",
-   "source": "BBC News: World",
-   "section": "europe",
-   "summary": "The strikes on bridges come as Ukraine says it has successfully launched a new domestically produced ballistic missile."
   },
   {
    "title": "MPs call in Royal Mail bosses to address \u2018national scandal\u2019 of very late deliveries",
@@ -2252,15 +3071,6 @@
    "summary": ""
   },
   {
-   "title": "Gaza's Board of Peace ceasefire process stalls amid political deadlock",
-   "link": "https://www.dw.com/en/gaza-s-board-of-peace-ceasefire-process-stalls-amid-political-deadlock/a-80278041?maca=en-rss-en-top-1022-rdf",
-   "published": "2026-12-22T13:58:00+00:00",
-   "image": "",
-   "source": "DW: Top Stories",
-   "section": "middle-east",
-   "summary": "Donald Trump's 20-point ceasefire plan outlines a path forward for Gaza, but its implementation faces major security and governance obstacles."
-  },
-  {
    "title": "Grasshopper Film @ 10: Ryan Krivoshey On The Indie Distributor\u2019s First Decade & Future Plans, Including A Leap Into Production",
    "link": "https://deadline.com/2026/12/grasshopper-film-ryan-krivoshey-10th-anniversary-production-1237256360/",
    "published": "2026-12-22T13:50:12+00:00",
@@ -2567,13 +3377,13 @@
    "summary": "Australian politicians face \u2018monumentally increased\u2019 abuse and death threats since independent MP for Indi lost both her legs Get our daily political email , free app or daily news podcast Every politician in Australia\u2019s parliament will be issued with mobile duress alarms registered with triple zero as security is\u2026"
   },
   {
-   "title": "Nearly one in 10 recently-bought properties selling at a loss as house price downturn hits",
+   "title": "Nearly one in 10 recently bought properties selling at a loss as Australia\u2019s house price downturn hits",
    "link": "https://www.theguardian.com/australia-news/2026/dec/23/one-in-10-recently-bought-properties-selling-at-a-loss-as-housing-downturn-squeezes-new-owners",
    "published": "2026-12-22T13:01:03+00:00",
    "image": "https://i.guim.co.uk/img/media/01a6ba8c63e4609b64e66b868d87a33d2ec037c1/681_0_6772_5418/master/6772.jpg?width=140&quality=85&auto=format&fit=max&s=67e76e842481d8e14170323573e77f68",
    "source": "The Guardian: World",
    "section": "asia-pacific",
-   "summary": "Those selling homes in Melbourne, ACT and Sydney most likely to lose money, as experts says recent buyers have had little time to accumulate gains Get our breaking news email , free app or daily news podcast Almost one in 10 recent property buyers who sold in the September quarter recorded a loss, as the nation\u2019s\u2026"
+   "summary": "Those selling homes in Melbourne, ACT and Sydney most likely to lose money, as experts says recent buyers have had little time to accumulate gains Get our breaking news email , free app or daily news podcast Almost one in 10 recent property buyers who sold in the September quarter recorded a loss, as Australia\u2019s\u2026"
   },
   {
    "title": "Deadly Israeli attacks on Gaza surge as Eisenkot set to meet Trump in US",
@@ -3335,10 +4145,10 @@
    "title": "Tribunal overturns order for Mark Latham to pay Sydney MP Alex Greenwich $100,000",
    "link": "https://www.theguardian.com/australia-news/2026/dec/22/mark-latham-not-pay-sydney-mp-alex-greenwich-100000-tribunal-ntwnfb",
    "published": "2026-12-22T11:29:52+00:00",
-   "image": "https://i.guim.co.uk/img/media/80e7415b2a53dc8736fcdd6687a9401b16039884/316_0_3125_2500/master/3125.jpg?width=140&quality=85&auto=format&fit=max&s=767fd57d5ab6e667cf1c98ad32cbc6ee",
+   "image": "https://i.guim.co.uk/img/media/79193aac849e04f2cb537bcb946f60a4004417cd/416_0_4038_3230/master/4038.jpg?width=140&quality=85&auto=format&fit=max&s=420d9247fa15697553b0f841d0c75e4b",
    "source": "The Guardian: World",
    "section": "asia-pacific",
-   "summary": "New South Wales civil and administrative tribunal (Ncat) finds it lacks authority to judge Latham\u2019s claim of constitutional breach A tribunal has thrown out a previous decision ordering Mark Latham to pay $100,000 to independent Sydney MP Alex Greenwich as compensation for alleged homosexual vilification and workplace\u2026"
+   "summary": "New South Wales civil and administrative tribunal finds it lacks authority to judge Latham\u2019s claim of constitutional breach A tribunal has thrown out a previous decision ordering Mark Latham to pay $100,000 to independent Sydney MP Alex Greenwich as compensation for alleged homosexual vilification and workplace sexual\u2026"
   },
   {
    "title": "Ecuador: Town buried in mud after flash flood",
@@ -4056,7 +4866,7 @@
    "link": "https://www.france24.com/en/gadi-eisenkot-to-meet-with-trump-in-florida",
    "published": "2026-12-22T09:27:48+00:00",
    "image": "https://s.france24.com/media/display/215ec0e0-fde8-11f1-9ea2-93f4f5b28d02/w:1024/p:16x9/EN-20261222-090659-090855-CS.jpg",
-   "source": "France 24: World",
+   "source": "France 24: Middle East",
    "section": "middle-east",
    "summary": "Gadi Eisenkot is heading to Florida for his first overseas visit as Israel's new prime minister, where he is due to meet US President Donald Trump on Tuesday in a bid to strengthen ties with Israel's closest ally. \u2026"
   },
@@ -4065,7 +4875,7 @@
    "link": "https://www.france24.com/en/prominent-arrests-over-2020-beirut-blast",
    "published": "2026-12-22T09:26:53+00:00",
    "image": "https://s.france24.com/media/display/d94879a4-fde7-11f1-b377-93f4f5b28d02/w:1024/p:16x9/EN-20261222-090429-090627-CS.jpg",
-   "source": "France 24: World",
+   "source": "France 24: Middle East",
    "section": "middle-east",
    "summary": "Lebanese authorities have arrested nine former military and security officials in connection with the devastating 2020 Beirut port explosion. One of the world's largest non-nuclear blasts, the disaster killed and injured many and left victims' families fighting for answers for years. \u2026"
   },
@@ -4395,11 +5205,11 @@
   },
   {
    "title": "Buying salmon? Here's what the label doesn't tell you",
-   "link": "https://www.dw.com/en/buying-salmon-here-s-what-the-label-doesn-t-tell-you/a-80270019?maca=en-rss-en-top-1022-rdf",
+   "link": "https://www.dw.com/en/buying-salmon-here-s-what-the-label-doesn-t-tell-you/a-80270019?maca=en-rss-en-bus-2091-rdf",
    "published": "2026-12-22T08:11:00+00:00",
    "image": "",
-   "source": "DW: Top Stories",
-   "section": "world",
+   "source": "DW: Business",
+   "section": "business",
    "summary": "Warming waters could make it harder to keep farmed salmon healthy. What does that mean for the fish on your plate?"
   },
   {
@@ -4772,7 +5582,7 @@
    "summary": "Jersey professionals under 40 can apply for a leadership programme linking the UK and France."
   },
   {
-   "title": "Trump and Eisenkot to discuss Iran, Gaza and Syria in first face-to-face talks",
+   "title": "New Israeli PM Eisenkot arrives in US ahead of first face-to-face talks with Trump",
    "link": "https://www.euronews.com/2026/12/22/trump-and-eisenkot-to-discuss-iran-gaza-and-syria-in-first-face-to-face-talks",
    "published": "2026-12-22T06:54:30+00:00",
    "image": "",
@@ -5454,6 +6264,15 @@
    "source": "Variety",
    "section": "entertainment",
    "summary": "Jamie Dornan, who is set to star as Aragorn in \u201cLord of the Rings: The Hunt for Gollum,\u201d recently opened up about his experience filming the eighth film in the Middle-earth franchise \u2014 and what it was like to see Ian McKellen, the original Gandalf. While appearing on the \u201cMy Life in Movies\u201d show, host"
+  },
+  {
+   "title": "Live: Donald Trump to meet new Israeli PM Gadi Eisenkot in Florida",
+   "link": "https://www.france24.com/en/middle-east/20261222-live-un-raises-appeal-to-4-6-billion-in-2027-as-gazans-struggle-to-survive",
+   "published": "2026-12-22T04:33:21+00:00",
+   "image": "https://s.france24.com/media/display/08a2b53e-fe51-11f1-95e2-b345180e84f4/w:1024/p:16x9/AFP-20261221-E36H9UN-v4-HighRes-IsraelUsDiplomacy.jpg",
+   "source": "France 24: Middle East",
+   "section": "middle-east",
+   "summary": "US President Donald Trump is set to meet on Tuesday new Israeli PM Gadi Eisenkot for a first face-to-face meeting in Mar-a-Lago, Florida. Meanwhile, the UN raised its appeal for the occupied Palestinian Territories by over 10% to $4.6 \u200bbillion next \u200cyear, warning that Gazans were \"struggling to survive amid\u2026"
   },
   {
    "title": "Live: Macron pledges French support for Lebanon's reconstruction as he wraps up visit",
@@ -10442,12 +11261,12 @@
    "summary": "Children may respond differently when they observe how parents communicate, cooperate, and handle disagreements. Research has associated parents\u2019 relationship quality and co-parenting patterns with children\u2019s adjustment and behaviour during family interactions. \u2026"
   },
   {
-   "title": "Four Seasons frontman Frankie Valli dies aged 92",
+   "title": "Four Seasons singer Frankie Valli dies aged 92",
    "link": "https://www.bbc.co.uk/news/articles/c3y00rpvzy8yo?at_medium=RSS&at_campaign=rss",
    "published": "2026-12-21T13:26:08+00:00",
    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c84d/live/28ba2070-fd00-11f1-83aa-1be806eb3ef7.jpg",
-   "source": "BBC News: US & Canada",
-   "section": "americas",
+   "source": "BBC News: Entertainment & Arts",
+   "section": "entertainment",
    "summary": "The American singer rose to fame in the 60s and 70s and was known for hits such as Oh What a Night and Can't Take My Eyes Off You."
   },
   {
@@ -20745,519 +21564,6 @@
    "source": "The Times of India: World",
    "section": "asia-pacific",
    "summary": ""
-  },
-  {
-   "title": "Police fire tear gas as anti-government protests sweep France",
-   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/19/police-fire-tear-gas-as-anti-government-protests-sweep-france?traffic_source=rss",
-   "published": "2026-12-19T21:53:46+00:00",
-   "image": "",
-   "source": "Al Jazeera",
-   "section": "europe",
-   "summary": "Police fired tear gas and arrested hundreds as anti-government protests swept across France."
-  },
-  {
-   "title": "Strictly Come Dancing crowns its latest winner",
-   "link": "https://www.bbc.co.uk/news/articles/c6x2999jqdnzo?at_medium=RSS&at_campaign=rss",
-   "published": "2026-12-19T21:49:01+00:00",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/82f3/live/4df56ab0-fbf3-11f1-b462-6bbda1ac84cb.jpg",
-   "source": "BBC News: Entertainment & Arts",
-   "section": "entertainment",
-   "summary": "The three remaining couples took to the dance floor for the final of the BBC One show on Saturday."
-  },
-  {
-   "title": "Man dead and woman critical after explosion in makeshift spray-paint booth",
-   "link": "https://www.abc.net.au/news/2026-12-20/qld-fatal-house-fire-southport/107520978",
-   "published": "2026-12-19T21:48:53+00:00",
-   "image": "https://live-production.wcms.abc-cdn.net.au/b675e3646bce67fdfe0df6ed98c9f159?impolicy=wcms_crop_resize&cropH=2813&cropW=5000&xPos=0&yPos=0&width=862&height=485",
-   "source": "ABC News (Australia)",
-   "section": "asia-pacific",
-   "summary": "Emergency services were called to a house fire in Southport on Saturday morning, believed to have been triggered by an explosion in a garage."
-  },
-  {
-   "title": "Review: With Dune Part III, we have a sci-fi trilogy for the ages",
-   "link": "https://arstechnica.com/culture/2026/12/review-with-dune-part-iii-we-have-a-sci-fi-trilogy-for-the-ages/",
-   "published": "2026-12-19T21:46:30+00:00",
-   "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/dune6-1152x648-1797341751.jpg",
-   "source": "Ars Technica",
-   "section": "tech",
-   "summary": "The vibes are great. Just don't think too hard about the glaring inconsistencies in plot, Paul Atreides' arc."
-  },
-  {
-   "title": "Residents preserve town's historic buildings by simply moving in",
-   "link": "https://www.abc.net.au/news/2026-12-20/heritage-buildings-get-new-lease-on-life/107504976",
-   "published": "2026-12-19T21:30:39+00:00",
-   "image": "https://live-production.wcms.abc-cdn.net.au/cfd56fbec12fdbb3f440517c5f30d8e8?impolicy=wcms_crop_resize&cropH=2798&cropW=4975&xPos=0&yPos=515&width=862&height=485",
-   "source": "ABC News (Australia)",
-   "section": "asia-pacific",
-   "summary": "They chose to live in the building instead of turning it into a museum."
-  },
-  {
-   "title": "Hong Kong is back. But it\u2019s a reinvention, not a return",
-   "link": "https://www.scmp.com/opinion/hong-kong-opinion/article/3378372/hong-kong-back-its-reinvention-not-return",
-   "published": "2026-12-19T21:30:05+00:00",
-   "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/17/426f3a3e-a831-41c1-8871-4a440e87b66f_1213f4c9.jpg?itok=btau4tCn&v=1797499264",
-   "source": "South China Morning Post: World",
-   "section": "asia-pacific",
-   "summary": "Returning to Hong Kong after more than a year away feels like walking into a city in mid-rehearsal for a different show. Leading a group of classmates from Oxford here not long ago, I found the city humming with a familiar kinetic energy, but to a new rhythm. \u2026"
-  },
-  {
-   "title": "Chile suspends Anglo American copper mine after pollution spill",
-   "link": "https://www.dw.com/en/chile-suspends-anglo-american-copper-mine-after-pollution-spill/a-80267091?maca=en-rss-en-top-1022-rdf",
-   "published": "2026-12-19T21:30:00+00:00",
-   "image": "",
-   "source": "DW: Top Stories",
-   "section": "americas",
-   "summary": "Chile has suspended operations at Anglo American's Los Bronces copper mine for 10 days after pollution spills contaminated a river near Santiago, prompting regulatory charges and a criminal investigation."
-  },
-  {
-   "title": "Christmas truce broken: 3 Kuki festival shoppers shot at in Manipur, 2 critical",
-   "link": "https://timesofindia.indiatimes.com/city/guwahati/jolt-to-xmas-truce-appeal-as-firing-injures-3-kuki-zo-shoppers-in-manipur/articleshow/136883505.cms",
-   "published": "2026-12-19T21:29:00+00:00",
-   "image": "",
-   "source": "The Times of India: Top Stories",
-   "section": "asia-pacific",
-   "summary": "Three Kuki-Zo people were shot while returning from Christmas shopping in Manipur\u2019s Kangpokpi district, ending a five-week lull. Two women remained critically injured, while a man suffered a hand wound and lost a finger. \u2026"
-  },
-  {
-   "title": "Kathy Hochul\u2019s veto looks like good news for NYC surveillance pricing ban",
-   "link": "https://techcrunch.com/2026/12/19/kathy-hochuls-veto-looks-like-good-news-for-nyc-surveillance-pricing-ban/",
-   "published": "2026-12-19T21:26:42+00:00",
-   "image": "",
-   "source": "TechCrunch",
-   "section": "tech",
-   "summary": "NYC passed a separate ban on December 12."
-  },
-  {
-   "title": "Texas couple wins $34.5 million after oilfield truck crash leaves man permanently injured",
-   "link": "https://timesofindia.indiatimes.com/world/us/a-texas-truck-driver-was-unable-to-return-to-work-following-a-2024-crash-involving-an-oilfield-companys-truck-a-jury-has-awarded-him-and-his-wife-more-than-34-5-million-following-a-two-week-trial/articleshow/136843795.cms",
-   "published": "2026-12-19T21:25:00+00:00",
-   "image": "https://timesofindia.indiatimes.com/photo/136843795.cms",
-   "source": "The Times of India: World",
-   "section": "asia-pacific",
-   "summary": ""
-  },
-  {
-   "title": "California vet awarded $6 million after being wrongly linked to death of bomb-sniffing police dog",
-   "link": "https://timesofindia.indiatimes.com/world/us/a-california-veterinarian-was-named-in-a-sheriffs-memo-as-having-examined-a-police-dog-that-died-in-a-hot-car-despite-never-seeing-the-animal-a-jury-has-now-awarded-her-6-million-in-a-lawsuit-against-the-county/articleshow/136870922.cms",
-   "published": "2026-12-19T21:20:00+00:00",
-   "image": "https://timesofindia.indiatimes.com/photo/136870922.cms",
-   "source": "The Times of India: World",
-   "section": "asia-pacific",
-   "summary": ""
-  },
-  {
-   "title": "Nigeria faces widespread electricity outage",
-   "link": "https://www.france24.com/en/nigeria-faces-widespread-electricity-outage",
-   "published": "2026-12-19T21:17:44+00:00",
-   "image": "https://s.france24.com/media/display/28697022-fb2e-11f1-bff2-c96e65c7c051/w:1024/p:16x9/DL00006196-VOD-00023691-01.jpg",
-   "source": "France 24: Africa",
-   "section": "africa",
-   "summary": "In tonight's edition, Nigeria plunged again into darkness as a second national grid collapse in just 48 hours leaves much of the country without power. Also, war and drought are driving Sudan deeper into a food crisis, leaving millions at risk of famine. \u2026"
-  },
-  {
-   "title": "Barack Obama on why parents should cherish the years before children turn teens",
-   "link": "https://timesofindia.indiatimes.com/life-style/parenting/moments/by-the-time-theyre-6-or-7-everything-changes-barack-obama-on-why-parents-should-cherish-the-years-before-their-children-become-teenagers-its-a-golden-period/articleshow/136850156.cms",
-   "published": "2026-12-19T21:15:00+00:00",
-   "image": "",
-   "source": "The Times of India: Top Stories",
-   "section": "asia-pacific",
-   "summary": "Obama and Tom Hanks discussed how parent-child relationships evolve from childhood into adulthood. Obama observed that children begin forming their own opinions around six or seven, even as they still crave time with their parents. \u2026"
-  },
-  {
-   "title": "Festive cheer replaced by empty shelves at some David Jones stores",
-   "link": "https://www.abc.net.au/news/2026-12-20/sa-david-jones-adelaide-empty-closure/107515814",
-   "published": "2026-12-19T21:13:55+00:00",
-   "image": "https://live-production.wcms.abc-cdn.net.au/aab6f9bf083baa4201793aca6e1f091c?impolicy=wcms_crop_resize&cropH=2268&cropW=4032&xPos=0&yPos=429&width=862&height=485",
-   "source": "ABC News (Australia)",
-   "section": "asia-pacific",
-   "summary": "While South Australians are still reeling from the announcement that David Jones will close its flagship Rundle Mall store, Adelaide's other two suburban stores have begun clearing out."
-  },
-  {
-   "title": "Three survivors rescued after US boat strike in Pacific",
-   "link": "https://www.aljazeera.com/news/2026/12/19/three-survivors-rescued-after-us-boat-strike-in-pacific?traffic_source=rss",
-   "published": "2026-12-19T21:10:29+00:00",
-   "image": "",
-   "source": "Al Jazeera",
-   "section": "americas",
-   "summary": "Three survivors rescued after US military strike on vessel allegedly linked to drug trafficking in Pacific waters."
-  },
-  {
-   "title": "Willie Geist Says Goodbye To Joe & Mika In Final \u2018Morning Joe\u2019 Segment: \u201cTwenty Years Is Not A Job, It\u2019s A Life\u201d",
-   "link": "https://deadline.com/2026/12/willie-geist-morning-joe-final-appearance-1237255070/",
-   "published": "2026-12-19T21:08:06+00:00",
-   "image": "https://deadline.com/wp-content/uploads/2026/12/GettyImages-2207751462.jpg",
-   "source": "Deadline",
-   "section": "entertainment",
-   "summary": "Willie Geist said goodbye to Morning Joe yesterday in a segment that saw his MS NOW colleagues, including, of course, Joe Scarborough and Mika Brzezinski gathering for the send-off. \u201cEverything good that\u2019s happened in my life professionally started right her,\u201d co-anchor Geist said at the end of the segment. \u2026"
-  },
-  {
-   "title": "Three-week closure of Brisbane's iconic Story Bridge 'short-sighted'",
-   "link": "https://www.abc.net.au/news/2026-12-20/brisbane-story-bridge-three-week-closure/107508978",
-   "published": "2026-12-19T21:06:19+00:00",
-   "image": "https://live-production.wcms.abc-cdn.net.au/3bacb254e6fc2541e654d6f50b1746e6?impolicy=wcms_crop_resize&cropH=2813&cropW=5000&xPos=0&yPos=0&width=862&height=485",
-   "source": "ABC News (Australia)",
-   "section": "asia-pacific",
-   "summary": "The three-week closure of Brisbane's Story Bridge has been labelled \"short-sighted\" by a local business owner, while others have raised concerns about having to pay tolls."
-  },
-  {
-   "title": "Parenting, poverty, boredom behind kids roaming the streets at night",
-   "link": "https://www.abc.net.au/news/2026-12-20/night-patrol-amoonguna-nt-communities-children-wandering-streets/107344456",
-   "published": "2026-12-19T21:04:49+00:00",
-   "image": "https://live-production.wcms.abc-cdn.net.au/647c93e1a90b507c6b38cf4d7c630ab1?impolicy=wcms_crop_resize&cropH=2239&cropW=3980&xPos=10&yPos=0&width=862&height=485",
-   "source": "ABC News (Australia)",
-   "section": "asia-pacific",
-   "summary": "When night falls and baking summer temperatures drop to a bearable level in the Indigenous community of Amoonguna, south of Alice Springs, groups of children wander the streets."
-  },
-  {
-   "title": "Dog lost in Colorado for 43 days loses 22 pounds before family reunion on return",
-   "link": "https://timesofindia.indiatimes.com/world/us/a-dog-vanished-into-the-colorado-mountains-during-his-owners-cross-country-move-after-43-days-in-the-wilderness-and-losing-22-pounds-he-was-finally-reunited-with-his-family/articleshow/136726985.cms",
-   "published": "2026-12-19T21:00:00+00:00",
-   "image": "https://timesofindia.indiatimes.com/photo/136726985.cms",
-   "source": "The Times of India: World",
-   "section": "asia-pacific",
-   "summary": ""
-  },
-  {
-   "title": "Paramedic told to 'dump' patient at Launceston hospital",
-   "link": "https://www.abc.net.au/news/2026-12-20/ambulance-response-times-tasmania-get-worse-paramedic-story/107507362",
-   "published": "2026-12-19T20:59:35+00:00",
-   "image": "https://live-production.wcms.abc-cdn.net.au/752c56ab0782a3d273c3e3eb6ec58ae8?impolicy=wcms_crop_resize&cropH=563&cropW=1001&xPos=0&yPos=89&width=862&height=485",
-   "source": "ABC News (Australia)",
-   "section": "asia-pacific",
-   "summary": "A paramedic has detailed the \"traumatic experience\" of being told to \"dump\" a patient in the Launceston General Hospital's emergency department and \"run\" without a full handover."
-  },
-  {
-   "title": "Cuba\u2019s leader warns of \u2018hell on earth\u2019 if attacked as tensions with US rise",
-   "link": "https://www.aljazeera.com/news/2026/12/19/cubas-leader-warns-of-hell-on-earth-if-attacked-as-tensions-with-us-rise?traffic_source=rss",
-   "published": "2026-12-19T20:56:48+00:00",
-   "image": "",
-   "source": "Al Jazeera",
-   "section": "americas",
-   "summary": "Miguel Diaz-Canel says Havana does not seek war with the US but will defend itself."
-  },
-  {
-   "title": "Joe Root surpasses Ricky Ponting with another Test century in South Africa",
-   "link": "https://www.abc.net.au/news/2026-12-20/joe-root-century-south-africa-england-test-series/107520942",
-   "published": "2026-12-19T20:54:14+00:00",
-   "image": "https://live-production.wcms.abc-cdn.net.au/e508b8ce938f9c4a0e4234fc23c4368f?impolicy=wcms_crop_resize&cropH=1408&cropW=2503&xPos=0&yPos=490&width=862&height=485",
-   "source": "ABC News (Australia)",
-   "section": "asia-pacific",
-   "summary": "With his 42nd Test century, England captain Joe Root moves one ahead of Australian great Ricky Ponting for third on the all-time list."
-  },
-  {
-   "title": "Israel imposes sweeping movement restrictions across West Bank",
-   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/19/aje-onl-nf_israel-impose-movement-restrictions-west-bank-191226?traffic_source=rss",
-   "published": "2026-12-19T20:52:16+00:00",
-   "image": "",
-   "source": "Al Jazeera",
-   "section": "middle-east",
-   "summary": "Israel has launched a major military operation in the occupied West Bank, closing more than 50 checkpoints."
-  },
-  {
-   "title": "Christmas in Ukraine: Bombarded by Russia and hoping for a miracle",
-   "link": "https://www.dw.com/en/christmas-in-ukraine-bombarded-by-russia-and-hoping-for-a-miracle/a-80256748?maca=en-rss-en-top-1022-rdf",
-   "published": "2026-12-19T20:47:00+00:00",
-   "image": "",
-   "source": "DW: Top Stories",
-   "section": "europe",
-   "summary": "In spite of power outages and the biting winter winds, Ukrainians are doing their best to spread a little holiday cheer. Many find hope in celebrating holiday traditions and spending time with others."
-  },
-  {
-   "title": "Madison Huang tries to steady the ship after her dad\u2019s scandal",
-   "link": "https://timesofindia.indiatimes.com/world/us/madison-huang-tries-to-steady-the-ship-after-her-dads-scandal/articleshow/136884978.cms",
-   "published": "2026-12-19T20:44:10+00:00",
-   "image": "",
-   "source": "The Times of India: Top Stories",
-   "section": "asia-pacific",
-   "summary": "At Nvidia, Madison Huang\u2019s position now reaches beyond marketing and event planning: she handles public messaging, approves her father\u2019s images, and acts as a link to him. Staff accounts of her rise vary, ranging from praise for her capabilities to doubts about her expertise. \u2026"
-  },
-  {
-   "title": "FAA whistleblower says AI rollout is leaving air traffic controllers \u2018confused and frustrated\u2019",
-   "link": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/",
-   "published": "2026-12-19T20:43:28+00:00",
-   "image": "",
-   "source": "TechCrunch",
-   "section": "tech",
-   "summary": "An air traffic controller with the Federal Aviation Administration said the \u201chasty integration\u201d of an AI tool called the SMART system has left his colleagues \u201cconfused and frustrated.\u201d"
-  },
-  {
-   "title": "Diver leaves wine bottles to age offshore in DIY project",
-   "link": "https://www.abc.net.au/news/2026-12-20/sydney-diver-leaves-wine-offshore-for-16-months/107510374",
-   "published": "2026-12-19T20:42:04+00:00",
-   "image": "https://live-production.wcms.abc-cdn.net.au/5fd12abb62b61d79d601271a1f9f718a?impolicy=wcms_crop_resize&cropH=1604&cropW=2851&xPos=0&yPos=556&width=862&height=485",
-   "source": "ABC News (Australia)",
-   "section": "asia-pacific",
-   "summary": "A Sydney diver goes to unusual lengths under the sea in a bid to improve his favourite drop."
-  },
-  {
-   "title": "7 killed as Hasina's Awami League supporters clash with security forces in Bangladesh",
-   "link": "https://timesofindia.indiatimes.com/world/south-asia/7-die-in-clashes-between-awami-supporters-security-personnel/articleshow/136884976.cms",
-   "published": "2026-12-19T20:39:39+00:00",
-   "image": "",
-   "source": "The Times of India: Top Stories",
-   "section": "asia-pacific",
-   "summary": "Police and Awami League activists clashed in Gopalganj and Madaripur on Saturday, leaving seven people dead. Reports put injuries at about 60 amid violence linked to the banned party\u2019s lockdown programme. Three people died near Baroitala, while another clash in Tekerhat-Tatikanda killed four. \u2026"
-  },
-  {
-   "title": "Scarlett Johansson Signed on for \u2018Batman 2\u2019 Because She\u2019d \u2018Been Trying\u2019 to Work With Robert Pattinson \u2018For a Long Time\u2019 and Said: \u2018Maybe This Is Our Moment\u2019",
-   "link": "https://variety.com/2026/film/news/scarlett-johansson-batman-2-robert-pattinson-1236979917/",
-   "published": "2026-12-19T20:39:04+00:00",
-   "image": "https://variety.com/wp-content/uploads/2026/12/Newport-Beach-Film-Festival-Honors-and-Varietys-10-Actors-to-Watch-Dune-Part-Three-UK-Premiere-Arrivals-1000.jpg",
-   "source": "Variety",
-   "section": "entertainment",
-   "summary": "While Scarlett Johansson has been tight-lipped about her involvement in \u201cThe Batman Part II\u201d thus far, she recently explained that part of the reason she wanted to join the film was because of Robert Pattinson. \u2026"
-  },
-  {
-   "title": "Can\u2019t claim maintenance after brief live-in, says Supreme Court",
-   "link": "https://timesofindia.indiatimes.com/india/cant-claim-maintenance-after-brief-live-in-says-supreme-court/articleshow/136884975.cms",
-   "published": "2026-12-19T20:37:17+00:00",
-   "image": "",
-   "source": "The Times of India: Top Stories",
-   "section": "asia-pacific",
-   "summary": "In clarifying maintenance claims, the Supreme Court distinguished enduring partnerships from short-lived cohabitation: a brief live-in arrangement alone does not create marriage rights or support obligations. A woman may seek maintenance after living together for a reasonably substantial period. \u2026"
-  },
-  {
-   "title": "PM Modi taps Avengers Doomsday buzz to pitch govt report card",
-   "link": "https://timesofindia.indiatimes.com/india/pm-modi-taps-avengers-doomsday-buzz-to-pitch-govt-report-card/articleshow/136884973.cms",
-   "published": "2026-12-19T20:34:25+00:00",
-   "image": "",
-   "source": "The Times of India: Top Stories",
-   "section": "asia-pacific",
-   "summary": "Prime Minister Narendra Modi invoked the Avengers on Saturday to frame his government\u2019s record as a response to persistent national challenges. A social media carousel highlighted Naxalism, terrorism, extreme poverty and access to cooking fuel, alongside changes in Jammu and Kashmir after Article 370\u2019s abrogation. \u2026"
-  },
-  {
-   "title": "Perth family feud: Son takes father and brother to court over business",
-   "link": "https://timesofindia.indiatimes.com/world/australia/perth-family-builds-business-empire-worth-over-100-million-son-takes-father-and-brother-to-court-over-alleged-exclusion-from-family-businesses/articleshow/136791842.cms",
-   "published": "2026-12-19T20:30:00+00:00",
-   "image": "https://timesofindia.indiatimes.com/photo/136791842.cms",
-   "source": "The Times of India: World",
-   "section": "asia-pacific",
-   "summary": ""
-  },
-  {
-   "title": "MacKenzie Scott donates $50 million to nonprofit after a $1,000 loan once helped her stay in college",
-   "link": "https://timesofindia.indiatimes.com/world/us/mackenzie-scott-nearly-dropped-out-of-college-before-a-roommate-lent-her-1000-she-has-now-donated-50-million-to-a-nonprofit-that-has-helped-more-than-100000-students-pursue-higher-education/articleshow/136781804.cms",
-   "published": "2026-12-19T20:30:00+00:00",
-   "image": "https://timesofindia.indiatimes.com/photo/136781804.cms",
-   "source": "The Times of India: World",
-   "section": "asia-pacific",
-   "summary": ""
-  },
-  {
-   "title": "Melania Trump demands apology from Thomas Massie after he claims Epstein files may contain \u2018embarrassing\u2019 information about her: 'Using me as a pawn in your sophomoric political game'",
-   "link": "https://timesofindia.indiatimes.com/world/us/melania-trump-demands-apology-from-thomas-massie-after-he-claims-epstein-files-may-contain-embarrassing-information-about-her-using-me-as-a-pawn-in-your-sophomoric-political-game/articleshow/136884933.cms",
-   "published": "2026-12-19T20:28:08+00:00",
-   "image": "https://timesofindia.indiatimes.com/photo/136884933.cms",
-   "source": "The Times of India: World",
-   "section": "asia-pacific",
-   "summary": ""
-  },
-  {
-   "title": "Actress Marsha Mason's 228-acre herb farm across the river from Georgia O'Keeffe's home listed for $13.5 million",
-   "link": "https://timesofindia.indiatimes.com/real-estate/news/actress-marsha-mason-paid-about-1-million-for-bare-land-in-new-mexico-in-1993-turned-it-into-a-228-acre-herb-farm-across-the-river-from-georgia-okeeffes-home-and-the-estate-is-now-listed-for-13-5-million/articleshow/136869656.cms",
-   "published": "2026-12-19T20:25:00+00:00",
-   "image": "https://timesofindia.indiatimes.com/photo/136869656.cms",
-   "source": "The Times of India: World",
-   "section": "asia-pacific",
-   "summary": ""
-  },
-  {
-   "title": "Spain\u2019s rail operator hit by cyberattack, compromising personal data",
-   "link": "https://www.aljazeera.com/news/2026/12/19/spains-rail-operator-hit-by-cyberattack-compromising-personal-data?traffic_source=rss",
-   "published": "2026-12-19T20:24:59+00:00",
-   "image": "",
-   "source": "Al Jazeera",
-   "section": "europe",
-   "summary": "Renfe hasn't confirmed how many customers have been affected but has asked website users to take precautions."
-  },
-  {
-   "title": "Cross-examination of Subramanian Swamy in National Herald case set for January 13",
-   "link": "https://timesofindia.indiatimes.com/india/cross-examination-of-subramanian-swamy-in-national-herald-case-set-for-january-13/articleshow/136884730.cms",
-   "published": "2026-12-19T20:21:17+00:00",
-   "image": "",
-   "source": "The Times of India: Top Stories",
-   "section": "asia-pacific",
-   "summary": "The National Herald case is moving ahead after Subramanian Swamy withdrew his High Court plea, which had led to a stay in 2021. A Delhi magistrate rejected his request for an adjournment and ordered him to face cross-examination on January 13. \u2026"
-  },
-  {
-   "title": "Time to prepare a different kind of military: CDS Gen NS Raja Subramani",
-   "link": "https://timesofindia.indiatimes.com/defence/news/time-to-prepare-a-different-kind-of-military-cds-gen-ns-raja-subramani/articleshow/136884731.cms",
-   "published": "2026-12-19T20:20:52+00:00",
-   "image": "",
-   "source": "The Times of India: Top Stories",
-   "section": "asia-pacific",
-   "summary": "At a defence conclave, CDS NS Raja Subramani urged India to strengthen military and societal systems for future wars, arguing that nations quick to absorb, adapt and deploy technology gain an advantage. Delegates discussed theatre commands, warfare technology, domestic manufacturing and defence partnerships. \u2026"
-  },
-  {
-   "title": "US believes Russia was behind Serbia explosives factory blast, report says",
-   "link": "https://www.scmp.com/news/world/europe/article/3378730/us-believes-russia-was-behind-serbia-explosives-factory-blast-report-says",
-   "published": "2026-12-19T20:19:05+00:00",
-   "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/20/6c77f42b-93d3-4a05-86a6-abcce20d3234_b24f7853.jpg?itok=bCQE4jpn&v=1797711536",
-   "source": "South China Morning Post: World",
-   "section": "europe",
-   "summary": "US intelligence believes that Russia\u2019s military spy agency, known as the GRU, was responsible for last weekend\u2019s blast at an explosives factory in Serbia that killed 16 people, The New York Times reported on Saturday. \u2026"
-  },
-  {
-   "title": "At key meet ahead of polls, BJP slams Congress for blaming EC for its defeats",
-   "link": "https://timesofindia.indiatimes.com/india/at-key-meet-ahead-of-polls-bjp-slams-congress-for-blaming-ec-for-its-defeats/articleshow/136884729.cms",
-   "published": "2026-12-19T20:17:50+00:00",
-   "image": "",
-   "source": "The Times of India: Top Stories",
-   "section": "asia-pacific",
-   "summary": "At the BJP\u2019s national executive meeting in Delhi, Nitin Nabin urged the government to meet future generations\u2019 hopes and called for dialogue with young people about startups, research, technology and sports. \u2026"
-  },
-  {
-   "title": "Netanyahu urges protesters in Tel Aviv to fight new Israeli government 'everywhere'",
-   "link": "https://www.france24.com/en/middle-east/20261219-netanyahu-urges-protesters-in-tel-aviv-to-fight-new-israeli-government-everywhere",
-   "published": "2026-12-19T20:17:34+00:00",
-   "image": "https://s.france24.com/media/display/ab356808-fbf1-11f1-8fe5-93f4f5b28d02/w:1024/p:16x9/AFP-20261219-E32D8HM-v1-HighRes-IsraelPoliticsProtest.jpg",
-   "source": "France 24: Middle East",
-   "section": "middle-east",
-   "summary": "Thousands of anti-government protesters in Tel Aviv gathered on Saturday for their largest rally yet since new Israeli Prime Minister Gadi Eisenkot took office earlier this month, while the government warned against protest violence targeting Arab citizens. \u2026"
-  },
-  {
-   "title": "After FIR on Sonia Gandhi, Congress cries \u2018vendetta\u2019, BJP slams \u2018vote chori\u2019",
-   "link": "https://timesofindia.indiatimes.com/india/explain-how-sonia-gandhi-was-in-voters-list-before-she-became-citizen-bjp-to-congress/articleshow/136884728.cms",
-   "published": "2026-12-19T20:16:27+00:00",
-   "image": "",
-   "source": "The Times of India: Top Stories",
-   "section": "asia-pacific",
-   "summary": "The BJP challenged Rahul Gandhi\u2019s vote-theft accusations and asked Sonia Gandhi to explain her electoral-roll entry before she became an Indian citizen. BJP spokesperson Patra cited a roll listing her alongside Rajiv Gandhi and questioned the documents behind her enrolment, alleging she later voted. \u2026"
-  },
-  {
-   "title": "Prosecco recalled after it was wrongly labelled alcohol-free",
-   "link": "https://www.abc.net.au/news/2026-12-20/brown-brothers-recall-prosecco-wrongly-labelled-alcohol-free/107520930",
-   "published": "2026-12-19T20:16:17+00:00",
-   "image": "https://live-production.wcms.abc-cdn.net.au/c2c9dfd1eda904972cf409a1a876efca?impolicy=wcms_crop_resize&cropH=270&cropW=480&xPos=0&yPos=56&width=862&height=485",
-   "source": "ABC News (Australia)",
-   "section": "asia-pacific",
-   "summary": "The bottles of Brown Brothers prosecco were labelled as not containing alcohol when they had an alcohol content of 11.5 per cent."
-  },
-  {
-   "title": "'No H-1B stamping slots in India, not even for 2027': Visa guide says many Indians won't get their stamping and shuffling between agents won't fix it",
-   "link": "https://timesofindia.indiatimes.com/world/us/no-h-1b-stamping-slots-in-india-not-even-for-2027-visa-guide-says-many-indians-wont-get-their-stamping-and-shuffling-between-agents-wont-fix-it/articleshow/136884866.cms",
-   "published": "2026-12-19T20:15:17+00:00",
-   "image": "https://timesofindia.indiatimes.com/photo/136884866.cms",
-   "source": "The Times of India: World",
-   "section": "asia-pacific",
-   "summary": ""
-  },
-  {
-   "title": "Mother urges schools to change morning timings amid freezing winter cold",
-   "link": "https://timesofindia.indiatimes.com/life-style/parenting/moments/we-dont-even-need-to-go-to-the-mountains-to-enjoy-real-winter-mother-asks-schools-to-change-morning-timings-for-children-in-in-freezing-winter-cold-social-media-react/articleshow/136848904.cms",
-   "published": "2026-12-19T20:15:00+00:00",
-   "image": "",
-   "source": "The Times of India: Top Stories",
-   "section": "asia-pacific",
-   "summary": "Sakshi Vora called on schools to start later, pointing to thick fog, cold mornings, and the strain early routines place on families. She described parents waking before dawn, layering children\u2019s clothing, and escorting them to bus stops. \u2026"
-  },
-  {
-   "title": "\u2018Boston Blue\u2019 Creator Explains Casting Change As Amaury Nolasco Takes Role",
-   "link": "https://deadline.com/2026/12/boston-blue-amaury-nolasco-recast-1237255052/",
-   "published": "2026-12-19T20:14:18+00:00",
-   "image": "https://deadline.com/wp-content/uploads/2026/12/GettyImages-2277102738-e1797710973192.jpg",
-   "source": "Deadline",
-   "section": "entertainment",
-   "summary": "Boston Blue creator Brandon Sonnier is explaining the show\u2019s recasting of the Arturo Mu\u00f1oz character earlier this month, chalking the move up to five years in prison. \u2026"
-  },
-  {
-   "title": "Those seriously hurt in road crashes to get Rs 1 lakh interim aid",
-   "link": "https://timesofindia.indiatimes.com/india/those-seriously-hurt-in-road-crashes-to-get-rs-1-lakh-interim-aid/articleshow/136884724.cms",
-   "published": "2026-12-19T20:12:44+00:00",
-   "image": "",
-   "source": "The Times of India: Top Stories",
-   "section": "asia-pacific",
-   "summary": "Government rules provide interim compensation for grievously injured road-crash victims and heirs of those killed. Insurers must pay Rs 1 lakh for grievous injuries and Rs 2 lakh to heirs. Tribunal compensation claimants may qualify, including when detailed accident reports count as applications. \u2026"
-  },
-  {
-   "title": "India & France in talks for Emmanuel Macron visit in February",
-   "link": "https://timesofindia.indiatimes.com/india/india-france-in-talks-for-emmanuel-macron-visit-in-february/articleshow/136884723.cms",
-   "published": "2026-12-19T20:12:20+00:00",
-   "image": "",
-   "source": "The Times of India: Top Stories",
-   "section": "asia-pacific",
-   "summary": "French President Emmanuel Macron may visit India in February 2027, though officials say plans remain unconfirmed. The trip would be his fifth and could be his last before France\u2019s presidential election. \u2026"
-  },
-  {
-   "title": "Burnham demands anonymous briefings against King Charles \u2018stop immediately\u2019",
-   "link": "https://www.theguardian.com/politics/2026/dec/19/burnham-demands-anonymous-briefings-against-king-charles-stop-immediately",
-   "published": "2026-12-19T20:11:49+00:00",
-   "image": "https://i.guim.co.uk/img/media/583bcc1313ca61cbac4607d6d50a604fcb581226/369_0_4531_3624/master/4531.jpg?width=140&quality=85&auto=format&fit=max&s=8e9ac1e5b9b6ff5630bb5c45aa32779c",
-   "source": "The Guardian: World",
-   "section": "americas",
-   "summary": "PM resists call for \u2018leak inquiry\u2019 after government sources quoted criticising king\u2019s intervention over proposals for Lords reform Andy Burnham has said unauthorised briefings against King Charles must \u201cstop immediately\u201d as the row over his plan to abolish the House of Lords deepened on Saturday. \u2026"
-  },
-  {
-   "title": "ED director Rahul Navin empanelled for secy-level posts",
-   "link": "https://timesofindia.indiatimes.com/india/ed-director-rahul-navin-empanelled-for-secy-level-posts/articleshow/136884720.cms",
-   "published": "2026-12-19T20:10:24+00:00",
-   "image": "",
-   "source": "The Times of India: Top Stories",
-   "section": "asia-pacific",
-   "summary": "Rahul Navin\u2019s empanelment by the Appointments Committee of the Cabinet for secretary-level positions has renewed attention on how long he may lead the Enforcement Directorate. The 1993-batch IRS officer\u2019s two-year term ended in August, and his extension now runs to August 13, 2027. \u2026"
-  },
-  {
-   "title": "Is Anthropic restricting AI research for safety \u2014 or to \u2018kneecap\u2019 its competitors?",
-   "link": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/",
-   "published": "2026-12-19T20:05:57+00:00",
-   "image": "",
-   "source": "TechCrunch",
-   "section": "tech",
-   "summary": "Anthropic said, \"We expect this approach to be unpopular.\""
-  },
-  {
-   "title": "Houthis claim strikes on Saudi power stations, urge port evacuations",
-   "link": "https://www.aljazeera.com/news/2026/12/19/houthis-claim-strikes-on-saudi-power-stations-urge-port-evacuations?traffic_source=rss",
-   "published": "2026-12-19T20:02:06+00:00",
-   "image": "",
-   "source": "Al Jazeera",
-   "section": "middle-east",
-   "summary": "Houthi-run media blames Saudi Arabia for deadly strikes on Yemen\u2019s capital as fighting intensifies."
-  },
-  {
-   "title": "Spotify Wrapped: How much does it know about you?",
-   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/19/spotify-wrapped-how-much-does-it-know-about-you?traffic_source=rss",
-   "published": "2026-12-19T20:00:48+00:00",
-   "image": "",
-   "source": "Al Jazeera",
-   "section": "world",
-   "summary": "How Spotify Wrapped turned personal listening data into a global marketing phenomenon."
-  },
-  {
-   "title": "25 years on, equal relief to 2 women claiming to be dead man\u2019s wife",
-   "link": "https://timesofindia.indiatimes.com/india/25-years-on-equal-relief-to-2-women-claiming-to-be-dead-mans-wife/articleshow/136884725.cms",
-   "published": "2026-12-19T19:57:38+00:00",
-   "image": "",
-   "source": "The Times of India: Top Stories",
-   "section": "asia-pacific",
-   "summary": "Seeking to end a dispute that had lasted 25 years after Nagaraju\u2019s death, the Supreme Court directed the university to split his pension, provident fund and gratuity equally between two women. Invoking Article 142, the bench resolved their claims without deciding who was his spouse. \u2026"
-  },
-  {
-   "title": "Rs 2.5-crore aircraft parts stolen from Air India, 15 ex-employees, 2 firms named in FIR",
-   "link": "https://timesofindia.indiatimes.com/city/delhi/15-persons-2-firms-named-in-air-india-aircraft-spares-theft-complaint/articleshow/136882866.cms",
-   "published": "2026-12-19T19:54:00+00:00",
-   "image": "",
-   "source": "The Times of India: Top Stories",
-   "section": "asia-pacific",
-   "summary": "Delhi Police has opened an investigation into alleged theft and illegal sale of Air India aircraft components. The FIR names an unknown accused, although Air India identified 15 individuals and two companies in its complaint. \u2026"
-  },
-  {
-   "title": "Liverpool edge Tottenham Hotspur 2-1 thanks to Gakpo brace",
-   "link": "https://www.aljazeera.com/sports/2026/12/19/liverpool-edge-tottenham-hotspur-2-1-thanks-to-gakpo-brace?traffic_source=rss",
-   "published": "2026-12-19T19:53:00+00:00",
-   "image": "",
-   "source": "Al Jazeera",
-   "section": "world",
-   "summary": "Gakpo scores two goal either side of a James Maddison strike for Tottenham, as Spurs let down by wasteful finishing."
-  },
-  {
-   "title": "Why does London say Wallahi?",
-   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/19/why-does-london-say-wallahi?traffic_source=rss",
-   "published": "2026-12-19T19:52:46+00:00",
-   "image": "",
-   "source": "Al Jazeera",
-   "section": "europe",
-   "summary": "Arabic has made its way into London\u2019s everyday language. Walk down the street and you\u2019d expect to hear wallahi."
   }
  ]
 }
