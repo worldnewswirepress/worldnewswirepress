@@ -57,12 +57,4 @@
       <news:title>Hackers Hit Australia’s Home Affairs Department, Knocking Online Forms Offline a Day After Kmart and Aldi Were Attacked</news:title>
     </news:news>
   </url>
-  <url>
-    <loc>https://worldnewswirepress.com/saudi-coalition-strikes-sanaa-houthis-hit-saudi-power-stations-jazan.html</loc>
-    <news:news>
-      <news:publication><news:name>World Newswire Press</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-20T03:50:00+00:00</news:publication_date>
-      <news:title>Saudi-Led Jets Pound Sanaa as the Houthis Say They Hit Three Saudi Power Stations and Tell Red Sea Ports to Evacuate</news:title>
-    </news:news>
-  </url>
 </urlset>
