@@ -2,6 +2,26 @@
  "_note": "Our own stories. wire.py reads this list. A story appears on the site ONLY if signed_off_by is filled in and its embargo time (UTC, or null) has passed. kind: story | release. sponsored: true puts a SPONSORED label on every card and in the RSS title. lead: true makes it the homepage lead. Every image needs photo_credit, and its license is recorded in data/image-credits.json.",
  "articles": [
   {
+   "url": "trump-eisenkot-mar-a-lago-no-immediate-plan-iran-strike-saudi-israel.html",
+   "kind": "story",
+   "section": "middle-east",
+   "tag": "Middle East",
+   "lead": false,
+   "title": "Trump Says There Is ‘No Immediate Plan’ to Strike Iran After His First Meeting With Israel’s New Prime Minister, Gadi Eisenkot",
+   "dek": "The two leaders met for more than an hour at Mar-a-Lago, 12 days after Eisenkot replaced Benjamin Netanyahu. Trump also said Saudi Arabia is “very close” to normal ties with Israel. Is pressure enough?",
+   "image": "img/wnp-eisenkot-trump-photo-web.jpg",
+   "image_alt": "Israeli Prime Minister Gadi Eisenkot in a dark blue suit with an Israeli flag pin, facing the camera",
+   "photo_credit": "Photo: Yahav Trudler (Yahav Studio), CC BY-SA 3.0, via Wikimedia Commons (Gadi Eisenkot; file portrait)",
+   "social_image": "img/wnp-eisenkot-trump-photo-card.jpg",
+   "date": "2026-12-23",
+   "published": "2026-12-23T03:55:00+00:00",
+   "byline": "By the World Desk, World Newswire Press",
+   "byline_short": "World Desk",
+   "signed_off_by": "Terry Bryant (Breaking News Desk standing sign-off)",
+   "embargo": null,
+   "sponsored": false
+  },
+  {
    "url": "spacex-starship-flight-16-first-double-catch-ship-booster-starbase.html",
    "kind": "story",
    "section": "tech",

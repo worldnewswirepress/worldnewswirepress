@@ -328,5 +328,17 @@
   "source": "https://commons.wikimedia.org/wiki/File:Starship_Booster_Return_on_Final_Approach_(54063904149).jpg",
   "license": "CC BY 2.0",
   "caption": "Super Heavy booster on final approach to the Starbase tower on an earlier flight; file photo"
+ },
+ "img/wnp-eisenkot-trump-photo-web.jpg": {
+  "credit": "Yahav Trudler (Yahav Studio), CC BY-SA 3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Gadi_Eisenkot_2_(cropped2).jpg",
+  "license": "CC BY-SA 3.0",
+  "caption": "Gadi Eisenkot; file portrait"
+ },
+ "img/wnp-eisenkot-trump-photo-card.jpg": {
+  "credit": "Yahav Trudler (Yahav Studio), CC BY-SA 3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Gadi_Eisenkot_2_(cropped2).jpg",
+  "license": "CC BY-SA 3.0",
+  "caption": "Gadi Eisenkot; file portrait"
  }
 }
