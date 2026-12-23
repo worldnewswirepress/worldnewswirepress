@@ -6,8 +6,20 @@
 <atom:link href="https://worldnewswirepress.com/feed.xml" rel="self" type="application/rss+xml"/>
 <description>Giving the world a voice. World news from every region.</description>
 <language>en</language>
-<lastBuildDate>Wed, 23 Dec 2026 02:23:30 +0000</lastBuildDate>
+<lastBuildDate>Wed, 23 Dec 2026 03:56:15 +0000</lastBuildDate>
 <image><url>https://worldnewswirepress.com/img/logo-512.png</url><title>World Newswire Press</title><link>https://worldnewswirepress.com/</link></image>
+<item>
+<title>Trump Says There Is ‘No Immediate Plan’ to Strike Iran After His First Meeting With Israel’s New Prime Minister, Gadi Eisenkot</title>
+<link>https://worldnewswirepress.com/trump-eisenkot-mar-a-lago-no-immediate-plan-iran-strike-saudi-israel.html</link>
+<guid isPermaLink="true">https://worldnewswirepress.com/trump-eisenkot-mar-a-lago-no-immediate-plan-iran-strike-saudi-israel.html</guid>
+<pubDate>Wed, 23 Dec 2026 03:55:00 +0000</pubDate>
+<dc:creator>By the World Desk, World Newswire Press</dc:creator>
+<category>Middle East</category>
+<description>The two leaders met for more than an hour at Mar-a-Lago, 12 days after Eisenkot replaced Benjamin Netanyahu. Trump also said Saudi Arabia is “very close” to normal ties with Israel. Is pressure enough?</description>
+<media:content url="https://worldnewswirepress.com/img/wnp-eisenkot-trump-photo-web.jpg" medium="image" type="image/jpeg">
+<media:credit>Photo: Yahav Trudler (Yahav Studio), CC BY-SA 3.0, via Wikimedia Commons (Gadi Eisenkot; file portrait)</media:credit>
+</media:content>
+</item>
 <item>
 <title>SpaceX Catches Starship and Its Booster on the Same Flight for the First Time, 22 Hours Apart, on One Texas Tower</title>
 <link>https://worldnewswirepress.com/spacex-starship-flight-16-first-double-catch-ship-booster-starbase.html</link>
@@ -354,18 +366,6 @@
 <description>The first planes landed in Belarus on Tuesday under a deal brokered by the United States and the UAE. Some of the freed soldiers had been held since 2022. More stages are due within days.</description>
 <media:content url="https://worldnewswirepress.com/img/wnp-pow-swap-photo-web.jpg" medium="image" type="image/jpeg">
 <media:credit>Photo: Office of the President of Ukraine, CC0, via Wikimedia Commons (file photo, May 2025)</media:credit>
-</media:content>
-</item>
-<item>
-<title>Qatari Gas Tanker Al Kharsaah Hit in the Strait of Hormuz as Iran Claims Tankers Struck Its Mines</title>
-<link>https://worldnewswirepress.com/qatar-lng-tanker-al-kharsaah-hit-strait-of-hormuz.html</link>
-<guid isPermaLink="true">https://worldnewswirepress.com/qatar-lng-tanker-al-kharsaah-hit-strait-of-hormuz.html</guid>
-<pubDate>Tue, 15 Dec 2026 13:51:00 +0000</pubDate>
-<dc:creator>By the World Desk, World Newswire Press</dc:creator>
-<category>Middle East</category>
-<description>Nakilat says an unidentified object damaged its LNG carrier on Monday, the third Qatari ship hit since October. The crew is safe, and nobody yet knows what struck it.</description>
-<media:content url="https://worldnewswirepress.com/img/wnp-hormuz-lng-photo-web.jpg" medium="image" type="image/jpeg">
-<media:credit>Photo: devopstom, CC BY-SA 2.0, via Wikimedia Commons</media:credit>
 </media:content>
 </item>
 </channel>
