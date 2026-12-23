@@ -2,6 +2,26 @@
  "_note": "Our own stories. wire.py reads this list. A story appears on the site ONLY if signed_off_by is filled in and its embargo time (UTC, or null) has passed. kind: story | release. sponsored: true puts a SPONSORED label on every card and in the RSS title. lead: true makes it the homepage lead. Every image needs photo_credit, and its license is recorded in data/image-credits.json.",
  "articles": [
   {
+   "url": "us-china-extend-busan-trade-truce-six-months-july-10-2027-bessent-greer.html",
+   "kind": "story",
+   "section": "business",
+   "tag": "Business",
+   "lead": false,
+   "title": "U.S. Says China Has Agreed to a Six-Month Extension of Their Trade Truce, Pushing the Deadline to July 10",
+   "dek": "The deal was due to run out on Jan. 10. Beijing had not confirmed the extension, and a chip bill on Trump’s desk could still upset it. Will the truce hold?",
+   "image": "img/wnp-us-china-truce-photo-web.jpg",
+   "image_alt": "Donald Trump and Xi Jinping shaking hands in front of a row of American and Chinese flags",
+   "photo_credit": "Photo: The White House, public domain, via Wikimedia Commons (Trump and Xi in Busan, South Korea, Oct. 30, 2025; file photo)",
+   "social_image": "img/wnp-us-china-truce-photo-card.jpg",
+   "date": "2026-12-23",
+   "published": "2026-12-23T23:47:00+00:00",
+   "byline": "By the World Desk, World Newswire Press",
+   "byline_short": "World Desk",
+   "signed_off_by": "Terry Bryant (Breaking News Desk standing sign-off)",
+   "embargo": null,
+   "sponsored": false
+  },
+  {
    "url": "finland-shoots-down-suspected-drone-from-russia-hornet-pihtipudas.html",
    "kind": "story",
    "section": "europe",
