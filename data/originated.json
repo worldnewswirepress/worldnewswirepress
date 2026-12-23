@@ -2,6 +2,26 @@
  "_note": "Our own stories. wire.py reads this list. A story appears on the site ONLY if signed_off_by is filled in and its embargo time (UTC, or null) has passed. kind: story | release. sponsored: true puts a SPONSORED label on every card and in the RSS title. lead: true makes it the homepage lead. Every image needs photo_credit, and its license is recorded in data/image-credits.json.",
  "articles": [
   {
+   "url": "finland-shoots-down-suspected-drone-from-russia-hornet-pihtipudas.html",
+   "kind": "story",
+   "section": "europe",
+   "tag": "Europe",
+   "lead": false,
+   "title": "Finland Shoots Down a Suspected Drone That Crossed From Russia, Its First Aerial Shootdown Since World War II",
+   "dek": "A Hornet fighter jet fired 35 minutes after the object crossed the border. Officials still cannot say what it was or who sent it. Did Finland make the right call?",
+   "image": "img/wnp-finland-drone-photo-web.jpg",
+   "image_alt": "A gray Finnish Air Force F/A-18 Hornet climbing steeply with vapor streaming over its wings",
+   "photo_credit": "Photo: Julian Herzog, CC BY 4.0, via Wikimedia Commons (A Finnish Air Force F/A-18C Hornet at an air show in England, 2025; file photo)",
+   "social_image": "img/wnp-finland-drone-photo-card.jpg",
+   "date": "2026-12-23",
+   "published": "2026-12-23T19:58:00+00:00",
+   "byline": "By the World Desk, World Newswire Press",
+   "byline_short": "World Desk",
+   "signed_off_by": "Terry Bryant (Breaking News Desk standing sign-off)",
+   "embargo": null,
+   "sponsored": false
+  },
+  {
    "url": "russia-strikes-ukraine-10-killed-hours-before-christmas-ceasefire-zaporizhzhia-kyiv.html",
    "kind": "story",
    "section": "europe",
