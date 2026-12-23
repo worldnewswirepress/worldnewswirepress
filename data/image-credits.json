@@ -340,5 +340,17 @@
   "source": "https://commons.wikimedia.org/wiki/File:Gadi_Eisenkot_2_(cropped2).jpg",
   "license": "CC BY-SA 3.0",
   "caption": "Gadi Eisenkot; file portrait"
+ },
+ "img/wnp-ukraine-truce-eve-photo-web.jpg": {
+  "credit": "State Emergency Service of Ukraine, CC BY 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Destructions_in_Kyiv_after_Russian_attack,_2025-06-17_(47).jpg",
+  "license": "CC BY 4.0",
+  "caption": "Kyiv after a Russian attack, June 17, 2025; file photo"
+ },
+ "img/wnp-ukraine-truce-eve-photo-card.jpg": {
+  "credit": "State Emergency Service of Ukraine, CC BY 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Destructions_in_Kyiv_after_Russian_attack,_2025-06-17_(47).jpg",
+  "license": "CC BY 4.0",
+  "caption": "Kyiv after a Russian attack, June 17, 2025; file photo"
  }
 }
