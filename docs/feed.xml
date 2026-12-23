@@ -6,8 +6,20 @@
 <atom:link href="https://worldnewswirepress.com/feed.xml" rel="self" type="application/rss+xml"/>
 <description>Giving the world a voice. World news from every region.</description>
 <language>en</language>
-<lastBuildDate>Wed, 23 Dec 2026 10:04:57 +0000</lastBuildDate>
+<lastBuildDate>Wed, 23 Dec 2026 13:53:49 +0000</lastBuildDate>
 <image><url>https://worldnewswirepress.com/img/logo-512.png</url><title>World Newswire Press</title><link>https://worldnewswirepress.com/</link></image>
+<item>
+<title>Russia Kills at Least 10 Across Ukraine Hours Before the Christmas Truce, Including a Mother and Her Two Daughters</title>
+<link>https://worldnewswirepress.com/russia-strikes-ukraine-10-killed-hours-before-christmas-ceasefire-zaporizhzhia-kyiv.html</link>
+<guid isPermaLink="true">https://worldnewswirepress.com/russia-strikes-ukraine-10-killed-hours-before-christmas-ceasefire-zaporizhzhia-kyiv.html</guid>
+<pubDate>Wed, 23 Dec 2026 13:53:00 +0000</pubDate>
+<dc:creator>By the World Desk, World Newswire Press</dc:creator>
+<category>Europe</category>
+<description>Missiles and drones hit Kyiv, Zaporizhzhia and Dnipro overnight. The first of three 48-hour ceasefires is due to start tonight. Will it hold?</description>
+<media:content url="https://worldnewswirepress.com/img/wnp-ukraine-truce-eve-photo-web.jpg" medium="image" type="image/jpeg">
+<media:credit>Photo: State Emergency Service of Ukraine, CC BY 4.0, via Wikimedia Commons (Kyiv after a Russian attack, June 17, 2025; file photo)</media:credit>
+</media:content>
+</item>
 <item>
 <title>Trump Says There Is ‘No Immediate Plan’ to Strike Iran After His First Meeting With Israel’s New Prime Minister, Gadi Eisenkot</title>
 <link>https://worldnewswirepress.com/trump-eisenkot-mar-a-lago-no-immediate-plan-iran-strike-saudi-israel.html</link>
@@ -354,18 +366,6 @@
 <description>President Abelardo de la Espriella moved up the deadline after a defiant ‘fatherland or death’ post. Cuba calls the break ‘unjustified and hostile.’ Nicaragua has not responded.</description>
 <media:content url="https://worldnewswirepress.com/img/wnp-colombia-cuba-photo-web.jpg" medium="image" type="image/jpeg">
 <media:credit>Photo: Abelardo de la Espriella, CC0, via Wikimedia Commons (file photo)</media:credit>
-</media:content>
-</item>
-<item>
-<title>Russia and Ukraine Begin the Biggest Prisoner Swap of the War: 500 Ukrainians Come Home, With 3,404 Captives to Be Freed in All</title>
-<link>https://worldnewswirepress.com/russia-ukraine-largest-prisoner-swap-3404-first-500-home.html</link>
-<guid isPermaLink="true">https://worldnewswirepress.com/russia-ukraine-largest-prisoner-swap-3404-first-500-home.html</guid>
-<pubDate>Tue, 15 Dec 2026 19:48:00 +0000</pubDate>
-<dc:creator>By the World Desk, World Newswire Press</dc:creator>
-<category>Europe</category>
-<description>The first planes landed in Belarus on Tuesday under a deal brokered by the United States and the UAE. Some of the freed soldiers had been held since 2022. More stages are due within days.</description>
-<media:content url="https://worldnewswirepress.com/img/wnp-pow-swap-photo-web.jpg" medium="image" type="image/jpeg">
-<media:credit>Photo: Office of the President of Ukraine, CC0, via Wikimedia Commons (file photo, May 2025)</media:credit>
 </media:content>
 </item>
 </channel>
