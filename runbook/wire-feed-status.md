@@ -2,21 +2,21 @@
 
 Rewritten by wire.py on every run. Plain English: which feeds answered on the latest run, which were dropped and why, and which of our stories are being held.
 
-Latest run: 2026-12-23 17:20 UTC. Feeds answering: 39 of 40. Wire items on the site: 2635.
+Latest run: 2026-12-23 19:58 UTC. Feeds answering: 39 of 40. Wire items on the site: 2672.
 
-Story pages (trial, STORY_PAGES = True): 168 live in docs/s/ (166 written or updated this run, 131 removed because their headline left the wire).
+Story pages (trial, STORY_PAGES = True): 173 live in docs/s/ (173 written or updated this run, 111 removed because their headline left the wire).
 
 | Feed | Section | Result | Items | With photo |
 |---|---|---|---|---|
 | BBC News: World | world | ok | 27 | 27 |
 | BBC News: US & Canada | americas | ok | 21 | 21 |
 | BBC News: Latin America | americas | ok | 17 | 17 |
-| BBC News: Europe | europe | ok | 24 | 24 |
+| BBC News: Europe | europe | ok | 25 | 25 |
 | BBC News: Africa | africa | ok | 31 | 31 |
 | BBC News: Middle East | middle-east | ok | 30 | 30 |
 | BBC News: Asia | asia-pacific | ok | 17 | 17 |
 | BBC News: Business | business | ok | 50 | 50 |
-| BBC News: Entertainment & Arts | entertainment | ok | 21 | 21 |
+| BBC News: Entertainment & Arts | entertainment | ok | 24 | 24 |
 | Al Jazeera | world | ok | 25 | 0 |
 | The Guardian: World | world | ok | 45 | 45 |
 | The Guardian: Americas | americas | ok | 20 | 20 |
@@ -26,7 +26,7 @@ Story pages (trial, STORY_PAGES = True): 168 live in docs/s/ (166 written or upd
 | NPR: World | world | ok | 10 | 6 |
 | DW: Top Stories | world | ok | 21 | 0 |
 | DW: Business | business | ok | 20 | 0 |
-| France 24: World | world | ok | 24 | 22 |
+| France 24: World | world | ok | 24 | 23 |
 | France 24: Africa | africa | ok | 30 | 29 |
 | France 24: Middle East | middle-east | ok | 30 | 30 |
 | CBC News: World | world | dropped (TimeoutError) | 0 | 0 |
