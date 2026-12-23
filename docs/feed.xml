@@ -6,8 +6,20 @@
 <atom:link href="https://worldnewswirepress.com/feed.xml" rel="self" type="application/rss+xml"/>
 <description>Giving the world a voice. World news from every region.</description>
 <language>en</language>
-<lastBuildDate>Wed, 23 Dec 2026 22:58:28 +0000</lastBuildDate>
+<lastBuildDate>Wed, 23 Dec 2026 23:50:28 +0000</lastBuildDate>
 <image><url>https://worldnewswirepress.com/img/logo-512.png</url><title>World Newswire Press</title><link>https://worldnewswirepress.com/</link></image>
+<item>
+<title>U.S. Says China Has Agreed to a Six-Month Extension of Their Trade Truce, Pushing the Deadline to July 10</title>
+<link>https://worldnewswirepress.com/us-china-extend-busan-trade-truce-six-months-july-10-2027-bessent-greer.html</link>
+<guid isPermaLink="true">https://worldnewswirepress.com/us-china-extend-busan-trade-truce-six-months-july-10-2027-bessent-greer.html</guid>
+<pubDate>Wed, 23 Dec 2026 23:47:00 +0000</pubDate>
+<dc:creator>By the World Desk, World Newswire Press</dc:creator>
+<category>Business</category>
+<description>The deal was due to run out on Jan. 10. Beijing had not confirmed the extension, and a chip bill on Trump’s desk could still upset it. Will the truce hold?</description>
+<media:content url="https://worldnewswirepress.com/img/wnp-us-china-truce-photo-web.jpg" medium="image" type="image/jpeg">
+<media:credit>Photo: The White House, public domain, via Wikimedia Commons (Trump and Xi in Busan, South Korea, Oct. 30, 2025; file photo)</media:credit>
+</media:content>
+</item>
 <item>
 <title>Finland Shoots Down a Suspected Drone That Crossed From Russia, Its First Aerial Shootdown Since World War II</title>
 <link>https://worldnewswirepress.com/finland-shoots-down-suspected-drone-from-russia-hornet-pihtipudas.html</link>
@@ -354,18 +366,6 @@
 <description>Washington jurors turned the case down on Friday. Prosecutors only said so in court on Tuesday, a day after another judge threw out the old leak charge. A magistrate called the delay “extremely troubling.”</description>
 <media:content url="https://worldnewswirepress.com/img/wnp-comey-photo-web.jpg" medium="image" type="image/jpeg">
 <media:credit>Photo: Federal Bureau of Investigation, public domain, via Wikimedia Commons (official FBI portrait)</media:credit>
-</media:content>
-</item>
-<item>
-<title>Border Patrol Agent Charged With Murder in the Minneapolis Killing of ICU Nurse Alex Pretti, and He Is Not in Custody</title>
-<link>https://worldnewswirepress.com/border-patrol-agent-jesus-ochoa-charged-murder-alex-pretti-minneapolis.html</link>
-<guid isPermaLink="true">https://worldnewswirepress.com/border-patrol-agent-jesus-ochoa-charged-murder-alex-pretti-minneapolis.html</guid>
-<pubDate>Wed, 16 Dec 2026 03:57:00 +0000</pubDate>
-<dc:creator>By the World Desk, World Newswire Press</dc:creator>
-<category>Americas</category>
-<description>Minnesota prosecutors say Jesus Ochoa, 44, fired eight of the 10 shots that killed the VA nurse in January. A nationwide warrant is out, and the Justice Department wants the case moved to federal court.</description>
-<media:content url="https://worldnewswirepress.com/img/wnp-pretti-charge-photo-web.jpg" medium="image" type="image/jpeg">
-<media:credit>Photo: Chad Davis, CC BY 4.0, via Wikimedia Commons (Nicollet Avenue, Jan. 24, 2026)</media:credit>
 </media:content>
 </item>
 </channel>
