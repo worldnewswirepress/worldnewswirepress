@@ -394,5 +394,17 @@
   "source": "https://commons.wikimedia.org/wiki/File:Iranian_naval_forces_board_MT_Wila,_August_12,_2020_(2).jpg",
   "license": "Public domain",
   "caption": "Iranian forces board the tanker MT Wila, Aug. 12, 2020; file photo, not this week’s ships"
+ },
+ "img/wnp-christmas-spacewalk-photo-web.jpg": {
+  "credit": "NASA Johnson Space Center, public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:NASA_astronaut_Anil_Menon_conducts_a_spacewalk_(iss075e0011109).jpg",
+  "license": "public domain",
+  "caption": "NASA astronaut Anil Menon during an earlier spacewalk outside the International Space Station this year (file photo)."
+ },
+ "img/wnp-christmas-spacewalk-photo-card.jpg": {
+  "credit": "NASA Johnson Space Center, public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:NASA_astronaut_Anil_Menon_conducts_a_spacewalk_(iss075e0011109).jpg",
+  "license": "public domain",
+  "caption": "NASA astronaut Anil Menon during an earlier spacewalk outside the International Space Station this year (file photo)."
  }
 }

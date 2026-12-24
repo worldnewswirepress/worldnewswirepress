@@ -2,6 +2,26 @@
  "_note": "Our own stories. wire.py reads this list. A story appears on the site ONLY if signed_off_by is filled in and its embargo time (UTC, or null) has passed. kind: story | release. sponsored: true puts a SPONSORED label on every card and in the RSS title. lead: true makes it the homepage lead. Every image needs photo_credit, and its license is recorded in data/image-credits.json.",
  "articles": [
   {
+   "url": "christmas-eve-spacewalk-iss-cooling-pump-anil-menon-joshua-kutryk-stuck-ammonia-line.html",
+   "kind": "story",
+   "section": "tech",
+   "tag": "Tech & Space",
+   "lead": false,
+   "title": "Astronauts Spend Christmas Eve Outside the Space Station Fixing Its Cooling System, and a Stuck Clamp Cuts the Job Short",
+   "dek": "Anil Menon and Joshua Kutryk worked for 6 hours and 20 minutes, but the dead pump is still in place. Would you spend Christmas Eve on a spacewalk?",
+   "image": "img/wnp-christmas-spacewalk-photo-web.jpg",
+   "image_alt": "A spacewalking astronaut in a white suit works outside the International Space Station, with a docked capsule and the blackness of space behind",
+   "photo_credit": "Photo: NASA Johnson Space Center, public domain, via Wikimedia Commons (NASA astronaut Anil Menon during an earlier spacewalk outside the International Space Station this year (file photo))",
+   "social_image": "img/wnp-christmas-spacewalk-photo-card.jpg",
+   "date": "2026-12-24",
+   "published": "2026-12-24T19:51:00+00:00",
+   "byline": "By the World Desk, World Newswire Press",
+   "byline_short": "World Desk",
+   "signed_off_by": "Terry Bryant (Breaking News Desk standing sign-off)",
+   "embargo": null,
+   "sponsored": false
+  },
+  {
    "url": "iran-four-more-tankers-hormuz-mines-claim-shipping-experts-drones-missiles-sohar.html",
    "kind": "story",
    "section": "middle-east",
