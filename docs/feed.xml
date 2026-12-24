@@ -6,8 +6,20 @@
 <atom:link href="https://worldnewswirepress.com/feed.xml" rel="self" type="application/rss+xml"/>
 <description>Giving the world a voice. World news from every region.</description>
 <language>en</language>
-<lastBuildDate>Thu, 24 Dec 2026 18:45:15 +0000</lastBuildDate>
+<lastBuildDate>Thu, 24 Dec 2026 19:52:07 +0000</lastBuildDate>
 <image><url>https://worldnewswirepress.com/img/logo-512.png</url><title>World Newswire Press</title><link>https://worldnewswirepress.com/</link></image>
+<item>
+<title>Astronauts Spend Christmas Eve Outside the Space Station Fixing Its Cooling System, and a Stuck Clamp Cuts the Job Short</title>
+<link>https://worldnewswirepress.com/christmas-eve-spacewalk-iss-cooling-pump-anil-menon-joshua-kutryk-stuck-ammonia-line.html</link>
+<guid isPermaLink="true">https://worldnewswirepress.com/christmas-eve-spacewalk-iss-cooling-pump-anil-menon-joshua-kutryk-stuck-ammonia-line.html</guid>
+<pubDate>Thu, 24 Dec 2026 19:51:00 +0000</pubDate>
+<dc:creator>By the World Desk, World Newswire Press</dc:creator>
+<category>Tech &amp; AI</category>
+<description>Anil Menon and Joshua Kutryk worked for 6 hours and 20 minutes, but the dead pump is still in place. Would you spend Christmas Eve on a spacewalk?</description>
+<media:content url="https://worldnewswirepress.com/img/wnp-christmas-spacewalk-photo-web.jpg" medium="image" type="image/jpeg">
+<media:credit>Photo: NASA Johnson Space Center, public domain, via Wikimedia Commons (NASA astronaut Anil Menon during an earlier spacewalk outside the International Space Station this year (file photo))</media:credit>
+</media:content>
+</item>
 <item>
 <title>Iran Says Four More Tankers Hit Mines Near Hormuz, but Shipping Experts Say Drones and Missiles Are Doing the Damage</title>
 <link>https://worldnewswirepress.com/iran-four-more-tankers-hormuz-mines-claim-shipping-experts-drones-missiles-sohar.html</link>
@@ -354,18 +366,6 @@
 <description>New Zealand and Britain tell people to keep three days of supplies. Canberra says no, police have opened a criminal investigation, and the prime minister has called a National Cabinet meeting. Would you stock up?</description>
 <media:content url="https://worldnewswirepress.com/img/wnp-australia-cyber-photo-web.jpg" medium="image" type="image/jpeg">
 <media:credit>Photo: Nick-D, CC BY-SA 4.0, via Wikimedia Commons (Woolworths Metro, Park Sydney, May 2024; file photo)</media:credit>
-</media:content>
-</item>
-<item>
-<title>Supreme Court Agrees to Hear Trump’s Bid to Wipe Out E. Jean Carroll’s $83.3 Million Defamation Verdict</title>
-<link>https://worldnewswirepress.com/supreme-court-hear-trump-appeal-e-jean-carroll-83-million-defamation-verdict.html</link>
-<guid isPermaLink="true">https://worldnewswirepress.com/supreme-court-hear-trump-appeal-e-jean-carroll-83-million-defamation-verdict.html</guid>
-<pubDate>Wed, 16 Dec 2026 23:56:00 +0000</pubDate>
-<dc:creator>By the World Desk, World Newswire Press</dc:creator>
-<category>Americas</category>
-<description>The justices will decide whether the government can step in as defendant because he spoke as president. Carroll’s separate $5 million win already stands. Should presidents be shielded?</description>
-<media:content url="https://worldnewswirepress.com/img/wnp-carroll-scotus-photo-web.jpg" medium="image" type="image/jpeg">
-<media:credit>Photo: Joe Ravi, CC BY-SA 3.0, via Wikimedia Commons (U.S. Supreme Court building; file photo)</media:credit>
 </media:content>
 </item>
 </channel>
