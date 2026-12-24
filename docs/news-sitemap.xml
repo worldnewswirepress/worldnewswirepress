@@ -2,6 +2,14 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://worldnewswirepress.com/kinshasa-floods-115-dead-governor-bumba-zero-deaths-congo-december-2026.html</loc>
+    <news:news>
+      <news:publication><news:name>World Newswire Press</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-24T23:51:00+00:00</news:publication_date>
+      <news:title>Floods and Landslides Kill at Least 115 in Kinshasa, Hours After the Governor Said No One Had Died</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://worldnewswirepress.com/christmas-eve-spacewalk-iss-cooling-pump-anil-menon-joshua-kutryk-stuck-ammonia-line.html</loc>
     <news:news>
       <news:publication><news:name>World Newswire Press</news:name><news:language>en</news:language></news:publication>
@@ -55,14 +63,6 @@
       <news:publication><news:name>World Newswire Press</news:name><news:language>en</news:language></news:publication>
       <news:publication_date>2026-12-23T03:55:00+00:00</news:publication_date>
       <news:title>Trump Says There Is ‘No Immediate Plan’ to Strike Iran After His First Meeting With Israel’s New Prime Minister, Gadi Eisenkot</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://worldnewswirepress.com/spacex-starship-flight-16-first-double-catch-ship-booster-starbase.html</loc>
-    <news:news>
-      <news:publication><news:name>World Newswire Press</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-22T23:46:00+00:00</news:publication_date>
-      <news:title>SpaceX Catches Starship and Its Booster on the Same Flight for the First Time, 22 Hours Apart, on One Texas Tower</news:title>
     </news:news>
   </url>
 </urlset>
