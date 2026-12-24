@@ -2,31 +2,31 @@
 
 Rewritten by wire.py on every run. Plain English: which feeds answered on the latest run, which were dropped and why, and which of our stories are being held.
 
-Latest run: 2026-12-24 11:30 UTC. Feeds answering: 38 of 40. Wire items on the site: 2643.
+Latest run: 2026-12-24 13:55 UTC. Feeds answering: 39 of 40. Wire items on the site: 2653.
 
-Story pages (trial, STORY_PAGES = True): 194 live in docs/s/ (182 written or updated this run, 159 removed because their headline left the wire).
+Story pages (trial, STORY_PAGES = True): 183 live in docs/s/ (183 written or updated this run, 121 removed because their headline left the wire).
 
 | Feed | Section | Result | Items | With photo |
 |---|---|---|---|---|
 | BBC News: World | world | ok | 29 | 29 |
 | BBC News: US & Canada | americas | ok | 24 | 24 |
 | BBC News: Latin America | americas | ok | 17 | 17 |
-| BBC News: Europe | europe | ok | 26 | 26 |
-| BBC News: Africa | africa | ok | 32 | 32 |
+| BBC News: Europe | europe | ok | 21 | 21 |
+| BBC News: Africa | africa | ok | 33 | 33 |
 | BBC News: Middle East | middle-east | ok | 28 | 28 |
 | BBC News: Asia | asia-pacific | ok | 17 | 17 |
 | BBC News: Business | business | ok | 50 | 50 |
-| BBC News: Entertainment & Arts | entertainment | ok | 25 | 25 |
+| BBC News: Entertainment & Arts | entertainment | ok | 19 | 19 |
 | Al Jazeera | world | ok | 25 | 0 |
 | The Guardian: World | world | ok | 45 | 45 |
 | The Guardian: Americas | americas | ok | 20 | 20 |
 | The Guardian: Africa | africa | ok | 20 | 20 |
 | The Guardian: Middle East | middle-east | ok | 20 | 20 |
 | The Guardian: Asia-Pacific | asia-pacific | ok | 20 | 20 |
-| NPR: World | world | ok | 10 | 7 |
+| NPR: World | world | ok | 10 | 5 |
 | DW: Top Stories | world | ok | 21 | 0 |
 | DW: Business | business | ok | 20 | 0 |
-| France 24: World | world | ok | 24 | 23 |
+| France 24: World | world | ok | 24 | 24 |
 | France 24: Africa | africa | ok | 30 | 29 |
 | France 24: Middle East | middle-east | ok | 30 | 30 |
 | CBC News: World | world | dropped (TimeoutError) | 0 | 0 |
@@ -46,7 +46,7 @@ Story pages (trial, STORY_PAGES = True): 194 live in docs/s/ (182 written or upd
 | Vatican News | faith-culture | ok | 50 | 50 |
 | BBC News: Technology | tech | ok | 21 | 21 |
 | Ars Technica | tech | ok | 20 | 20 |
-| The Register | tech | dropped (HTTP 403) | 0 | 0 |
+| The Register | tech | ok | 50 | 50 |
 | TechCrunch | tech | ok | 20 | 0 |
 
 ## Held stories (not on any page, feed or sitemap)
