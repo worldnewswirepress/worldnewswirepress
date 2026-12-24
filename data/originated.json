@@ -2,6 +2,26 @@
  "_note": "Our own stories. wire.py reads this list. A story appears on the site ONLY if signed_off_by is filled in and its embargo time (UTC, or null) has passed. kind: story | release. sponsored: true puts a SPONSORED label on every card and in the RSS title. lead: true makes it the homepage lead. Every image needs photo_credit, and its license is recorded in data/image-credits.json.",
  "articles": [
   {
+   "url": "kinshasa-floods-115-dead-governor-bumba-zero-deaths-congo-december-2026.html",
+   "kind": "story",
+   "section": "africa",
+   "tag": "Africa",
+   "lead": false,
+   "title": "Floods and Landslides Kill at Least 115 in Kinshasa, Hours After the Governor Said No One Had Died",
+   "dek": "Most of the deaths came from one burst of rain. Congo’s capital is now racing to stop cholera. What should come first: drains, housing or warnings?",
+   "image": "img/kinshasa-floods-wnp-photo-web.jpg",
+   "image_alt": "The brown, high water of the Ndjili River behind a blue railing in Kinshasa, with homes, palm trees and rubble on the far bank",
+   "photo_credit": "Photo: Nicaciel, CC0, via Wikimedia Commons (The Ndjili River in Kinshasa, one of the rivers that flooded this week (file photo, taken before these floods))",
+   "social_image": "img/kinshasa-floods-wnp-photo-card.jpg",
+   "date": "2026-12-24",
+   "published": "2026-12-24T23:51:00+00:00",
+   "byline": "By the World Desk, World Newswire Press",
+   "byline_short": "World Desk",
+   "signed_off_by": "Terry Bryant (Breaking News Desk standing sign-off)",
+   "embargo": null,
+   "sponsored": false
+  },
+  {
    "url": "christmas-eve-spacewalk-iss-cooling-pump-anil-menon-joshua-kutryk-stuck-ammonia-line.html",
    "kind": "story",
    "section": "tech",
