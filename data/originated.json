@@ -2,6 +2,26 @@
  "_note": "Our own stories. wire.py reads this list. A story appears on the site ONLY if signed_off_by is filled in and its embargo time (UTC, or null) has passed. kind: story | release. sponsored: true puts a SPONSORED label on every card and in the RSS title. lead: true makes it the homepage lead. Every image needs photo_credit, and its license is recorded in data/image-credits.json.",
  "articles": [
   {
+   "url": "iran-four-more-tankers-hormuz-mines-claim-shipping-experts-drones-missiles-sohar.html",
+   "kind": "story",
+   "section": "middle-east",
+   "tag": "Middle East",
+   "lead": false,
+   "title": "Iran Says Four More Tankers Hit Mines Near Hormuz, but Shipping Experts Say Drones and Missiles Are Doing the Damage",
+   "dek": "Tehran counts 11 vessels on fire in two days. A review of about 200 attacks found no report of a ship hitting a mine. Who do you believe?",
+   "image": "img/wnp-hormuz-mines-claim-photo-web.jpg",
+   "image_alt": "A small naval vessel sits alongside a large tanker on a hazy grey sea",
+   "photo_credit": "Photo: U.S. Navy, public domain, via Wikimedia Commons (Iranian forces board the tanker MT Wila, Aug. 12, 2020; file photo, not this week’s ships)",
+   "social_image": "img/wnp-hormuz-mines-claim-photo-card.jpg",
+   "date": "2026-12-24",
+   "published": "2026-12-24T13:54:00+00:00",
+   "byline": "By the World Desk, World Newswire Press",
+   "byline_short": "World Desk",
+   "signed_off_by": "Terry Bryant (Breaking News Desk standing sign-off)",
+   "embargo": null,
+   "sponsored": false
+  },
+  {
    "url": "christmas-storm-7000-flights-delayed-evadale-texas-tornado-iowa-blizzard.html",
    "kind": "story",
    "section": "americas",
