@@ -2,6 +2,14 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://worldnewswirepress.com/christmas-eve-spacewalk-iss-cooling-pump-anil-menon-joshua-kutryk-stuck-ammonia-line.html</loc>
+    <news:news>
+      <news:publication><news:name>World Newswire Press</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-24T19:51:00+00:00</news:publication_date>
+      <news:title>Astronauts Spend Christmas Eve Outside the Space Station Fixing Its Cooling System, and a Stuck Clamp Cuts the Job Short</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://worldnewswirepress.com/iran-four-more-tankers-hormuz-mines-claim-shipping-experts-drones-missiles-sohar.html</loc>
     <news:news>
       <news:publication><news:name>World Newswire Press</news:name><news:language>en</news:language></news:publication>
@@ -55,14 +63,6 @@
       <news:publication><news:name>World Newswire Press</news:name><news:language>en</news:language></news:publication>
       <news:publication_date>2026-12-22T23:46:00+00:00</news:publication_date>
       <news:title>SpaceX Catches Starship and Its Booster on the Same Flight for the First Time, 22 Hours Apart, on One Texas Tower</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://worldnewswirepress.com/maradona-medical-team-convicted-luque-10-years-cosachov-forlini-san-isidro-verdict.html</loc>
-    <news:news>
-      <news:publication><news:name>World Newswire Press</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-22T19:51:00+00:00</news:publication_date>
-      <news:title>Maradona’s Doctor Gets 10 Years as an Argentine Court Convicts Six of His Medical Team Over the Soccer Legend’s Death</news:title>
     </news:news>
   </url>
 </urlset>
