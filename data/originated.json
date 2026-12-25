@@ -2,6 +2,26 @@
  "_note": "Our own stories. wire.py reads this list. A story appears on the site ONLY if signed_off_by is filled in and its embargo time (UTC, or null) has passed. kind: story | release. sponsored: true puts a SPONSORED label on every card and in the RSS title. lead: true makes it the homepage lead. Every image needs photo_credit, and its license is recorded in data/image-credits.json.",
  "articles": [
   {
+   "url": "kyiv-ballistic-missiles-explosions-hour-after-christmas-truce-ends-klitschko.html",
+   "kind": "story",
+   "section": "europe",
+   "tag": "Europe",
+   "lead": false,
+   "title": "Missiles Target Kyiv About an Hour After the Christmas Truce Ends: ‘Stay in Shelters!’",
+   "dek": "The ceasefire ran out at 11:01 p.m. The explosions started just after midnight. Can the New Year’s truce still hold?",
+   "image": "img/kyiv-missiles-after-truce-wnp-photo-web.jpg",
+   "image_alt": "A man in a green jacket walks through a burned-out apartment with its windows blown out and debris covering the floor",
+   "photo_credit": "Photo: Kyiv City State Administration, CC BY 4.0, via Wikimedia Commons (Inside a Kyiv apartment wrecked by a Russian attack on May 7, 2025 (file photo, not tonight’s attack))",
+   "social_image": "img/kyiv-missiles-after-truce-wnp-photo-card.jpg",
+   "date": "2026-12-25",
+   "published": "2026-12-25T23:50:00+00:00",
+   "byline": "By the World Desk, World Newswire Press",
+   "byline_short": "World Desk",
+   "signed_off_by": "Terry Bryant (Breaking News Desk standing sign-off)",
+   "embargo": null,
+   "sponsored": false
+  },
+  {
    "url": "ukraine-christmas-truce-due-to-expire-no-extension-peskov-zelenskyy-donetsk.html",
    "kind": "story",
    "section": "europe",
