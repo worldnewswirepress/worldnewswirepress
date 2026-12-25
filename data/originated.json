@@ -2,6 +2,26 @@
  "_note": "Our own stories. wire.py reads this list. A story appears on the site ONLY if signed_off_by is filled in and its embargo time (UTC, or null) has passed. kind: story | release. sponsored: true puts a SPONSORED label on every card and in the RSS title. lead: true makes it the homepage lead. Every image needs photo_credit, and its license is recorded in data/image-credits.json.",
  "articles": [
   {
+   "url": "trump-cuba-military-action-decision-next-couple-of-weeks-nbc-christmas-eve-diaz-canel.html",
+   "kind": "story",
+   "section": "americas",
+   "tag": "Americas",
+   "lead": false,
+   "title": "Trump Says He Will Decide on Cuba Military Action Within ‘the Next Couple of Weeks’ as U.S. Ships Sail Off the Island",
+   "dek": "He made the comment in a Christmas Eve phone call, and Havana says it is getting ready. Should Congress have to vote before any strike on Cuba?",
+   "image": "img/trump-cuba-decision-wnp-photo-web.jpg",
+   "image_alt": "The domed Capitolio building in Havana under a blue sky, with palm trees in front and the sea behind",
+   "photo_credit": "Photo: Nigel Pacquette, CC BY-SA 3.0, via Wikimedia Commons (The Capitolio in Havana, Cuba (file photo))",
+   "social_image": "img/trump-cuba-decision-wnp-photo-card.jpg",
+   "date": "2026-12-25",
+   "published": "2026-12-25T03:48:00+00:00",
+   "byline": "By the World Desk, World Newswire Press",
+   "byline_short": "World Desk",
+   "signed_off_by": "Terry Bryant (Breaking News Desk standing sign-off)",
+   "embargo": null,
+   "sponsored": false
+  },
+  {
    "url": "kinshasa-floods-115-dead-governor-bumba-zero-deaths-congo-december-2026.html",
    "kind": "story",
    "section": "africa",
