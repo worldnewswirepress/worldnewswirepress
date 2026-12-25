@@ -2,9 +2,9 @@
 
 Rewritten by wire.py on every run. Plain English: which feeds answered on the latest run, which were dropped and why, and which of our stories are being held.
 
-Latest run: 2026-12-25 06:03 UTC. Feeds answering: 39 of 40. Wire items on the site: 2478.
+Latest run: 2026-12-25 13:50 UTC. Feeds answering: 39 of 40. Wire items on the site: 2358.
 
-Story pages (trial, STORY_PAGES = True): 211 live in docs/s/ (148 written or updated this run, 43 removed because their headline left the wire).
+Story pages (trial, STORY_PAGES = True): 192 live in docs/s/ (192 written or updated this run, 153 removed because their headline left the wire).
 
 | Feed | Section | Result | Items | With photo |
 |---|---|---|---|---|
@@ -23,7 +23,7 @@ Story pages (trial, STORY_PAGES = True): 211 live in docs/s/ (148 written or upd
 | The Guardian: Africa | africa | ok | 20 | 20 |
 | The Guardian: Middle East | middle-east | ok | 20 | 20 |
 | The Guardian: Asia-Pacific | asia-pacific | ok | 20 | 20 |
-| NPR: World | world | ok | 10 | 5 |
+| NPR: World | world | ok | 10 | 6 |
 | DW: Top Stories | world | ok | 21 | 0 |
 | DW: Business | business | ok | 20 | 0 |
 | France 24: World | world | ok | 24 | 24 |
@@ -36,12 +36,12 @@ Story pages (trial, STORY_PAGES = True): 211 live in docs/s/ (148 written or upd
 | South China Morning Post: World | world | ok | 50 | 50 |
 | South China Morning Post: Asia | asia-pacific | ok | 50 | 50 |
 | The Times of India: World | world | ok | 20 | 20 |
-| The Times of India: Top Stories | asia-pacific | ok | 48 | 0 |
+| The Times of India: Top Stories | asia-pacific | ok | 47 | 0 |
 | The Japan Times | asia-pacific | ok | 30 | 30 |
 | CNBC: World Markets | business | ok | 30 | 0 |
 | Variety | entertainment | ok | 10 | 10 |
 | Deadline | entertainment | ok | 12 | 12 |
-| Religion News Service | faith-culture | ok | 10 | 6 |
+| Religion News Service | faith-culture | ok | 10 | 5 |
 | Christianity Today | faith-culture | ok | 10 | 0 |
 | Vatican News | faith-culture | ok | 50 | 50 |
 | BBC News: Technology | tech | ok | 21 | 21 |
