@@ -2,6 +2,14 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://worldnewswirepress.com/trump-why-would-it-be-russia-serbia-baric-explosives-factory-blasts-intelligence.html</loc>
+    <news:news>
+      <news:publication><news:name>World Newswire Press</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-25T13:55:00+00:00</news:publication_date>
+      <news:title>‘Why Would It Be Russia?’ Trump Doubts Sabotage Reports as Death Toll in Serbia’s Factory Blasts Reaches 20</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://worldnewswirepress.com/trump-cuba-military-action-decision-next-couple-of-weeks-nbc-christmas-eve-diaz-canel.html</loc>
     <news:news>
       <news:publication><news:name>World Newswire Press</news:name><news:language>en</news:language></news:publication>
@@ -55,14 +63,6 @@
       <news:publication><news:name>World Newswire Press</news:name><news:language>en</news:language></news:publication>
       <news:publication_date>2026-12-23T19:58:00+00:00</news:publication_date>
       <news:title>Finland Shoots Down a Suspected Drone That Crossed From Russia, Its First Aerial Shootdown Since World War II</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://worldnewswirepress.com/russia-strikes-ukraine-10-killed-hours-before-christmas-ceasefire-zaporizhzhia-kyiv.html</loc>
-    <news:news>
-      <news:publication><news:name>World Newswire Press</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-23T13:53:00+00:00</news:publication_date>
-      <news:title>Russia Kills at Least 10 Across Ukraine Hours Before the Christmas Truce, Including a Mother and Her Two Daughters</news:title>
     </news:news>
   </url>
 </urlset>
