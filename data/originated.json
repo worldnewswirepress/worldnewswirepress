@@ -2,6 +2,26 @@
  "_note": "Our own stories. wire.py reads this list. A story appears on the site ONLY if signed_off_by is filled in and its embargo time (UTC, or null) has passed. kind: story | release. sponsored: true puts a SPONSORED label on every card and in the RSS title. lead: true makes it the homepage lead. Every image needs photo_credit, and its license is recorded in data/image-credits.json.",
  "articles": [
   {
+   "url": "trump-why-would-it-be-russia-serbia-baric-explosives-factory-blasts-intelligence.html",
+   "kind": "story",
+   "section": "europe",
+   "tag": "Europe",
+   "lead": false,
+   "title": "‘Why Would It Be Russia?’ Trump Doubts Sabotage Reports as Death Toll in Serbia’s Factory Blasts Reaches 20",
+   "dek": "His own intelligence agencies suspect Moscow’s military spies, two sources told the AP. Trump says answers could come within a day. Who should lead the investigation?",
+   "image": "img/trump-serbia-russia-wnp-photo-web.jpg",
+   "image_alt": "President Donald Trump, in a dark blue suit and red tie, in his official portrait",
+   "photo_credit": "Photo: Daniel Torok, public domain, via Wikimedia Commons (President Donald Trump in his official 2025 portrait (file photo))",
+   "social_image": "img/trump-serbia-russia-wnp-photo-card.jpg",
+   "date": "2026-12-25",
+   "published": "2026-12-25T13:55:00+00:00",
+   "byline": "By the World Desk, World Newswire Press",
+   "byline_short": "World Desk",
+   "signed_off_by": "Terry Bryant (Breaking News Desk standing sign-off)",
+   "embargo": null,
+   "sponsored": false
+  },
+  {
    "url": "trump-cuba-military-action-decision-next-couple-of-weeks-nbc-christmas-eve-diaz-canel.html",
    "kind": "story",
    "section": "americas",
