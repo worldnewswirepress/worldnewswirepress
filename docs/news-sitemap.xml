@@ -65,12 +65,4 @@
       <news:title>Russia Kills at Least 10 Across Ukraine Hours Before the Christmas Truce, Including a Mother and Her Two Daughters</news:title>
     </news:news>
   </url>
-  <url>
-    <loc>https://worldnewswirepress.com/trump-eisenkot-mar-a-lago-no-immediate-plan-iran-strike-saudi-israel.html</loc>
-    <news:news>
-      <news:publication><news:name>World Newswire Press</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-23T03:55:00+00:00</news:publication_date>
-      <news:title>Trump Says There Is ‘No Immediate Plan’ to Strike Iran After His First Meeting With Israel’s New Prime Minister, Gadi Eisenkot</news:title>
-    </news:news>
-  </url>
 </urlset>
