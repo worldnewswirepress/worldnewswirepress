@@ -2,6 +2,26 @@
  "_note": "Our own stories. wire.py reads this list. A story appears on the site ONLY if signed_off_by is filled in and its embargo time (UTC, or null) has passed. kind: story | release. sponsored: true puts a SPONSORED label on every card and in the RSS title. lead: true makes it the homepage lead. Every image needs photo_credit, and its license is recorded in data/image-credits.json.",
  "articles": [
   {
+   "url": "ukraine-christmas-truce-due-to-expire-no-extension-peskov-zelenskyy-donetsk.html",
+   "kind": "story",
+   "section": "europe",
+   "tag": "Europe",
+   "lead": false,
+   "title": "Ukraine’s Christmas Truce Nears Its End With No Extension in Sight, but Two More Pauses Are on the Calendar",
+   "dek": "The big strikes stopped. The killing at the front did not. Would you keep the guns silent all the way to Jan. 8?",
+   "image": "img/ukraine-christmas-truce-ends-wnp-photo-web.jpg",
+   "image_alt": "Ukrainian President Volodymyr Zelenskyy in a gray embroidered shirt, standing outdoors",
+   "photo_credit": "Photo: President of Ukraine, CC0, via Wikimedia Commons (Ukrainian President Volodymyr Zelenskyy on April 20, 2025 (file photo))",
+   "social_image": "img/ukraine-christmas-truce-ends-wnp-photo-card.jpg",
+   "date": "2026-12-25",
+   "published": "2026-12-25T19:52:00+00:00",
+   "byline": "By the World Desk, World Newswire Press",
+   "byline_short": "World Desk",
+   "signed_off_by": "Terry Bryant (Breaking News Desk standing sign-off)",
+   "embargo": null,
+   "sponsored": false
+  },
+  {
    "url": "trump-why-would-it-be-russia-serbia-baric-explosives-factory-blasts-intelligence.html",
    "kind": "story",
    "section": "europe",
