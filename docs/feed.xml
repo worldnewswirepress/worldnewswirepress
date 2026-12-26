@@ -6,8 +6,20 @@
 <atom:link href="https://worldnewswirepress.com/feed.xml" rel="self" type="application/rss+xml"/>
 <description>Giving the world a voice. World news from every region.</description>
 <language>en</language>
-<lastBuildDate>Sat, 26 Dec 2026 18:06:04 +0000</lastBuildDate>
+<lastBuildDate>Sat, 26 Dec 2026 19:56:18 +0000</lastBuildDate>
 <image><url>https://worldnewswirepress.com/img/logo-512.png</url><title>World Newswire Press</title><link>https://worldnewswirepress.com/</link></image>
+<item>
+<title>Falling Missile Debris Kills Two Women in Riyadh, and a Drone Hits a School Full of Displaced Families in Yemen</title>
+<link>https://worldnewswirepress.com/riyadh-missile-debris-kills-two-women-houthi-taiz-school-drone-strike-december-26-2026.html</link>
+<guid isPermaLink="true">https://worldnewswirepress.com/riyadh-missile-debris-kills-two-women-houthi-taiz-school-drone-strike-december-26-2026.html</guid>
+<pubDate>Sat, 26 Dec 2026 19:56:00 +0000</pubDate>
+<dc:creator>By the World Desk, World Newswire Press</dc:creator>
+<category>Middle East</category>
+<description>Saudi defenses stopped the missile. What fell from the sky still killed two people. Is this war about to get bigger?</description>
+<media:content url="https://worldnewswirepress.com/img/riyadh-missile-debris-wnp-photo-web.jpg" medium="image" type="image/jpeg">
+<media:credit>Photo: B.alotaby, CC BY-SA 4.0, via Wikimedia Commons (The Riyadh skyline with the Kingdom Centre tower (file photo))</media:credit>
+</media:content>
+</item>
 <item>
 <title>Sheikh Hasina Says She Will Return to Bangladesh on Monday, Where a Death Sentence Is Waiting</title>
 <link>https://worldnewswirepress.com/sheikh-hasina-return-bangladesh-monday-december-28-benapole-death-sentence-arrest-warning.html</link>
@@ -354,18 +366,6 @@
 <description>The State Department says Somali refugees without permanent residence carry ‘serious adverse foreign policy consequences’ and handed the cases to Homeland Security. It offered no evidence against any one person. Is this security, or punishment of a community?</description>
 <media:content url="https://worldnewswirepress.com/img/wnp-somali-refugees-rubio-photo-web.jpg" medium="image" type="image/jpeg">
 <media:credit>Photo: U.S. Department of State, public domain, via Wikimedia Commons (Harry S. Truman Building, Washington, spring 2024; file photo)</media:credit>
-</media:content>
-</item>
-<item>
-<title>Ukraine Hits the Crimean Bridge Again, Russia Says, Halting Traffic on Putin’s Prize Link Days Before the Christmas Truces</title>
-<link>https://worldnewswirepress.com/ukraine-strikes-crimean-kerch-bridge-again-days-before-christmas-truce.html</link>
-<guid isPermaLink="true">https://worldnewswirepress.com/ukraine-strikes-crimean-kerch-bridge-again-days-before-christmas-truce.html</guid>
-<pubDate>Sat, 19 Dec 2026 03:50:00 +0000</pubDate>
-<dc:creator>By the World Desk, World Newswire Press</dc:creator>
-<category>Europe</category>
-<description>Moscow says drones struck the 12-mile Kerch Strait crossing overnight, a month after attacks cut its road deck. Kyiv has not claimed it. Can the holiday ceasefires hold?</description>
-<media:content url="https://worldnewswirepress.com/img/wnp-kerch-bridge-strike-photo-web.jpg" medium="image" type="image/jpeg">
-<media:credit>Photo: Rosavtodor (Russia’s Federal Road Agency), CC BY 4.0, via Wikimedia Commons (Crimean Bridge, December 2019; file photo)</media:credit>
 </media:content>
 </item>
 </channel>
