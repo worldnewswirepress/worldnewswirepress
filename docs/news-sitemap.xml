@@ -57,12 +57,4 @@
       <news:title>Trump Says He Will Decide on Cuba Military Action Within ‘the Next Couple of Weeks’ as U.S. Ships Sail Off the Island</news:title>
     </news:news>
   </url>
-  <url>
-    <loc>https://worldnewswirepress.com/kinshasa-floods-115-dead-governor-bumba-zero-deaths-congo-december-2026.html</loc>
-    <news:news>
-      <news:publication><news:name>World Newswire Press</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-24T23:51:00+00:00</news:publication_date>
-      <news:title>Floods and Landslides Kill at Least 115 in Kinshasa, Hours After the Governor Said No One Had Died</news:title>
-    </news:news>
-  </url>
 </urlset>
