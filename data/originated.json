@@ -2,6 +2,26 @@
  "_note": "Our own stories. wire.py reads this list. A story appears on the site ONLY if signed_off_by is filled in and its embargo time (UTC, or null) has passed. kind: story | release. sponsored: true puts a SPONSORED label on every card and in the RSS title. lead: true makes it the homepage lead. Every image needs photo_credit, and its license is recorded in data/image-credits.json.",
  "articles": [
   {
+   "url": "finland-likely-russian-kh-101-cruise-missile-stubb-new-airspace-violation-porvoo-nato-rutte.html",
+   "kind": "story",
+   "section": "europe",
+   "tag": "Europe",
+   "lead": false,
+   "title": "Finland Says It Likely Shot Down an Armed Russian Cruise Missile, and Hours Later Reports a New Airspace Violation",
+   "dek": "It flew 35 minutes over a NATO country before a fighter jet stopped it. Finland’s president sees no deliberate attack. Do you?",
+   "image": "img/finland-russian-cruise-missile-wnp-photo-web.jpg",
+   "image_alt": "Finnish President Alexander Stubb, in glasses, a dark blue suit and a white tie, speaks outdoors",
+   "photo_credit": "Photo: The White House, public domain, via Wikimedia Commons (Finnish President Alexander Stubb arrives at the White House for a meeting with President Donald Trump (file photo))",
+   "social_image": "img/finland-russian-cruise-missile-wnp-photo-card.jpg",
+   "date": "2026-12-26",
+   "published": "2026-12-26T03:56:00+00:00",
+   "byline": "By the World Desk, World Newswire Press",
+   "byline_short": "World Desk",
+   "signed_off_by": "Terry Bryant (Breaking News Desk standing sign-off)",
+   "embargo": null,
+   "sponsored": false
+  },
+  {
    "url": "kyiv-ballistic-missiles-explosions-hour-after-christmas-truce-ends-klitschko.html",
    "kind": "story",
    "section": "europe",
