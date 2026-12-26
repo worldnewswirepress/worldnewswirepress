@@ -2,6 +2,26 @@
  "_note": "Our own stories. wire.py reads this list. A story appears on the site ONLY if signed_off_by is filled in and its embargo time (UTC, or null) has passed. kind: story | release. sponsored: true puts a SPONSORED label on every card and in the RSS title. lead: true makes it the homepage lead. Every image needs photo_credit, and its license is recorded in data/image-credits.json.",
  "articles": [
   {
+   "url": "israel-strike-hezbollah-chief-of-staff-bilal-abu-issa-doha-al-hoss-beirut-december-26-2026.html",
+   "kind": "story",
+   "section": "middle-east",
+   "tag": "Middle East",
+   "lead": false,
+   "title": "Israel Says It Struck Hezbollah’s Military Chief Near Beirut and Believes He Is Dead, the Closest Hit to the Capital Since June",
+   "dek": "Israel killed the last two men who held this job. Hezbollah has not said a word yet. Does the June ceasefire survive the night?",
+   "image": "img/hezbollah-chief-strike-wnp-photo-web.jpg",
+   "image_alt": "Office towers and apartment blocks in Beirut with a busy highway below and green hills dotted with houses behind",
+   "photo_credit": "Photo: Vyacheslav Argenberg, CC BY 4.0, via Wikimedia Commons (Beirut, with the hills of Mount Lebanon behind it (file photo))",
+   "social_image": "img/hezbollah-chief-strike-wnp-photo-card.jpg",
+   "date": "2026-12-26",
+   "published": "2026-12-26T23:51:00+00:00",
+   "byline": "By the World Desk, World Newswire Press",
+   "byline_short": "World Desk",
+   "signed_off_by": "Terry Bryant (Breaking News Desk standing sign-off)",
+   "embargo": null,
+   "sponsored": false
+  },
+  {
    "url": "riyadh-missile-debris-kills-two-women-houthi-taiz-school-drone-strike-december-26-2026.html",
    "kind": "story",
    "section": "middle-east",
