@@ -2,6 +2,26 @@
  "_note": "Our own stories. wire.py reads this list. A story appears on the site ONLY if signed_off_by is filled in and its embargo time (UTC, or null) has passed. kind: story | release. sponsored: true puts a SPONSORED label on every card and in the RSS title. lead: true makes it the homepage lead. Every image needs photo_credit, and its license is recorded in data/image-credits.json.",
  "articles": [
   {
+   "url": "sheikh-hasina-return-bangladesh-monday-december-28-benapole-death-sentence-arrest-warning.html",
+   "kind": "story",
+   "section": "asia-pacific",
+   "tag": "Asia-Pacific",
+   "lead": false,
+   "title": "Sheikh Hasina Says She Will Return to Bangladesh on Monday, Where a Death Sentence Is Waiting",
+   "dek": "“A death warrant does not frighten me,” the ousted prime minister says. Officials say she will be arrested on the spot. Will she really cross?",
+   "image": "img/hasina-return-bangladesh-wnp-photo-web.jpg",
+   "image_alt": "Sheikh Hasina, in glasses and a pink and gold sari, smiles and raises one hand to wave, with officials standing behind her",
+   "photo_credit": "Photo: DelwarHossain, CC BY-SA 4.0, via Wikimedia Commons (Sheikh Hasina in 2023 (file photo))",
+   "social_image": "img/hasina-return-bangladesh-wnp-photo-card.jpg",
+   "date": "2026-12-26",
+   "published": "2026-12-26T13:54:00+00:00",
+   "byline": "By the World Desk, World Newswire Press",
+   "byline_short": "World Desk",
+   "signed_off_by": "Terry Bryant (Breaking News Desk standing sign-off)",
+   "embargo": null,
+   "sponsored": false
+  },
+  {
    "url": "finland-likely-russian-kh-101-cruise-missile-stubb-new-airspace-violation-porvoo-nato-rutte.html",
    "kind": "story",
    "section": "europe",
