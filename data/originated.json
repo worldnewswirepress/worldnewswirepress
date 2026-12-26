@@ -2,6 +2,26 @@
  "_note": "Our own stories. wire.py reads this list. A story appears on the site ONLY if signed_off_by is filled in and its embargo time (UTC, or null) has passed. kind: story | release. sponsored: true puts a SPONSORED label on every card and in the RSS title. lead: true makes it the homepage lead. Every image needs photo_credit, and its license is recorded in data/image-credits.json.",
  "articles": [
   {
+   "url": "riyadh-missile-debris-kills-two-women-houthi-taiz-school-drone-strike-december-26-2026.html",
+   "kind": "story",
+   "section": "middle-east",
+   "tag": "Middle East",
+   "lead": false,
+   "title": "Falling Missile Debris Kills Two Women in Riyadh, and a Drone Hits a School Full of Displaced Families in Yemen",
+   "dek": "Saudi defenses stopped the missile. What fell from the sky still killed two people. Is this war about to get bigger?",
+   "image": "img/riyadh-missile-debris-wnp-photo-web.jpg",
+   "image_alt": "The Riyadh skyline at sunset, with the tall Kingdom Centre tower and its curved opening at the top rising above the city",
+   "photo_credit": "Photo: B.alotaby, CC BY-SA 4.0, via Wikimedia Commons (The Riyadh skyline with the Kingdom Centre tower (file photo))",
+   "social_image": "img/riyadh-missile-debris-wnp-photo-card.jpg",
+   "date": "2026-12-26",
+   "published": "2026-12-26T19:56:00+00:00",
+   "byline": "By the World Desk, World Newswire Press",
+   "byline_short": "World Desk",
+   "signed_off_by": "Terry Bryant (Breaking News Desk standing sign-off)",
+   "embargo": null,
+   "sponsored": false
+  },
+  {
    "url": "sheikh-hasina-return-bangladesh-monday-december-28-benapole-death-sentence-arrest-warning.html",
    "kind": "story",
    "section": "asia-pacific",
