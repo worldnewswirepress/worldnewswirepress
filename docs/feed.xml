@@ -6,8 +6,20 @@
 <atom:link href="https://worldnewswirepress.com/feed.xml" rel="self" type="application/rss+xml"/>
 <description>Giving the world a voice. World news from every region.</description>
 <language>en</language>
-<lastBuildDate>Sat, 26 Dec 2026 21:51:45 +0000</lastBuildDate>
+<lastBuildDate>Sat, 26 Dec 2026 23:52:12 +0000</lastBuildDate>
 <image><url>https://worldnewswirepress.com/img/logo-512.png</url><title>World Newswire Press</title><link>https://worldnewswirepress.com/</link></image>
+<item>
+<title>Israel Says It Struck Hezbollah’s Military Chief Near Beirut and Believes He Is Dead, the Closest Hit to the Capital Since June</title>
+<link>https://worldnewswirepress.com/israel-strike-hezbollah-chief-of-staff-bilal-abu-issa-doha-al-hoss-beirut-december-26-2026.html</link>
+<guid isPermaLink="true">https://worldnewswirepress.com/israel-strike-hezbollah-chief-of-staff-bilal-abu-issa-doha-al-hoss-beirut-december-26-2026.html</guid>
+<pubDate>Sat, 26 Dec 2026 23:51:00 +0000</pubDate>
+<dc:creator>By the World Desk, World Newswire Press</dc:creator>
+<category>Middle East</category>
+<description>Israel killed the last two men who held this job. Hezbollah has not said a word yet. Does the June ceasefire survive the night?</description>
+<media:content url="https://worldnewswirepress.com/img/hezbollah-chief-strike-wnp-photo-web.jpg" medium="image" type="image/jpeg">
+<media:credit>Photo: Vyacheslav Argenberg, CC BY 4.0, via Wikimedia Commons (Beirut, with the hills of Mount Lebanon behind it (file photo))</media:credit>
+</media:content>
+</item>
 <item>
 <title>Falling Missile Debris Kills Two Women in Riyadh, and a Drone Hits a School Full of Displaced Families in Yemen</title>
 <link>https://worldnewswirepress.com/riyadh-missile-debris-kills-two-women-houthi-taiz-school-drone-strike-december-26-2026.html</link>
@@ -354,18 +366,6 @@
 <description>The Yellow Vests called it a ‘People’s Christmas’ and urged a repeat of October’s riots. Bans, checkpoints and water cannons kept the day mostly calm. Can a police wall answer anger over prices?</description>
 <media:content url="https://worldnewswirepress.com/img/wnp-france-protests-photo-web.jpg" medium="image" type="image/jpeg">
 <media:credit>Photo: Léopold Morice, CC BY-SA 3.0, via Wikimedia Commons (Monument to the Republic, Place de la République, Paris; file photo)</media:credit>
-</media:content>
-</item>
-<item>
-<title>Rubio Clears the Way to Deport About 4,400 Somali Refugees Who Never Got Green Cards, Calling Them a Foreign Policy Risk</title>
-<link>https://worldnewswirepress.com/rubio-clears-way-deport-4400-somali-refugees-without-green-cards.html</link>
-<guid isPermaLink="true">https://worldnewswirepress.com/rubio-clears-way-deport-4400-somali-refugees-without-green-cards.html</guid>
-<pubDate>Sat, 19 Dec 2026 13:50:00 +0000</pubDate>
-<dc:creator>By the World Desk, World Newswire Press</dc:creator>
-<category>Americas</category>
-<description>The State Department says Somali refugees without permanent residence carry ‘serious adverse foreign policy consequences’ and handed the cases to Homeland Security. It offered no evidence against any one person. Is this security, or punishment of a community?</description>
-<media:content url="https://worldnewswirepress.com/img/wnp-somali-refugees-rubio-photo-web.jpg" medium="image" type="image/jpeg">
-<media:credit>Photo: U.S. Department of State, public domain, via Wikimedia Commons (Harry S. Truman Building, Washington, spring 2024; file photo)</media:credit>
 </media:content>
 </item>
 </channel>
