@@ -2,6 +2,14 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://worldnewswirepress.com/riyadh-missile-debris-kills-two-women-houthi-taiz-school-drone-strike-december-26-2026.html</loc>
+    <news:news>
+      <news:publication><news:name>World Newswire Press</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-26T19:56:00+00:00</news:publication_date>
+      <news:title>Falling Missile Debris Kills Two Women in Riyadh, and a Drone Hits a School Full of Displaced Families in Yemen</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://worldnewswirepress.com/sheikh-hasina-return-bangladesh-monday-december-28-benapole-death-sentence-arrest-warning.html</loc>
     <news:news>
       <news:publication><news:name>World Newswire Press</news:name><news:language>en</news:language></news:publication>
@@ -55,14 +63,6 @@
       <news:publication><news:name>World Newswire Press</news:name><news:language>en</news:language></news:publication>
       <news:publication_date>2026-12-24T23:51:00+00:00</news:publication_date>
       <news:title>Floods and Landslides Kill at Least 115 in Kinshasa, Hours After the Governor Said No One Had Died</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://worldnewswirepress.com/christmas-eve-spacewalk-iss-cooling-pump-anil-menon-joshua-kutryk-stuck-ammonia-line.html</loc>
-    <news:news>
-      <news:publication><news:name>World Newswire Press</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-24T19:51:00+00:00</news:publication_date>
-      <news:title>Astronauts Spend Christmas Eve Outside the Space Station Fixing Its Cooling System, and a Stuck Clamp Cuts the Job Short</news:title>
     </news:news>
   </url>
 </urlset>
