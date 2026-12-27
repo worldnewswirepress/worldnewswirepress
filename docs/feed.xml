@@ -6,8 +6,20 @@
 <atom:link href="https://worldnewswirepress.com/feed.xml" rel="self" type="application/rss+xml"/>
 <description>Giving the world a voice. World news from every region.</description>
 <language>en</language>
-<lastBuildDate>Sun, 27 Dec 2026 01:30:26 +0000</lastBuildDate>
+<lastBuildDate>Sun, 27 Dec 2026 03:51:20 +0000</lastBuildDate>
 <image><url>https://worldnewswirepress.com/img/logo-512.png</url><title>World Newswire Press</title><link>https://worldnewswirepress.com/</link></image>
+<item>
+<title>Medics Treat 123 People as Netanyahu’s Rally Against Israel’s New Government Spills Onto a Tel Aviv Highway</title>
+<link>https://worldnewswirepress.com/tel-aviv-123-treated-ayalon-highway-clashes-netanyahu-rally-eisenkot-december-26-2026.html</link>
+<guid isPermaLink="true">https://worldnewswirepress.com/tel-aviv-123-treated-ayalon-highway-clashes-netanyahu-rally-eisenkot-december-26-2026.html</guid>
+<pubDate>Sun, 27 Dec 2026 03:50:00 +0000</pubDate>
+<dc:creator>By the World Desk, World Newswire Press</dc:creator>
+<category>Middle East</category>
+<description>Police say 31 officers were hurt and 29 people arrested. Israel’s new prime minister calls the threats a danger to the whole country. Can he cool it down?</description>
+<media:content url="https://worldnewswirepress.com/img/tel-aviv-clashes-wnp-photo-web.jpg" medium="image" type="image/jpeg">
+<media:credit>Photo: Government Press Office of Israel, public domain, via Wikimedia Commons (Israeli Prime Minister Gadi Eisenkot in his official portrait, December 2026)</media:credit>
+</media:content>
+</item>
 <item>
 <title>Israel Says It Struck Hezbollah’s Military Chief Near Beirut and Believes He Is Dead, the Closest Hit to the Capital Since June</title>
 <link>https://worldnewswirepress.com/israel-strike-hezbollah-chief-of-staff-bilal-abu-issa-doha-al-hoss-beirut-december-26-2026.html</link>
@@ -354,18 +366,6 @@
 <description>Thousands filled Tel Aviv in the biggest protest since Gadi Eisenkot took office, and police used water cannons as rioters set fires and threw stones. Can Israel’s new government hold?</description>
 <media:content url="https://worldnewswirepress.com/img/wnp-tel-aviv-protest-photo-web.jpg" medium="image" type="image/jpeg">
 <media:credit>Photo: Chenspec, CC BY-SA 4.0, via Wikimedia Commons (Ayalon Highway, Tel Aviv, January 2025; file photo)</media:credit>
-</media:content>
-</item>
-<item>
-<title>73,000 March Across France on the Last Saturday Before Christmas as 70,000 Police Hold the Line and 370 Are Arrested</title>
-<link>https://worldnewswirepress.com/france-73000-protest-cost-of-living-370-arrests-70000-police.html</link>
-<guid isPermaLink="true">https://worldnewswirepress.com/france-73000-protest-cost-of-living-370-arrests-70000-police.html</guid>
-<pubDate>Sat, 19 Dec 2026 19:49:00 +0000</pubDate>
-<dc:creator>By the World Desk, World Newswire Press</dc:creator>
-<category>Europe</category>
-<description>The Yellow Vests called it a ‘People’s Christmas’ and urged a repeat of October’s riots. Bans, checkpoints and water cannons kept the day mostly calm. Can a police wall answer anger over prices?</description>
-<media:content url="https://worldnewswirepress.com/img/wnp-france-protests-photo-web.jpg" medium="image" type="image/jpeg">
-<media:credit>Photo: Léopold Morice, CC BY-SA 3.0, via Wikimedia Commons (Monument to the Republic, Place de la République, Paris; file photo)</media:credit>
 </media:content>
 </item>
 </channel>
