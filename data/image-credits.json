@@ -478,5 +478,17 @@
   "source": "https://commons.wikimedia.org/wiki/File:Gadi_Eisenkot%2C_December_2026.jpg",
   "license": "Public domain",
   "caption": "Israeli Prime Minister Gadi Eisenkot in his official portrait, December 2026"
+ },
+ "img/serbia-president-wnp-photo-web.jpg": {
+  "credit": "Fred Romero, CC BY 2.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Beograd_-_Palata_Srbija_(45267245181).jpg",
+  "license": "CC BY 2.0",
+  "caption": "The Palace of Serbia, a government building in Belgrade (file photo)"
+ },
+ "img/serbia-president-wnp-photo-card.jpg": {
+  "credit": "Fred Romero, CC BY 2.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Beograd_-_Palata_Srbija_(45267245181).jpg",
+  "license": "CC BY 2.0",
+  "caption": "The Palace of Serbia, a government building in Belgrade (file photo)"
  }
 }
