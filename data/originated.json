@@ -2,6 +2,26 @@
  "_note": "Our own stories. wire.py reads this list. A story appears on the site ONLY if signed_off_by is filled in and its embargo time (UTC, or null) has passed. kind: story | release. sponsored: true puts a SPONSORED label on every card and in the RSS title. lead: true makes it the homepage lead. Every image needs photo_credit, and its license is recorded in data/image-credits.json.",
  "articles": [
   {
+   "url": "tel-aviv-123-treated-ayalon-highway-clashes-netanyahu-rally-eisenkot-december-26-2026.html",
+   "kind": "story",
+   "section": "middle-east",
+   "tag": "Middle East",
+   "lead": false,
+   "title": "Medics Treat 123 People as Netanyahu’s Rally Against Israel’s New Government Spills Onto a Tel Aviv Highway",
+   "dek": "Police say 31 officers were hurt and 29 people arrested. Israel’s new prime minister calls the threats a danger to the whole country. Can he cool it down?",
+   "image": "img/tel-aviv-clashes-wnp-photo-web.jpg",
+   "image_alt": "Israeli Prime Minister Gadi Eisenkot in a dark suit and blue tie, with an Israeli flag and bookshelves behind him",
+   "photo_credit": "Photo: Government Press Office of Israel, public domain, via Wikimedia Commons (Israeli Prime Minister Gadi Eisenkot in his official portrait, December 2026)",
+   "social_image": "img/tel-aviv-clashes-wnp-photo-card.jpg",
+   "date": "2026-12-27",
+   "published": "2026-12-27T03:50:00+00:00",
+   "byline": "By the World Desk, World Newswire Press",
+   "byline_short": "World Desk",
+   "signed_off_by": "Terry Bryant (Breaking News Desk standing sign-off)",
+   "embargo": null,
+   "sponsored": false
+  },
+  {
    "url": "israel-strike-hezbollah-chief-of-staff-bilal-abu-issa-doha-al-hoss-beirut-december-26-2026.html",
    "kind": "story",
    "section": "middle-east",
