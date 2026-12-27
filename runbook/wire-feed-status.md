@@ -2,13 +2,13 @@
 
 Rewritten by wire.py on every run. Plain English: which feeds answered on the latest run, which were dropped and why, and which of our stories are being held.
 
-Latest run: 2026-12-27 03:51 UTC. Feeds answering: 39 of 40. Wire items on the site: 1741.
+Latest run: 2026-12-27 08:51 UTC. Feeds answering: 38 of 40. Wire items on the site: 1718.
 
-Story pages (trial, STORY_PAGES = True): 203 live in docs/s/ (203 written or updated this run, 48 removed because their headline left the wire).
+Story pages (trial, STORY_PAGES = True): 199 live in docs/s/ (167 written or updated this run, 112 removed because their headline left the wire).
 
 | Feed | Section | Result | Items | With photo |
 |---|---|---|---|---|
-| BBC News: World | world | ok | 31 | 31 |
+| BBC News: World | world | ok | 32 | 32 |
 | BBC News: US & Canada | americas | ok | 25 | 25 |
 | BBC News: Latin America | americas | ok | 17 | 17 |
 | BBC News: Europe | europe | ok | 22 | 22 |
@@ -16,7 +16,7 @@ Story pages (trial, STORY_PAGES = True): 203 live in docs/s/ (203 written or upd
 | BBC News: Middle East | middle-east | ok | 29 | 29 |
 | BBC News: Asia | asia-pacific | ok | 19 | 19 |
 | BBC News: Business | business | ok | 50 | 50 |
-| BBC News: Entertainment & Arts | entertainment | ok | 24 | 24 |
+| BBC News: Entertainment & Arts | entertainment | ok | 25 | 25 |
 | Al Jazeera | world | ok | 25 | 0 |
 | The Guardian: World | world | ok | 45 | 45 |
 | The Guardian: Americas | americas | ok | 20 | 20 |
@@ -43,7 +43,7 @@ Story pages (trial, STORY_PAGES = True): 203 live in docs/s/ (203 written or upd
 | Deadline | entertainment | ok | 12 | 12 |
 | Religion News Service | faith-culture | ok | 10 | 4 |
 | Christianity Today | faith-culture | ok | 10 | 0 |
-| Vatican News | faith-culture | ok | 50 | 50 |
+| Vatican News | faith-culture | dropped (URLError) | 0 | 0 |
 | BBC News: Technology | tech | ok | 21 | 21 |
 | Ars Technica | tech | ok | 20 | 20 |
 | The Register | tech | ok | 50 | 50 |
