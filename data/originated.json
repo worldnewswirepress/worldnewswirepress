@@ -2,6 +2,26 @@
  "_note": "Our own stories. wire.py reads this list. A story appears on the site ONLY if signed_off_by is filled in and its embargo time (UTC, or null) has passed. kind: story | release. sponsored: true puts a SPONSORED label on every card and in the RSS title. lead: true makes it the homepage lead. Every image needs photo_credit, and its license is recorded in data/image-credits.json.",
  "articles": [
   {
+   "url": "cameroon-yaounde-concert-crush-tiakola-ngoa-ekelle-military-stadium-december-26-2026.html",
+   "kind": "story",
+   "section": "africa",
+   "tag": "Africa",
+   "lead": false,
+   "title": "Young Women Crushed to Death at a Concert Gate in Cameroon, and Officials Still Will Not Say How Many",
+   "dek": "State TV cites nine dead. A hospital doctor told AP he had received 11 bodies. The government says it is investigating. Who should answer for a gate that could not hold the crowd?",
+   "image": "img/yaounde-concert-crush-wnp-photo-web.jpg",
+   "image_alt": "Yellow taxis pass a palm tree and office towers in central Yaoundé, Cameroon",
+   "photo_credit": "Photo: Tchoumegni, CC BY-SA 4.0, via Wikimedia Commons (Central Yaoundé, January 2026; file photo)",
+   "social_image": "img/yaounde-concert-crush-wnp-photo-card.jpg",
+   "date": "2026-12-27",
+   "published": "2026-12-27T13:57:00+00:00",
+   "byline": "By the World Desk, World Newswire Press",
+   "byline_short": "World Desk",
+   "signed_off_by": "Terry Bryant (Breaking News Desk standing sign-off)",
+   "embargo": null,
+   "sponsored": false
+  },
+  {
    "url": "tel-aviv-123-treated-ayalon-highway-clashes-netanyahu-rally-eisenkot-december-26-2026.html",
    "kind": "story",
    "section": "middle-east",
