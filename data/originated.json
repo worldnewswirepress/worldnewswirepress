@@ -2,6 +2,26 @@
  "_note": "Our own stories. wire.py reads this list. A story appears on the site ONLY if signed_off_by is filled in and its embargo time (UTC, or null) has passed. kind: story | release. sponsored: true puts a SPONSORED label on every card and in the RSS title. lead: true makes it the homepage lead. Every image needs photo_credit, and its license is recorded in data/image-credits.json.",
  "articles": [
   {
+   "url": "noreaster-december-28-2026-new-york-boston-flood-wind-airline-waivers-62-million.html",
+   "kind": "story",
+   "section": "americas",
+   "tag": "United States",
+   "lead": false,
+   "title": "Nor’easter Closes In on 62 Million People, and New York’s Monday Morning Commute Could Get the Worst of It",
+   "dek": "The ground is still soaked from Christmas Eve. Three airlines will let you change your flight free. Are you traveling Monday?",
+   "image": "img/noreaster-dec28-wnp-photo-web.jpg",
+   "image_alt": "Sheets of rain falling from dark clouds over the Lower Manhattan skyline and the harbor",
+   "photo_credit": "Photo: Ad Meskens, CC BY-SA 3.0, via Wikimedia Commons (Rain over Lower Manhattan; file photo)",
+   "social_image": "img/noreaster-dec28-wnp-photo-card.jpg",
+   "date": "2026-12-27",
+   "published": "2026-12-27T23:52:00+00:00",
+   "byline": "By the World Desk, World Newswire Press",
+   "byline_short": "World Desk",
+   "signed_off_by": "Terry Bryant (Breaking News Desk standing sign-off)",
+   "embargo": null,
+   "sponsored": false
+  },
+  {
    "url": "serbia-presidential-election-december-27-2026-saicic-dacic-karic-turnout-after-vucic.html",
    "kind": "story",
    "section": "europe",

@@ -490,5 +490,17 @@
   "source": "https://commons.wikimedia.org/wiki/File:Beograd_-_Palata_Srbija_(45267245181).jpg",
   "license": "CC BY 2.0",
   "caption": "The Palace of Serbia, a government building in Belgrade (file photo)"
+ },
+ "img/noreaster-dec28-wnp-photo-web.jpg": {
+  "credit": "Ad Meskens, CC BY-SA 3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Manhattan_rain.jpg",
+  "license": "CC BY-SA 3.0",
+  "caption": "Rain sweeps over Lower Manhattan in an earlier storm (file photo)."
+ },
+ "img/noreaster-dec28-wnp-photo-card.jpg": {
+  "credit": "Ad Meskens, CC BY-SA 3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Manhattan_rain.jpg",
+  "license": "CC BY-SA 3.0",
+  "caption": "Rain sweeps over Lower Manhattan in an earlier storm (file photo)."
  }
 }
