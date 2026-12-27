@@ -2,6 +2,69 @@
  "_note": "Last good wire items, so a run where every feed fails does not blank the site. Rewritten by wire.py every run.",
  "items": [
   {
+   "title": "Sudan declares Ethiopia an \u2018aggressor state\u2019 over alleged cross-border attacks",
+   "link": "https://www.euronews.com/2026/12/27/sudan-declares-ethiopia-an-aggressor-state-over-alleged-cross-border-attacks",
+   "published": "2026-12-27T20:38:54+00:00",
+   "image": "",
+   "source": "Euronews",
+   "section": "europe",
+   "summary": "The accusation follows clashes near the Ethiopian border, raising fears that Sudan's nearly four-year civil war could spill further into the wider region."
+  },
+  {
+   "title": "CHK \u2013 Houthis launch 14 ballistic missiles, drones towards Yemen\u2019s Taiz",
+   "link": "https://www.aljazeera.com/news/2026/12/27/chk-houthis-launch-14-ballistic-missiles-drones-towards-yemens-taiz?traffic_source=rss",
+   "published": "2026-12-27T20:37:26+00:00",
+   "image": "",
+   "source": "Al Jazeera",
+   "section": "middle-east",
+   "summary": "Fighting has continued to intensify in the besieged city, as officials call for stricter protection."
+  },
+  {
+   "title": "Student movement declares victory for Radomir Saicic in Serbia\u2019s presidential election",
+   "link": "https://www.scmp.com/news/world/europe/article/3379471/student-movement-declares-victory-radomir-saicic-serbias-presidential-election",
+   "published": "2026-12-27T20:36:36+00:00",
+   "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/28/45cb600e-916e-45c7-a67b-722df8e96abf_0fe4437f.jpg?itok=9jB18ETT&v=1798403794",
+   "source": "South China Morning Post: World",
+   "section": "europe",
+   "summary": "Serbia\u2019s student movement declared victory for candidate Radomir Saicic in the country\u2019s presidential election on Sunday held two months after students toppled former long-ruling strongman Aleksandar Vucic. \u2026"
+  },
+  {
+   "title": "Concert stampede kills 21 people in Cameroon",
+   "link": "https://www.abc.net.au/news/2026-12-28/people-killed-injured-in-concert-stampede-cameroon/107539866",
+   "published": "2026-12-27T20:35:02+00:00",
+   "image": "https://live-production.wcms.abc-cdn.net.au/2473bfd51e4a68d066990943b8a498e2?impolicy=wcms_crop_resize&cropH=1404&cropW=2497&xPos=3&yPos=76&width=862&height=485",
+   "source": "ABC News (Australia)",
+   "section": "asia-pacific",
+   "summary": "The stampede happened late on Saturday evening in the capital Yaound\u00e9 as thousands of fans headed for the concert, part of French rapper Tiakola's African tour to promote his latest album."
+  },
+  {
+   "title": "Trump Jr says campaigning for the Republican party has become \u2018harder\u2019",
+   "link": "https://www.theguardian.com/us-news/2026/dec/27/donald-trump-jr-republican-party",
+   "published": "2026-12-27T20:34:30+00:00",
+   "image": "https://i.guim.co.uk/img/media/0da67b932702c459cce0bdf0f74eb3ca305df3d2/492_0_4916_3933/master/4916.jpg?width=140&quality=85&auto=format&fit=max&s=5be64bf61bba7b8da42b2296ad454400",
+   "source": "The Guardian: World",
+   "section": "americas",
+   "summary": "Donald Trump Jr on a podcast says he is \u2018not a fan\u2019 of the Iran war and speaks on Republican losses in the midterms Donald Trump\u2019 s son and namesake has acknowledged that campaigning for his father\u2019s Republican party has become \u201charder\u201d \u2013 admitting that he fears sacrificing his own credibility while suggesting the\u2026"
+  },
+  {
+   "title": "This remote public pool servicing a region bigger than Victoria could close",
+   "link": "https://www.abc.net.au/news/2026-12-28/barkly-tennant-creek-pool-funding-shortfall-closure-fears/107529522",
+   "published": "2026-12-27T20:33:41+00:00",
+   "image": "https://live-production.wcms.abc-cdn.net.au/61a5880630a49c9ce40ef7b87ce29cfa?impolicy=wcms_crop_resize&cropH=2250&cropW=4000&xPos=0&yPos=0&width=862&height=485",
+   "source": "ABC News (Australia)",
+   "section": "asia-pacific",
+   "summary": "Without an urgent funding injection, the Barkly Regional Council fears the area's only public pool will close, leaving young people with nowhere to learn to swim and little to do over the long, hot summer."
+  },
+  {
+   "title": "Serbia: Student List's Radomir Saicic set to win presidential election",
+   "link": "https://www.dw.com/en/serbia-student-list-s-radomir-saicic-set-to-win-presidential-election/a-80299723?maca=en-rss-en-top-1022-rdf",
+   "published": "2026-12-27T20:31:00+00:00",
+   "image": "",
+   "source": "DW: Top Stories",
+   "section": "europe",
+   "summary": "Chemistry professor Radomir Saicic was the favorite to claim the post in a three-way race between him, ex-PM Ivica Dacic and businessman Bogoljub Karic."
+  },
+  {
    "title": "Sydney Hobart supermaxis make their way down Tasmania's east coast",
    "link": "https://www.abc.net.au/news/2026-12-28/sydney-hobart-day-three/107538978",
    "published": "2026-12-27T20:29:48+00:00",
@@ -11,6 +74,15 @@
    "summary": "Tribeca Loyal continues to lead the pack, closely followed by InfoTrack as the supermaxis head for Hobart."
   },
   {
+   "title": "Canadian landlord missed deposit deadline; court upholds double repayment",
+   "link": "https://timesofindia.indiatimes.com/world/canada/a-canadian-landlord-thanked-tenants-who-texted-that-they-were-leaving-early-and-took-half-a-months-rent-judges-have-upheld-a-ruling-that-this-started-a-15-day-deposit-deadline-and-missing-it-meant-paying-back-double/articleshow/137074998.cms",
+   "published": "2026-12-27T20:29:00+00:00",
+   "image": "",
+   "source": "The Times of India: Top Stories",
+   "section": "asia-pacific",
+   "summary": "A Prince Edward Island landlord missed the deadline to return or claim tenants\u2019 deposit after accepting their June mid-month departure and half-month rent. She failed to take action within 15 days of the tenancy ending. \u2026"
+  },
+  {
    "title": "Meet Nikita Khandheria, who managed a restaurant at 17 and now serves OpenAI and Anthropic",
    "link": "https://timesofindia.indiatimes.com/world/us/meet-nikita-khandheria-the-indian-origin-entrepreneur-who-began-managing-a-restaurant-at-17-her-san-francisco-events-business-now-counts-openai-and-anthropic-as-clients-and-handles-budgets-of-up-to-2-5-million/articleshow/137074714.cms",
    "published": "2026-12-27T20:27:00+00:00",
@@ -18,6 +90,15 @@
    "source": "The Times of India: World",
    "section": "asia-pacific",
    "summary": ""
+  },
+  {
+   "title": "Psychology: Why some people get upset when family members use their things",
+   "link": "https://timesofindia.indiatimes.com/relationships/psychology-says-people-who-get-angry-when-family-members-use-their-favourite-cup-chair-or-towel-may-be-attaching-more-meaning-to-personal-belongings-how-territorial-behaviour-develops-inside-shared-spaces/articleshow/137057235.cms",
+   "published": "2026-12-27T20:25:00+00:00",
+   "image": "",
+   "source": "The Times of India: Top Stories",
+   "section": "asia-pacific",
+   "summary": "Belongings can become extensions of identity: familiarity, personal investment and regular use often make people feel they have control over them. Studies show owners value possessions more highly than nonowners, while family members may claim particular seats or areas. \u2026"
   },
   {
    "title": "Iran link in Kochi synagogue arson probe? Crypto trail leads to Qom city",
@@ -252,15 +333,6 @@
    "source": "ABC News (Australia)",
    "section": "asia-pacific",
    "summary": "Global upheaval rattled Australians' sense of security in 2026, but diplomatic efforts could leave the country better placed to face the year ahead."
-  },
-  {
-   "title": "Serbia: Student List's Radomir Saicic set to win presidential election",
-   "link": "https://www.dw.com/en/serbia-student-list-s-radomir-saicic-set-to-win-presidential-election/a-80299723?maca=en-rss-en-top-1022-rdf",
-   "published": "2026-12-27T19:13:00+00:00",
-   "image": "",
-   "source": "DW: Top Stories",
-   "section": "europe",
-   "summary": "Chemistry professor Radomir Saicic was the favorite to claim the post in a three-way race between him, ex-PM Ivica Dacic and businessman Bogoljub Karic."
   },
   {
    "title": "Serbia: Voting wraps up as country awaits new president",
@@ -2450,13 +2522,13 @@
    "summary": ""
   },
   {
-   "title": "Washington DC family returns from abroad to find concrete slab and double fence on their land; appeals court revives case",
+   "title": "Washington DC family says fence appeared on its land; court revives case",
    "link": "https://timesofindia.indiatimes.com/world/us/a-washington-dc-family-says-it-came-back-from-travelling-abroad-to-find-a-concrete-slab-a-double-fence-and-a-tree-partly-on-its-land-a-judge-ruled-they-had-sued-too-late-but-appeals-judges-have-now-revived-the-case/articleshow/137079659.cms",
    "published": "2026-12-27T10:36:00+00:00",
-   "image": "https://timesofindia.indiatimes.com/photo/137079659.cms",
-   "source": "The Times of India: World",
+   "image": "",
+   "source": "The Times of India: Top Stories",
    "section": "asia-pacific",
-   "summary": ""
+   "summary": "After returning from overseas travel, the Oubre family found concrete, fences and a tree encroaching on their home. They sued neighbours and a contractor in 2022, but a judge dismissed the trespass claim as too late. \u2026"
   },
   {
    "title": "Rupee vs dollar: Why 2027 could be a turning point for the currency",
