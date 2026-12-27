@@ -2,6 +2,14 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://worldnewswirepress.com/tel-aviv-123-treated-ayalon-highway-clashes-netanyahu-rally-eisenkot-december-26-2026.html</loc>
+    <news:news>
+      <news:publication><news:name>World Newswire Press</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-27T03:50:00+00:00</news:publication_date>
+      <news:title>Medics Treat 123 People as Netanyahu’s Rally Against Israel’s New Government Spills Onto a Tel Aviv Highway</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://worldnewswirepress.com/israel-strike-hezbollah-chief-of-staff-bilal-abu-issa-doha-al-hoss-beirut-december-26-2026.html</loc>
     <news:news>
       <news:publication><news:name>World Newswire Press</news:name><news:language>en</news:language></news:publication>
@@ -55,14 +63,6 @@
       <news:publication><news:name>World Newswire Press</news:name><news:language>en</news:language></news:publication>
       <news:publication_date>2026-12-25T13:55:00+00:00</news:publication_date>
       <news:title>‘Why Would It Be Russia?’ Trump Doubts Sabotage Reports as Death Toll in Serbia’s Factory Blasts Reaches 20</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://worldnewswirepress.com/trump-cuba-military-action-decision-next-couple-of-weeks-nbc-christmas-eve-diaz-canel.html</loc>
-    <news:news>
-      <news:publication><news:name>World Newswire Press</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-25T03:48:00+00:00</news:publication_date>
-      <news:title>Trump Says He Will Decide on Cuba Military Action Within ‘the Next Couple of Weeks’ as U.S. Ships Sail Off the Island</news:title>
     </news:news>
   </url>
 </urlset>
