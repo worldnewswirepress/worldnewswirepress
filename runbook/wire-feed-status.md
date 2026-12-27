@@ -2,14 +2,14 @@
 
 Rewritten by wire.py on every run. Plain English: which feeds answered on the latest run, which were dropped and why, and which of our stories are being held.
 
-Latest run: 2026-12-27 20:40 UTC. Feeds answering: 39 of 40. Wire items on the site: 1658.
+Latest run: 2026-12-27 23:53 UTC. Feeds answering: 39 of 40. Wire items on the site: 1658.
 
-Story pages (trial, STORY_PAGES = True): 181 live in docs/s/ (79 written or updated this run, 5 removed because their headline left the wire).
+Story pages (trial, STORY_PAGES = True): 184 live in docs/s/ (184 written or updated this run, 66 removed because their headline left the wire).
 
 | Feed | Section | Result | Items | With photo |
 |---|---|---|---|---|
 | BBC News: World | world | ok | 24 | 24 |
-| BBC News: US & Canada | americas | ok | 26 | 26 |
+| BBC News: US & Canada | americas | ok | 28 | 28 |
 | BBC News: Latin America | americas | ok | 17 | 17 |
 | BBC News: Europe | europe | ok | 22 | 22 |
 | BBC News: Africa | africa | ok | 31 | 31 |
@@ -23,10 +23,10 @@ Story pages (trial, STORY_PAGES = True): 181 live in docs/s/ (79 written or upda
 | The Guardian: Africa | africa | ok | 20 | 20 |
 | The Guardian: Middle East | middle-east | ok | 20 | 20 |
 | The Guardian: Asia-Pacific | asia-pacific | ok | 20 | 20 |
-| NPR: World | world | ok | 10 | 8 |
+| NPR: World | world | ok | 10 | 7 |
 | DW: Top Stories | world | ok | 21 | 0 |
 | DW: Business | business | ok | 20 | 0 |
-| France 24: World | world | ok | 24 | 23 |
+| France 24: World | world | ok | 24 | 22 |
 | France 24: Africa | africa | ok | 30 | 29 |
 | France 24: Middle East | middle-east | ok | 30 | 30 |
 | CBC News: World | world | dropped (TimeoutError) | 0 | 0 |
@@ -36,7 +36,7 @@ Story pages (trial, STORY_PAGES = True): 181 live in docs/s/ (79 written or upda
 | South China Morning Post: World | world | ok | 50 | 50 |
 | South China Morning Post: Asia | asia-pacific | ok | 50 | 50 |
 | The Times of India: World | world | ok | 20 | 20 |
-| The Times of India: Top Stories | asia-pacific | ok | 48 | 0 |
+| The Times of India: Top Stories | asia-pacific | ok | 47 | 0 |
 | The Japan Times | asia-pacific | ok | 30 | 30 |
 | CNBC: World Markets | business | ok | 30 | 0 |
 | Variety | entertainment | ok | 10 | 10 |

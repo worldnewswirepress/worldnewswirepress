@@ -6,8 +6,20 @@
 <atom:link href="https://worldnewswirepress.com/feed.xml" rel="self" type="application/rss+xml"/>
 <description>Giving the world a voice. World news from every region.</description>
 <language>en</language>
-<lastBuildDate>Sun, 27 Dec 2026 20:40:54 +0000</lastBuildDate>
+<lastBuildDate>Sun, 27 Dec 2026 23:53:18 +0000</lastBuildDate>
 <image><url>https://worldnewswirepress.com/img/logo-512.png</url><title>World Newswire Press</title><link>https://worldnewswirepress.com/</link></image>
+<item>
+<title>Nor’easter Closes In on 62 Million People, and New York’s Monday Morning Commute Could Get the Worst of It</title>
+<link>https://worldnewswirepress.com/noreaster-december-28-2026-new-york-boston-flood-wind-airline-waivers-62-million.html</link>
+<guid isPermaLink="true">https://worldnewswirepress.com/noreaster-december-28-2026-new-york-boston-flood-wind-airline-waivers-62-million.html</guid>
+<pubDate>Sun, 27 Dec 2026 23:52:00 +0000</pubDate>
+<dc:creator>By the World Desk, World Newswire Press</dc:creator>
+<category>Americas</category>
+<description>The ground is still soaked from Christmas Eve. Three airlines will let you change your flight free. Are you traveling Monday?</description>
+<media:content url="https://worldnewswirepress.com/img/noreaster-dec28-wnp-photo-web.jpg" medium="image" type="image/jpeg">
+<media:credit>Photo: Ad Meskens, CC BY-SA 3.0, via Wikimedia Commons (Rain over Lower Manhattan; file photo)</media:credit>
+</media:content>
+</item>
 <item>
 <title>Chemistry Professor Radomir Saicic Wins Serbia’s Presidency in a Landslide, Election Monitor’s Count Shows</title>
 <link>https://worldnewswirepress.com/serbia-presidential-election-december-27-2026-saicic-dacic-karic-turnout-after-vucic.html</link>
@@ -354,18 +366,6 @@
 <description>As many as 200,000 people filled central Beirut to demand the government back down. Shots rang out as they went home. Is Lebanon heading back toward the street fights of 2008?</description>
 <media:content url="https://worldnewswirepress.com/img/wnp-beirut-hezbollah-rally-photo-web.jpg" medium="image" type="image/jpeg">
 <media:credit>Photo: antomoro, Free Art License, via Wikimedia Commons (Mohammad Al-Amin Mosque, Beirut; file photo)</media:credit>
-</media:content>
-</item>
-<item>
-<title>Hackers Hit Australia’s Home Affairs Department, Knocking Online Forms Offline a Day After Kmart and Aldi Were Attacked</title>
-<link>https://worldnewswirepress.com/australia-home-affairs-cyberattack-portals-offline-kmart-aldi.html</link>
-<guid isPermaLink="true">https://worldnewswirepress.com/australia-home-affairs-cyberattack-portals-offline-kmart-aldi.html</guid>
-<pubDate>Sun, 20 Dec 2026 13:49:00 +0000</pubDate>
-<dc:creator>By the World Desk, World Newswire Press</dc:creator>
-<category>Asia-Pacific</category>
-<description>The department that runs Australia’s borders and visas says it caught and contained a “cyber incident.” It is the latest blow in a December wave of attacks. Who is behind it?</description>
-<media:content url="https://worldnewswirepress.com/img/wnp-home-affairs-cyber-photo-web.jpg" medium="image" type="image/jpeg">
-<media:credit>Photo: Dietmar Rabich, CC BY-SA 4.0, via Wikimedia Commons (Commonwealth Avenue Bridge, Canberra; file photo)</media:credit>
 </media:content>
 </item>
 </channel>
