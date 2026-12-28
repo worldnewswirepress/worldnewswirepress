@@ -2,6 +2,26 @@
  "_note": "Our own stories. wire.py reads this list. A story appears on the site ONLY if signed_off_by is filled in and its embargo time (UTC, or null) has passed. kind: story | release. sponsored: true puts a SPONSORED label on every card and in the RSS title. lead: true makes it the homepage lead. Every image needs photo_credit, and its license is recorded in data/image-credits.json.",
  "articles": [
   {
+   "url": "sheikh-hasina-turned-back-petrapole-benapole-border-son-says-pointless-december-28-2026.html",
+   "kind": "story",
+   "section": "asia-pacific",
+   "tag": "Asia-Pacific",
+   "lead": false,
+   "title": "Sheikh Hasina Reached the Bangladesh Border and Was Turned Back. She Vows to Try Again, but Her Son Says It Would Be ‘Pointless’",
+   "dek": "She got as far as the line between two countries. Containers blocked the gate. Is this the end of her return, or only the first attempt?",
+   "image": "img/hasina-turned-back-wnp-photo-web.jpg",
+   "image_alt": "Sheikh Hasina in glasses and a red headscarf, speaking into microphones",
+   "photo_credit": "Photo: DelwarHossain, CC BY-SA 4.0, via Wikimedia Commons (Gopalganj, 2023; file photo)",
+   "social_image": "img/hasina-turned-back-wnp-photo-card.jpg",
+   "date": "2026-12-28",
+   "published": "2026-12-28T13:49:00+00:00",
+   "byline": "By the World Desk, World Newswire Press",
+   "byline_short": "World Desk",
+   "signed_off_by": "Terry Bryant (Breaking News Desk standing sign-off)",
+   "embargo": null,
+   "sponsored": false
+  },
+  {
    "url": "sheikh-hasina-lands-kolkata-petrapole-border-bangladesh-army-jashore-december-28-2026.html",
    "kind": "story",
    "section": "asia-pacific",
