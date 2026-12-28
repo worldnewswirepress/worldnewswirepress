@@ -2,6 +2,26 @@
  "_note": "Our own stories. wire.py reads this list. A story appears on the site ONLY if signed_off_by is filled in and its embargo time (UTC, or null) has passed. kind: story | release. sponsored: true puts a SPONSORED label on every card and in the RSS title. lead: true makes it the homepage lead. Every image needs photo_credit, and its license is recorded in data/image-credits.json.",
  "articles": [
   {
+   "url": "sheikh-hasina-lands-kolkata-petrapole-border-bangladesh-army-jashore-december-28-2026.html",
+   "kind": "story",
+   "section": "asia-pacific",
+   "tag": "Asia-Pacific",
+   "lead": false,
+   "title": "Sheikh Hasina Lands in Kolkata and Heads for the Border, Her Party Says, as Bangladesh Sends In the Army",
+   "dek": "A death sentence is waiting on the other side. A police officer is dead and the crossing is shut. Will she really go through with it?",
+   "image": "img/hasina-border-wnp-photo-web.jpg",
+   "image_alt": "A tree-lined road leading to a border gate painted with the Bangladesh flag",
+   "photo_credit": "Photo: Prince ovy, CC BY-SA 4.0, via Wikimedia Commons (Benapole border crossing, 2022; file photo)",
+   "social_image": "img/hasina-border-wnp-photo-card.jpg",
+   "date": "2026-12-28",
+   "published": "2026-12-28T03:50:00+00:00",
+   "byline": "By the World Desk, World Newswire Press",
+   "byline_short": "World Desk",
+   "signed_off_by": "Terry Bryant (Breaking News Desk standing sign-off)",
+   "embargo": null,
+   "sponsored": false
+  },
+  {
    "url": "noreaster-december-28-2026-new-york-boston-flood-wind-airline-waivers-62-million.html",
    "kind": "story",
    "section": "americas",
