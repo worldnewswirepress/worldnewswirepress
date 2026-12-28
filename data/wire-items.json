@@ -2,10 +2,343 @@
  "_note": "Last good wire items, so a run where every feed fails does not blank the site. Rewritten by wire.py every run.",
  "items": [
   {
+   "title": "Trump claims Cuba posed \u2018direct threat\u2019 to US as he defends airstrikes",
+   "link": "https://www.theguardian.com/us-news/2026/dec/28/trump-cuba-press-conference",
+   "published": "2026-12-28T19:50:09+00:00",
+   "image": "https://i.guim.co.uk/img/media/1d793026c3ea309ac4e5240f1243528a1d1fd6a0/458_0_4583_3667/master/4583.jpg?width=140&quality=85&auto=format&fit=max&s=826fc2c91026f09e29ef14eed11b008c",
+   "source": "The Guardian: Americas",
+   "section": "americas",
+   "summary": "US president says \u2018all options\u2019 are on the table after he launched military attacks on naval shipyard in Havana Why has the US attacked Cuba, and what might happen next? \u2026"
+  },
+  {
+   "title": "11-storey building collapses onto busy Istanbul highway",
+   "link": "https://www.euronews.com/video/2026/12/28/11-storey-building-collapses-onto-busy-istanbul-highway",
+   "published": "2026-12-28T19:44:48+00:00",
+   "image": "",
+   "source": "Euronews",
+   "section": "europe",
+   "summary": "An 11-storey building toppled towards Istanbul's busy E-5 highway during a demolition operation on Monday 28 December 2026. Several vehicles were damaged, but no injuries were reported."
+  },
+  {
+   "title": "The South American bug keeping Queensland waterways weed-free",
+   "link": "https://www.abc.net.au/news/2026-12-29/qld-weevils-bred-to-attack-water-hyacinth/107506376",
+   "published": "2026-12-28T19:44:48+00:00",
+   "image": "https://live-production.wcms.abc-cdn.net.au/0295d1e191681127ef83782325821017?impolicy=wcms_crop_resize&cropH=2813&cropW=5000&xPos=0&yPos=260&width=862&height=485",
+   "source": "ABC News (Australia)",
+   "section": "asia-pacific",
+   "summary": "In large water tanks on an empty lot in Brisbane's north, scientists are breeding weevils to keep an invasive weed from spreading."
+  },
+  {
+   "title": "In Syria\u2019s Idlib, a Christmas mass signals a village\u2019s comeback after years of dispossession",
+   "link": "https://religionnews.com/2026/12/28/in-syrias-idlib-a-christmas-mass-signals-a-villages-comeback-after-years-of-dispossession/",
+   "published": "2026-12-28T19:44:31+00:00",
+   "image": "",
+   "source": "Religion News Service",
+   "section": "faith-culture",
+   "summary": "AL-QUNIYAH, Syria (AP) \u2014 For years during Syria\u2019s nearly 14-year civil war, the area was controlled by Islamist rebel groups, while many of the Christian residents fled."
+  },
+  {
+   "title": "\u2018Pathetic & inhumane approach\u2019: HC slams Punjab govt for not paying pensions, stays sops",
+   "link": "https://timesofindia.indiatimes.com/city/chandigarh/pathetic-inhumane-approach-hc-questions-govt-spend-on-welfare-schemes-while-holding-back-pension-dues/articleshow/137121197.cms",
+   "published": "2026-12-28T19:44:25+00:00",
+   "image": "",
+   "source": "The Times of India: Top Stories",
+   "section": "asia-pacific",
+   "summary": "\u2018Would It Be Legally Tenable To Further Drag Public Of The State Into Debt?\u2019"
+  },
+  {
+   "title": "Cardinal Justin Rigali, former archbishop of St. Louis and Philadelphia, dies at 91",
+   "link": "https://religionnews.com/2026/12/28/cardinal-justin-rigali-former-archbishop-of-st-louis-and-philadelphia-died-at-age-91/",
+   "published": "2026-12-28T19:43:18+00:00",
+   "image": "",
+   "source": "Religion News Service",
+   "section": "faith-culture",
+   "summary": "(RNS) \u2014 Cardinal Justin Rigali mentored some of the most influential conservative U.S. bishops. He resigned as archbishop in 2011, after a grand jury report found dozens of priests accused of sexually abusing minors remained in active ministry under his leadership."
+  },
+  {
+   "title": "Pope Leo XIV laments suffering of children in Ukraine, Gaza and Sudan in Christmas message",
+   "link": "https://religionnews.com/2026/12/28/pope-leo-xiv-laments-suffering-of-children-in-ukraine-gaza-and-sudan-in-christmas-message/",
+   "published": "2026-12-28T19:42:55+00:00",
+   "image": "",
+   "source": "Religion News Service",
+   "section": "faith-culture",
+   "summary": "VATICAN CITY (AP) \u2014 The traditional message was less a list of geopolitical crises and more a reminder of where humanity is falling short."
+  },
+  {
+   "title": "Talk softly and carry a smart ring? Six dictation gadgets for the new year",
+   "link": "https://techcrunch.com/2026/12/28/talk-softly-and-carry-a-smart-ring-six-dictation-gadgets-for-the-new-year/",
+   "published": "2026-12-28T19:41:10+00:00",
+   "image": "",
+   "source": "TechCrunch",
+   "section": "tech",
+   "summary": "Dictation gadgets are coming in different form factors, like rings, keypads, and earbuds."
+  },
+  {
+   "title": "London has had biggest exodus of residents among global capitals, says OECD",
+   "link": "https://www.theguardian.com/business/2026/dec/28/london-exodus-of-residents-oecd-andy-burnham",
+   "published": "2026-12-28T19:39:02+00:00",
+   "image": "https://i.guim.co.uk/img/media/7b0efe78b39588cb9db9363a5b80f8aa5f8840d3/216_0_4426_3543/master/4426.jpg?width=140&quality=85&auto=format&fit=max&s=dd045da62928b8f0d08f02a0d1fc4d2a",
+   "source": "The Guardian: World",
+   "section": "europe",
+   "summary": "Economists call for Andy Burnham to back city\u2019s revival after net loss of 1.8 million people to other parts of UK London has experienced the largest exodus of residents among capital cities in the industrialised world since 2006, the Organisation for Economic Co-operation and Development has found. \u2026"
+  },
+  {
+   "title": "Students to be taught most subjects in 'lost' Indigenous language",
+   "link": "https://www.abc.net.au/news/2026-12-29/indigenous-school-turns-immersive-to-revive-language/107458650",
+   "published": "2026-12-28T19:37:54+00:00",
+   "image": "https://live-production.wcms.abc-cdn.net.au/a0897dcf8fb4d9c63137c543b31dd9c0?impolicy=wcms_crop_resize&cropH=1080&cropW=1920&xPos=0&yPos=0&width=862&height=485",
+   "source": "ABC News (Australia)",
+   "section": "asia-pacific",
+   "summary": "From 2027, Gumbaynggirr will be the dominant language spoken in kindergarten classes at the first indigenous school in New South Wales."
+  },
+  {
+   "title": "Israel\u2019s Netanyahu calls for more anti-government protests",
+   "link": "https://www.scmp.com/news/world/middle-east/article/3379601/israels-netanyahu-calls-more-anti-government-protests",
+   "published": "2026-12-28T19:37:10+00:00",
+   "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/29/2c9ae13c-ef8e-4cbb-8c94-ca42172f2ea8_20998745.jpg?itok=nWCzKQFF&v=1798486328",
+   "source": "South China Morning Post: World",
+   "section": "middle-east",
+   "summary": "Former Israeli premier Benjamin Netanyahu called on Monday for more protests against his successor Gadi Eisenkot, whose government has struggled to contain the violence that marred earlier rallies. \u2026"
+  },
+  {
+   "title": "Scientists turned fish cells into lasers",
+   "link": "https://arstechnica.com/science/2026/12/scientists-turned-fish-cells-into-lasers/",
+   "published": "2026-12-28T19:35:02+00:00",
+   "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/fishlasers-1152x648-1797692179.jpg",
+   "source": "Ars Technica",
+   "section": "tech",
+   "summary": "No word on whether the fish were ill-tempered, before or after the lasers."
+  },
+  {
+   "title": "Spy plane to drones, govt pulls out all stops for Hasina's Bangladesh return attempt",
+   "link": "https://timesofindia.indiatimes.com/city/kolkata/iaf-plane-bsf-chopper-cars-sans-licence-plates-on-hasina-botched-return-duty/articleshow/137119743.cms",
+   "published": "2026-12-28T19:34:55+00:00",
+   "image": "",
+   "source": "The Times of India: Top Stories",
+   "section": "asia-pacific",
+   "summary": ""
+  },
+  {
+   "title": "Trump invokes the Monroe Doctrine to justify attacking Cuba. Here's its history",
+   "link": "https://www.npr.org/2026/12/28/nx-s1-6094127/trump-cuba-monroe-doctrine",
+   "published": "2026-12-28T19:34:09+00:00",
+   "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/4896x3264+0+0/resize/4896x3264!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F4a%2F43%2F48a4d7db4dbcb2d43c060867719f%2Fap26362544665398.jpg",
+   "source": "NPR: World",
+   "section": "americas",
+   "summary": "Presidents James Monroe and Theodore Roosevelt helped shape the policy that rationalizes U.S. intervention in Latin America and elsewhere. But Trump has brought that idea to a whole new level."
+  },
+  {
+   "title": "Sony Pictures Takes Down \u2018Demon Slayer\u2019 AI-Generated Fan Movie Due to Copyright Infringement",
+   "link": "https://variety.com/2026/film/news/sony-pictures-takes-down-demon-slayer-ai-fan-movie-1236985222/",
+   "published": "2026-12-28T19:34:01+00:00",
+   "image": "https://variety.com/wp-content/uploads/2025/09/Demon-Slayer-Infinity-Castle1.jpg",
+   "source": "Variety",
+   "section": "entertainment",
+   "summary": "Sony Pictures pulled down a viral 103-minute AI \u201cDemon Slayer\u201d movie, which the creator said took five days and roughly $2,000 worth of credits to make. The film, which was posted on X on Dec. 26, is a fan-made imagining of the \u201cSunrise Countdown\u201d arc of the highly popular \u201cDemon Slayer\u201d movie and manga series."
+  },
+  {
+   "title": "Bernie Sanders 'What do they know that we don't know' post goes viral as he questions why Sam Altman is preparing for doomsday spending $22.5 million upgrading his $16 million California ranch",
+   "link": "https://timesofindia.indiatimes.com/world/us/bernie-sanders-what-do-they-know-that-we-dont-know-post-goes-viral-as-he-questions-why-sam-altman-is-preparing-for-doomsday-spending-22-5-million-upgrading-his-16-million-california-ranch/articleshow/137121188.cms",
+   "published": "2026-12-28T19:33:41+00:00",
+   "image": "https://timesofindia.indiatimes.com/photo/137121188.cms",
+   "source": "The Times of India: World",
+   "section": "asia-pacific",
+   "summary": ""
+  },
+  {
+   "title": "Trump claims Cuban drones posed a threat to the US. Not everyone is convinced",
+   "link": "https://www.theguardian.com/world/2026/dec/28/trump-justification-cuba-strike-danger-us-analysis",
+   "published": "2026-12-28T19:30:29+00:00",
+   "image": "https://i.guim.co.uk/img/media/b8ea7523e34f9d7b48ad7ae32b12ac6ba4e323a2/1009_0_4383_3507/master/4383.jpg?width=140&quality=85&auto=format&fit=max&s=8c7ea3dd2c0c0a8484bf6a0d594a9154",
+   "source": "The Guardian: World",
+   "section": "americas",
+   "summary": "There is little to suggest Havana poses an imminent danger to the US, the argument behind pre-emptive attack US attacks Cuba - live updates Why has the US attacked Cuba, and what might happen next? \u2026"
+  },
+  {
+   "title": "\u2018Rose\u2019: Read The Screenplay That Transforms Sandra H\u00fcller Into A 17th Century Soldier Defying Gender Conventions",
+   "link": "https://deadline.com/2026/12/rose-script-read-the-screenplay-sandra-huller-movie-1237258881/",
+   "published": "2026-12-28T19:30:00+00:00",
+   "image": "https://deadline.com/wp-content/uploads/2026/12/Rose.jpg",
+   "source": "Deadline",
+   "section": "entertainment",
+   "summary": "Deadline\u2019s Read the Screenplay series spotlighting the year\u2019s most talked-about scripts continues with Rose, from writer-director Markus Schleinzer, who co-wrote the historical drama with Alexander Brom, drawing inspiration from the lives of hundreds of women throughout history who assumed male identities in pursuit\u2026"
+  },
+  {
+   "title": "Emily Deschanel & James Roday Rodriguez Set Sarah Smick\u2019s \u2018Thoughts And Prayers\u2019 Inspired By Director\u2019s Palisades Fire Experience",
+   "link": "https://deadline.com/2026/12/emily-deschanel-james-roday-rodriguez-thoughts-and-prayers-1237259268/",
+   "published": "2026-12-28T19:28:57+00:00",
+   "image": "https://deadline.com/wp-content/uploads/2026/12/Emily-Deschanel-and-James-Roday-Rodriguez.jpg",
+   "source": "Deadline",
+   "section": "entertainment",
+   "summary": "EXCLUSIVE: Writer-director Sarah Smick has wrapped production on her second feature, Thoughts and Prayers, inspired by her real life during the Pacific Palisades fire. \u2026"
+  },
+  {
+   "title": "Ontario neighbour ordered to remove fence after staying silent about driveway for over 30 years",
+   "link": "https://timesofindia.indiatimes.com/world/canada/an-ontario-house-was-put-up-for-sale-in-2024-and-about-three-weeks-later-the-neighbour-built-a-fence-down-the-middle-of-its-driveway-a-judge-said-he-had-stayed-silent-for-over-30-years-and-must-remove-the-fence/articleshow/137097104.cms",
+   "published": "2026-12-28T19:28:00+00:00",
+   "image": "https://timesofindia.indiatimes.com/photo/137097104.cms",
+   "source": "The Times of India: World",
+   "section": "asia-pacific",
+   "summary": ""
+  },
+  {
+   "title": "Meet Lisa Warner: 50-year-old Baltimore running coach who completed 7 marathons on 7 continents in 7 days despite a hairline fracture and twisted ankle; raised nearly $5,000 for suicide awareness",
+   "link": "https://timesofindia.indiatimes.com/world/us/in-baltimore-maryland-50-year-old-running-coach-lisa-warner-completed-seven-marathons-on-seven-continents-in-seven-days-she-ran-through-a-hairline-fracture-and-twisted-ankle-and-raised-nearly-5000-for-suicide-awareness/articleshow/137100439.cms",
+   "published": "2026-12-28T19:27:00+00:00",
+   "image": "https://timesofindia.indiatimes.com/photo/137100439.cms",
+   "source": "The Times of India: World",
+   "section": "asia-pacific",
+   "summary": ""
+  },
+  {
+   "title": "Putin 'apologizes' to Finland for Russian missile incursion",
+   "link": "https://www.dw.com/en/putin-apologizes-to-finland-for-russian-missile-incursion/a-80309654?maca=en-rss-en-top-1022-rdf",
+   "published": "2026-12-28T19:26:00+00:00",
+   "image": "",
+   "source": "DW: Top Stories",
+   "section": "europe",
+   "summary": "After apologizing for a Russian missile incursion into Finnish air space, Russian President Vladimir Putin hosted Slovak PM Robert Fico in Moscow. Fico criticized EU sanctions on Russia and called for talks."
+  },
+  {
+   "title": "Psychology: Why some parents resent children making decisions without them",
+   "link": "https://timesofindia.indiatimes.com/life-style/parenting/moments/psychology-says-parents-who-get-offended-when-children-make-decisions-without-consulting-them-may-confuse-involvement-with-authority-how-parental-control-can-continue-long-after-children-become-adults/articleshow/137100357.cms",
+   "published": "2026-12-28T19:26:00+00:00",
+   "image": "",
+   "source": "The Times of India: Top Stories",
+   "section": "asia-pacific",
+   "summary": "As adult children make independent choices, parents may feel left out. Psychologists distinguish supportive involvement from control, noting research that psychological control is associated with lower self-esteem and weaker emotional regulation in emerging adults. \u2026"
+  },
+  {
+   "title": "Strong atmospheric rivers to pummel California with \u2018relentless\u2019 stormy weather",
+   "link": "https://www.theguardian.com/us-news/2026/dec/28/atmospheric-rivers-california-weather-storms",
+   "published": "2026-12-28T19:25:22+00:00",
+   "image": "https://i.guim.co.uk/img/media/e322f5778e493596976314b529e23b5bacc6f363/335_0_2500_2000/master/2500.jpg?width=140&quality=85&auto=format&fit=max&s=cd90592b399009241989e177e0614bed",
+   "source": "The Guardian: World",
+   "section": "americas",
+   "summary": "Barrage of storms predicted to bring intense rain and snow across the state, raising the risk of flooding and mudslides California will get drenched again this week as a series of powerful storms are predicted to wallop the state, with intense rain and snow forecasted for days, creating risks of flooding and mudslides\u2026"
+  },
+  {
+   "title": "Baby bear offered online for \u20ac5,000 finds a new life at a Kosovo sanctuary",
+   "link": "https://timesofindia.indiatimes.com/world/us/a-baby-bear-dori-who-was-put-up-for-sale-online-for-5000-in-albania-when-he-was-a-few-weeks-old-now-spends-his-days-climbing-trees-and-feasting-on-chestnuts-at-a-kosovo-sanctuary-after-an-animal-activists-discovery-led-to-his-rescue/articleshow/137109058.cms",
+   "published": "2026-12-28T19:25:00+00:00",
+   "image": "https://timesofindia.indiatimes.com/photo/137109058.cms",
+   "source": "The Times of India: World",
+   "section": "asia-pacific",
+   "summary": ""
+  },
+  {
+   "title": "King Charles\u2019s Christmas speech calls for compassion in an age of rapid tech advances",
+   "link": "https://religionnews.com/2026/12/28/king-charless-christmas-speech-calls-for-compassion-in-an-age-of-rapid-tech-advances/",
+   "published": "2026-12-28T19:23:40+00:00",
+   "image": "",
+   "source": "Religion News Service",
+   "section": "faith-culture",
+   "summary": "LONDON (AP) \u2014 While he did not directly refer to artificial intelligence in his speech, Charles has made regulating AI one of his priority interests this year."
+  },
+  {
+   "title": "Thousands gather for Christmas in Bethlehem with cautious hope",
+   "link": "https://religionnews.com/2026/12/28/thousands-gather-for-christmas-in-bethlehem-with-cautious-hope/",
+   "published": "2026-12-28T19:22:17+00:00",
+   "image": "",
+   "source": "Religion News Service",
+   "section": "faith-culture",
+   "summary": "BETHLEHEM, West Bank (AP) \u2014 Under a soaring Christmas tree decorated in red and gold, many Palestinians said that they felt a renewed sense of hope that the worst fighting in Gaza is over after years of war."
+  },
+  {
+   "title": "Incoming Democrats \u2014 Muslims, Sikhs, Jains and more \u2014 raise religious diversity in US politics",
+   "link": "https://religionnews.com/2026/12/28/incoming-democrats-muslims-sikhs-jains-and-more-raise-religious-diversity-in-us-politics/",
+   "published": "2026-12-28T19:20:18+00:00",
+   "image": "",
+   "source": "Religion News Service",
+   "section": "faith-culture",
+   "summary": "LOS ANGELES (AP) \u2014 This year's midterm elections were a watershed for religious diversity \u2014 an expansion of Muslim, Hindu, Jain, Sikh and Indigenous representation in government."
+  },
+  {
+   "title": "Buying a second-hand electric vehicle? Here's what to look for",
+   "link": "https://www.abc.net.au/news/science/2026-12-29/what-to-look-for-when-buying-a-second-hand-ev/107447430",
+   "published": "2026-12-28T19:18:49+00:00",
+   "image": "https://live-production.wcms.abc-cdn.net.au/f423fb26430faf3e54ed29e23a86b4cb?impolicy=wcms_crop_resize&cropH=2813&cropW=5000&xPos=0&yPos=260&width=862&height=485",
+   "source": "ABC News (Australia)",
+   "section": "asia-pacific",
+   "summary": "Used electric vehicle (EV) sales are accelerating after years in the slow lane. Here's what to consider to avoid buying a lemon."
+  },
+  {
+   "title": "Serbia\u2019s new leaders face the challenge of resolving Kosovo dispute",
+   "link": "https://religionnews.com/2026/12/28/serbias-new-leaders-face-the-challenge-of-resolving-kosovo-dispute/",
+   "published": "2026-12-28T19:17:38+00:00",
+   "image": "",
+   "source": "Religion News Service",
+   "section": "faith-culture",
+   "summary": "PRISTINA, Kosovo (AP) \u2014 The issue has left the ethnic Serb community in the predominantly ethnic Albanian former Serbian province in limbo."
+  },
+  {
+   "title": "The invisible threat targeting Britain's critical infrastructure",
+   "link": "https://www.abc.net.au/news/2026-12-29/uk-races-to-defend-from-increasing-cyber-attack-threat/107532358",
+   "published": "2026-12-28T19:15:13+00:00",
+   "image": "https://live-production.wcms.abc-cdn.net.au/3e85f4bdf5d68a9ac3a055b0f9747d1f?impolicy=wcms_crop_resize&cropH=798&cropW=1419&xPos=16&yPos=0&width=862&height=485",
+   "source": "ABC News (Australia)",
+   "section": "asia-pacific",
+   "summary": "Britain is racing to prepare for a growing threat of cyber attacks on its critical infrastructure. Experts warn Australia risks falling behind."
+  },
+  {
+   "title": "Man charged after body found in freezer",
+   "link": "https://www.abc.net.au/news/2026-12-29/man-charged-after-body-found-in-freezer-cooma/107542032",
+   "published": "2026-12-28T19:14:28+00:00",
+   "image": "https://live-production.wcms.abc-cdn.net.au/b120baf7dd59a1df7e3d24ca290e1847?impolicy=wcms_crop_resize&cropH=873&cropW=1552&xPos=0&yPos=4&width=862&height=485",
+   "source": "ABC News (Australia)",
+   "section": "asia-pacific",
+   "summary": "Police charge a man with domestic violence-related murder after a body was found in a chest freezer at a home in the New South Wales Snowy Mountains."
+  },
+  {
+   "title": "U.S. investors double down on domestic prediction markets after regulatory losses in India",
+   "link": "https://www.cnbc.com/2026/12/28/india-online-gaming-ban-us-prediction-markets-investors.html",
+   "published": "2026-12-28T19:13:57+00:00",
+   "image": "",
+   "source": "CNBC: World Markets",
+   "section": "business",
+   "summary": "U.S. investors, dealt a regulatory blow after funding Indian online gaming companies, are now backing domestic prediction markets instead."
+  },
+  {
+   "title": "Protests erupt in Rome and Berlin over US strikes on Cuba",
+   "link": "https://www.euronews.com/video/2026/12/28/protests-erupt-in-rome-and-berlin-over-us-strikes-on-cuba",
+   "published": "2026-12-28T19:10:34+00:00",
+   "image": "",
+   "source": "Euronews",
+   "section": "europe",
+   "summary": "Demonstrators gathered outside United States embassies in Rome and Berlin on Monday 28 December 2026 to protest against American airstrikes on Cuba. The protests come amid a major diplomatic rupture between Washington and Havana."
+  },
+  {
+   "title": "How Hinge is courting an AI-wary Gen Z",
+   "link": "https://techcrunch.com/2026/12/28/how-hinge-is-courting-an-ai-wary-gen-z/",
+   "published": "2026-12-28T19:08:14+00:00",
+   "image": "",
+   "source": "TechCrunch",
+   "section": "tech",
+   "summary": "Hinge is still growing while the dating app business struggles, and CEO Jackie Jantos says that comes from focusing on what users want, which includes going easy on AI for a wary Gen Z, beefing up safety in India, and keeping the free version of the app front and center."
+  },
+  {
+   "title": "The US and Cuba's fraught diplomacy stretches back more than a century",
+   "link": "https://www.abc.net.au/news/2026-12-29/cuba-us-tense-relations-go-back-a-century/107530540",
+   "published": "2026-12-28T19:05:31+00:00",
+   "image": "https://live-production.wcms.abc-cdn.net.au/2daf29163c6509a8e7409f5d4886e5d5?impolicy=wcms_crop_resize&cropH=1688&cropW=3000&xPos=0&yPos=156&width=862&height=485",
+   "source": "ABC News (Australia)",
+   "section": "asia-pacific",
+   "summary": "From Cuba's War for Independence to Donald Trump's actions, here are some of the defining events in more than a century of relations between Cuba and the US."
+  },
+  {
+   "title": "Cameroon: Death toll rises to 21 after crowd crush before French rap star\u2019s concert",
+   "link": "http://www.africanews.com/2026/12/28/cameroon-death-toll-rises-to-21-after-crowd-crush-before-french-rap-stars-concert/",
+   "published": "2026-12-28T18:58:56+00:00",
+   "image": "http://images.euronews.com/articles/stories/10/05/08/92/640x360_cmsv2_4b2c7829-d4eb-5395-913f-51ba9b2827b2-10050892.jpg?1798482027",
+   "source": "Africanews",
+   "section": "africa",
+   "summary": "Abandoned shoes and personal belongings lay scattered outside Yaound\u00e9\u2019s Military Stadium on Sunday 27 December 2026, the day after a deadly crowd crush ahead of a concert by a French rap star. At least 21 people were killed and 31 others injured, according to a provisional government toll."
+  },
+  {
    "title": "The 'fabulous group of women' behind Hobart's Sexual Assault Support Service",
    "link": "https://www.abc.net.au/news/2026-12-29/sexual-assault-support-service-sass-marks-40-years/107527804",
    "published": "2026-12-28T18:58:54+00:00",
-   "image": "https://live-production.wcms.abc-cdn.net.au/176558f2838d469436166d213512aa6d?impolicy=wcms_crop_resize&cropH=4143&cropW=7365&xPos=0&yPos=767&width=862&height=485",
+   "image": "https://live-production.wcms.abc-cdn.net.au/c86fdf8ad3cb486a830e246e1604bd1f?impolicy=wcms_crop_resize&cropH=5130&cropW=9120&xPos=0&yPos=947&width=862&height=485",
    "source": "ABC News (Australia)",
    "section": "asia-pacific",
    "summary": "Five women spent 10 years lobbying for funding to set up a rape crisis centre in Hobart. It opened in 1986 and has continued to evolve to support victim-survivors and advocate for change."
@@ -20,6 +353,15 @@
    "summary": "Abandoned shoes and personal belongings lay scattered outside Yaound\u00e9\u2019s Military Stadium on Sunday 27 December 2026, the day after a deadly crowd crush ahead of a concert by a French rap star. At least 21 people were killed and 31 others injured, according to a provisional government toll."
   },
   {
+   "title": "J&K: Bodies of 4 soldiers killed in avalanche found; Kashmir death toll rises to 18",
+   "link": "https://timesofindia.indiatimes.com/india/bodies-of-4-soldiers-killed-in-avalanche-found-kashmir-death-toll-rises-to-18/articleshow/137120796.cms",
+   "published": "2026-12-28T18:58:24+00:00",
+   "image": "",
+   "source": "The Times of India: Top Stories",
+   "section": "asia-pacific",
+   "summary": ""
+  },
+  {
    "title": "Aged care residents relocated just before Christmas despite $8m grant",
    "link": "https://www.abc.net.au/news/2026-12-29/charla-lodge-aged-care-residents-moved-before-christmas-sa/107527122",
    "published": "2026-12-28T18:56:51+00:00",
@@ -27,6 +369,15 @@
    "source": "ABC News (Australia)",
    "section": "asia-pacific",
    "summary": "The families of residents at a regional SA aged care facility say it is deteriorating and no work to replace it has begun despite the government providing an $8 million grant two years ago."
+  },
+  {
+   "title": "Cong gets 3 CEC posts out of 5 in Ladakh councils, Muslim-majority seat among BJP\u2019s 2",
+   "link": "https://timesofindia.indiatimes.com/india/congress-gets-3-cec-posts-out-of-5-in-ladakh-councils-muslim-majority-seat-among-bjps-2/articleshow/137120733.cms",
+   "published": "2026-12-28T18:54:30+00:00",
+   "image": "",
+   "source": "The Times of India: Top Stories",
+   "section": "asia-pacific",
+   "summary": ""
   },
   {
    "title": "Mariah Carey\u2019s \u2018All I Want for Christmas\u2019 Leads a Record 49 Holiday Songs in the Billboard Hot 100\u2019s Top 50",
@@ -234,6 +585,15 @@
    "source": "Al Jazeera",
    "section": "americas",
    "summary": "Soldiers inspect damage at a Havana military facility after US strikes hit a Cuban naval shipyard."
+  },
+  {
+   "title": "Inside Caitlin Clark\u2019s business empire beyond her WNBA career",
+   "link": "https://timesofindia.indiatimes.com/sports/international-sports/inside-caitlin-clarks-business-empire-how-the-wnba-superstar-is-building-wealth-beyond-her-basketball-career/articleshow/137109508.cms",
+   "published": "2026-12-28T18:20:00+00:00",
+   "image": "",
+   "source": "The Times of India: Top Stories",
+   "section": "asia-pacific",
+   "summary": "Caitlin Clark earned an estimated $19.6 million in 2026, with only $579,000 coming from the WNBA. Nike's Caitlin 1 launch and 15 brand partners, including Gatorade, Prada and Capital One, show her huge commercial pull. \u2026"
   },
   {
    "title": "Minnesota man wins end to $5,500 monthly alimony and $500,000 life insurance obligation after income falls",
@@ -470,6 +830,15 @@
    "summary": ""
   },
   {
+   "title": "Coco Gauff launches scholarship program to support young students",
+   "link": "https://timesofindia.indiatimes.com/sports/international-sports/coco-gauff-launches-a-scholarship-program-to-support-young-students-how-the-tennis-champion-is-using-her-success-to-create-opportunities-beyond-the-court/articleshow/137110582.cms",
+   "published": "2026-12-28T17:30:00+00:00",
+   "image": "",
+   "source": "The Times of India: Top Stories",
+   "section": "asia-pacific",
+   "summary": "Coco Gauff has contributed $250,000 over two years to the United Negro College Fund to fund need-based scholarships for varsity tennis players at historically Black colleges and universities. The Coco Gauff Scholarship Program awards up to $8,500 per student."
+  },
+  {
    "title": "Putin admits Russian missile entered Finland's airspace, blames technical fault in call with Stubb",
    "link": "https://timesofindia.indiatimes.com/world/europe/putin-admits-russian-missile-entered-finlands-airspace-blames-technical-fault-in-call-with-stubb/articleshow/137118407.cms",
    "published": "2026-12-28T17:28:40+00:00",
@@ -677,22 +1046,13 @@
    "summary": ""
   },
   {
-   "title": "Trump claims Cuba posed \u2018direct threat\u2019 to US as he defends airstrikes",
-   "link": "https://www.theguardian.com/us-news/2026/dec/28/trump-cuba-press-conference",
-   "published": "2026-12-28T16:52:09+00:00",
-   "image": "https://i.guim.co.uk/img/media/1d793026c3ea309ac4e5240f1243528a1d1fd6a0/458_0_4583_3667/master/4583.jpg?width=140&quality=85&auto=format&fit=max&s=826fc2c91026f09e29ef14eed11b008c",
-   "source": "The Guardian: World",
-   "section": "americas",
-   "summary": "US president says \u2018all options\u2019 are on the table after he launched military attacks on naval shipyard in Havana Why has the US attacked Cuba, and what might happen next? \u2026"
-  },
-  {
    "title": "Nancy Guthrie\u2019s daughter and son-in-law speaks on missing case for first time: \u2018There\u2019s no end in sight\u2019",
    "link": "https://www.theguardian.com/us-news/2026/dec/28/nancy-guthrie-disappearance-family-speaks",
    "published": "2026-12-28T16:51:46+00:00",
    "image": "https://i.guim.co.uk/img/media/c16e9311e64139fbd05ffb04eb27c7cd399c831f/1035_0_7539_6035/master/7539.jpg?width=140&quality=85&auto=format&fit=max&s=9e0ae1679c690ee4c808d5878713bc88",
    "source": "The Guardian: World",
    "section": "world",
-   "summary": "Annie Guthrie, 56, and husband Tommaso Cioni, 51, says they\u2019re considering leaving Tuscon due to harassment The sister and brother-in-law of TV host Savannah Guthrie have spoken out about their hurt and frustration at being subject to speculation and rumor around the unsolved abduction of Nancy Guthrie, the\u2026"
+   "summary": "Annie Guthrie, 56, and husband Tommaso Cioni, 51, say they are considering leaving Tucson due to harassment The sister and brother-in-law of TV host Savannah Guthrie have spoken out about their hurt and frustration at being subject to speculation and rumor around the unsolved abduction of Nancy Guthrie, the\u2026"
   },
   {
    "title": "Refugees in Ethiopia train for new employment opportunities in Italy through legal migration scheme",
@@ -743,7 +1103,7 @@
    "title": "Trump\u2019s Cuba strikes trigger global backlash",
    "link": "https://www.scmp.com/news/us/diplomacy/article/3379596/trumps-cuba-strikes-trigger-global-backlash",
    "published": "2026-12-28T16:43:34+00:00",
-   "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/29/23db8add-f666-4814-a9d6-64b110b3a661_983ed1af.jpg?itok=od5iF9vZ&v=1798484107",
+   "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/29/2446d7d4-8f63-45b6-8617-09bfac621685_da908702.jpg?itok=A2CdN4k1&v=1798484720",
    "source": "South China Morning Post: World",
    "section": "americas",
    "summary": "Governments across Latin America, Europe and Asia on Monday condemned the US bombing of a naval shipyard in Havana, and some of Washington\u2019s own allies said it broke international law. US President Donald Trump said the shipyard was used to build and test attack drones that could threaten the US. \u2026"
@@ -929,7 +1289,7 @@
    "summary": "South Africa expressed its solidarity with the Cuban people on Monday after the US attacked a naval shipyard in Havana. Pretoria warned that the strikes would provoke instability and crisis."
   },
   {
-   "title": "Powerful storms bringing heavy rain and snow to east and west US coasts",
+   "title": "Powerful storms drench US east coast as more than 600,000 without power",
    "link": "https://www.theguardian.com/us-news/2026/dec/28/us-weather-storm-rain-snow",
    "published": "2026-12-28T16:11:20+00:00",
    "image": "https://i.guim.co.uk/img/media/b24ca511911fa7f39cf120008a73494e4c285d15/387_0_3735_2989/master/3735.jpg?width=140&quality=85&auto=format&fit=max&s=75e299c8baaf59398a5a7fd6fe79ef78",
@@ -1190,15 +1550,6 @@
    "summary": "US Secretary of State Marco Rubio has said the Cuban people deserve \"freedom, prosperity and peace\" following the announcement that Donald Trump had ordered strikes on a military target in Havana. The Cuban American has previously described the country as a \"failed state\" that \"has to change\". \u2026"
   },
   {
-   "title": "Trump claims Cuban drones posed a threat to the US. Not everyone is convinced",
-   "link": "https://www.theguardian.com/world/2026/dec/28/trump-justification-cuba-strike-danger-us-analysis",
-   "published": "2026-12-28T15:06:29+00:00",
-   "image": "https://i.guim.co.uk/img/media/b8ea7523e34f9d7b48ad7ae32b12ac6ba4e323a2/1009_0_4383_3507/master/4383.jpg?width=140&quality=85&auto=format&fit=max&s=8c7ea3dd2c0c0a8484bf6a0d594a9154",
-   "source": "The Guardian: Americas",
-   "section": "americas",
-   "summary": "There is little to suggest Havana poses an imminent danger to the US, the argument behind pre-emptive attack US attacks Cuba - live updates Why has the US attacked Cuba, and what might happen next? \u2026"
-  },
-  {
    "title": "Serbia election: Who is Radomir Saicic, the declared winner?",
    "link": "https://www.france24.com/en/video/20261228-serbia-election-who-is-radomir-saicic-the-declared-winner",
    "published": "2026-12-28T15:06:04+00:00",
@@ -1280,15 +1631,6 @@
    "summary": "Just three days after pledging to sign sweeping legislation tightening chip export controls on China, US President Donald Trump has reversed course. Calling the bill \u201cridiculous\u201d, he said on Sunday he would neither sign nor veto it, allowing the measure to become law without his signature in early January. \u2026"
   },
   {
-   "title": "Aaron Rodgers and Russell Wilson back $84 million football safety startup",
-   "link": "https://timesofindia.indiatimes.com/sports/nfl/news/aaron-rodgers-backed-an-84000000-football-safety-startup-alongside-russell-wilson-supporting-vicis-efforts-to-develop-safer-helmets-and-extend-its-technology-to-young-athletes/articleshow/137098572.cms",
-   "published": "2026-12-28T15:00:00+00:00",
-   "image": "",
-   "source": "The Times of India: Top Stories",
-   "section": "asia-pacific",
-   "summary": "Rodgers joined athletes backing VICIS in its $28.5 million 2018 funding round, supporting the company\u2019s helmet technology and research for younger football players. Since its 2014 spinout, VICIS had raised $84 million, and its ZERO1 received NFL recognition. \u2026"
-  },
-  {
    "title": "\u2018Werwulf\u2019 Star Aaron Taylor-Johnson on Running Naked on All Fours, Why He\u2019s \u2018Super Excited\u2019 for Robert Pattinson\u2019s James Bond and Reuniting With Tom Ford for \u2018Cry to Heaven\u2019",
    "link": "https://variety.com/2026/film/awards/aaron-taylor-johnson-werwulf-robert-pattinson-james-bond-1236984091/",
    "published": "2026-12-28T15:00:00+00:00",
@@ -1305,6 +1647,15 @@
    "source": "TechCrunch",
    "section": "tech",
    "summary": "Every year, TechCrunch\u2019s Startup Battlefield pitch contest draws thousands of applicants. Here is the full list of the cybersecurity, legal, and regulatory Startup Battlefield 200 selectees, along with a note on what makes them special."
+  },
+  {
+   "title": "Aaron Rodgers and Russell Wilson back $84 million football safety startup",
+   "link": "https://timesofindia.indiatimes.com/sports/nfl/news/aaron-rodgers-backed-an-84000000-football-safety-startup-alongside-russell-wilson-supporting-vicis-efforts-to-develop-safer-helmets-and-extend-its-technology-to-young-athletes/articleshow/137098572.cms",
+   "published": "2026-12-28T15:00:00+00:00",
+   "image": "",
+   "source": "The Times of India: Top Stories",
+   "section": "asia-pacific",
+   "summary": "Rodgers joined athletes backing VICIS in its $28.5 million 2018 funding round, supporting the company\u2019s helmet technology and research for younger football players. Since its 2014 spinout, VICIS had raised $84 million, and its ZERO1 received NFL recognition. \u2026"
   },
   {
    "title": "Pier Paolo Pasolini Murder Case New Investigation Prompts Hope Light Will Be Shed in 2027 After More Than Half a Century",
@@ -1793,15 +2144,6 @@
    "summary": ""
   },
   {
-   "title": "London has had biggest exodus of residents among big global capitals, says OECD",
-   "link": "https://www.theguardian.com/business/2026/dec/28/london-exodus-of-residents-oecd-andy-burnham",
-   "published": "2026-12-28T13:14:12+00:00",
-   "image": "https://i.guim.co.uk/img/media/7b0efe78b39588cb9db9363a5b80f8aa5f8840d3/216_0_4426_3543/master/4426.jpg?width=140&quality=85&auto=format&fit=max&s=dd045da62928b8f0d08f02a0d1fc4d2a",
-   "source": "The Guardian: World",
-   "section": "europe",
-   "summary": "Economist calls for Andy Burnham to back city\u2019s revival after net loss of 1.8 million people to other parts of UK London has experienced the largest exodus of residents among capital cities in the industrialised world since 2006, the Organisation for Economic Co-operation and Development has found. \u2026"
-  },
-  {
    "title": "Tribeca Loyal wins line honours in the Sydney-Hobart yacht race in Australia",
    "link": "https://www.aljazeera.com/sports/2026/12/28/tribeca-loyal-wins-line-honours-in-the-sydney-hobart-yacht-race-in-australia?traffic_source=rss",
    "published": "2026-12-28T13:12:47+00:00",
@@ -2132,7 +2474,7 @@
    "image": "https://i.guim.co.uk/img/media/3c30d0ead2ec3e5b912bb305f84e647766bb6ff1/799_0_4285_3430/master/4285.jpg?width=140&quality=85&auto=format&fit=max&s=0d5852dc417f3e7471777dfc1e8c3552",
    "source": "The Guardian: World",
    "section": "americas",
-   "summary": "Greens leader David Shoebridge condemns \u2018criminal\u2019 attack as protests set for Sydney, Melbourne, Brisbane and Perth Get our breaking news email , free app or daily news podcast Rallies in support of Cuba are planned in several Australian cities after US president Donald Trump celebrated \u201cprecision strikes\u201d on Havana\u2026"
+   "summary": "Greens leader David Shoebridge condemns \u2018criminal\u2019 attack as protests set for Sydney, Melbourne, Brisbane and Perth US attacks Cuba \u2013 live updates Why has the US attacked Cuba? \u2026"
   },
   {
    "title": "\u2018Fully combat-ready\u2019: Cuba warns US against further aggression after military action",
@@ -3996,6 +4338,15 @@
    "source": "Al Jazeera",
    "section": "world",
    "summary": "Residents in Asuncion are fleeing their submerged homes after the Paraguay River surpasses its highest record level."
+  },
+  {
+   "title": "'100% yes': Jeff Bezos on whether humans will find purpose in an AI-dominated world",
+   "link": "https://timesofindia.indiatimes.com/technology/tech-news/jeff-bezos-says-ai-could-transform-human-life-and-bring-a-new-golden-age-i-dont-see-how-anybody-can-be-discouraged-who-is-alive-right-now/articleshow/137099593.cms",
+   "published": "2026-12-28T06:30:25+00:00",
+   "image": "",
+   "source": "The Times of India: Top Stories",
+   "section": "asia-pacific",
+   "summary": "Jeff Bezos presented AI, robotics and space exploration as engines of invention and prosperity, arguing that AI could lift productivity without erasing human purpose. He suggested automation may create jobs and productivity gains could support shorter workweeks. \u2026"
   },
   {
    "title": "Residents rebuild sand dune washed away by Christmas storms",
@@ -6938,7 +7289,7 @@
    "image": "",
    "source": "TechCrunch",
    "section": "tech",
-   "summary": "Mobile carrier Vodafone announced that a cyberattack on December 22 compromised \u201climited information about some customers.\""
+   "summary": "Fewer than 25,000 customers were affected, said Vodafone, which operates the largest mobile phone network in the United Kingdom."
   },
   {
    "title": "'I refuse to train Sikh employee': Ontario man claims 'entitled' Indian trainee disrespects him; X users slam racist post, points out there was no need to bring in religion",
@@ -16416,141 +16767,6 @@
    "source": "The Times of India: Top Stories",
    "section": "asia-pacific",
    "summary": ""
-  },
-  {
-   "title": "Pakistan shuts Al Jazeera bureau in Islamabad",
-   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/25/pakistan-shuts-al-jazeera-bureau-in-islamabad?traffic_source=rss",
-   "published": "2026-12-25T19:45:43+00:00",
-   "image": "",
-   "source": "Al Jazeera",
-   "section": "asia-pacific",
-   "summary": "CCTV captures security officials taking part in the closure of Al Jazeera\u2019s Islamabad bureau."
-  },
-  {
-   "title": "Retailers look to Boxing Day sales for a boost after a tough year",
-   "link": "https://www.abc.net.au/news/2026-12-26/australia-boxing-day-sales-2026-david-jones/107536548",
-   "published": "2026-12-25T19:44:17+00:00",
-   "image": "https://live-production.wcms.abc-cdn.net.au/463b8291d8f399a17c3fdab282920666?impolicy=wcms_crop_resize&cropH=2813&cropW=5000&xPos=0&yPos=23&width=862&height=485",
-   "source": "ABC News (Australia)",
-   "section": "asia-pacific",
-   "summary": "Bargain hunters are expected to cash in on the annual post-Christmas sales after a year of retail collapses and cyber hacks."
-  },
-  {
-   "title": "Ivory Coast opposition party temporarily suspended over leadership row, media reports",
-   "link": "http://www.africanews.com/2026/12/25/ivory-coast-opposition-party-temporarily-suspended-over-leadership-row-media-reports/",
-   "published": "2026-12-25T19:42:11+00:00",
-   "image": "http://images.euronews.com/articles/stories/09/96/40/93/640x360_cmsv2_dd604de6-7263-58f4-84be-cbf2543c694c-9964093.jpg?1798211123",
-   "source": "Africanews",
-   "section": "africa",
-   "summary": "Ivorian opposition Democratic Party of C\u00f4te d\u2019Ivoire has been temporarily suspended, according to media reports on Friday. The suspension is expected to stand until the party settles a row over its leadership."
-  },
-  {
-   "title": "China pitches Ops Sindoor narrative to sell J-10C fighters, lands Bangladesh deal",
-   "link": "https://timesofindia.indiatimes.com/defence/news/china-pitches-ops-sindoor-narrative-to-sell-j-10c-fighters-lands-bangladesh-deal/articleshow/137047381.cms",
-   "published": "2026-12-25T19:39:00+00:00",
-   "image": "",
-   "source": "The Times of India: Top Stories",
-   "section": "asia-pacific",
-   "summary": ""
-  },
-  {
-   "title": "Berlin ice swimmers take traditional Christmas Day dip in 3.5\u00b0C lake",
-   "link": "https://www.euronews.com/video/2026/12/25/berlin-ice-swimmers-take-traditional-christmas-day-dip-in-35c-lake",
-   "published": "2026-12-25T19:36:27+00:00",
-   "image": "",
-   "source": "Euronews",
-   "section": "europe",
-   "summary": "At Berlin\u2019s Orankesee, the \u2018Seals\u2019 club keeps its icy Christmas dip tradition, with a 90-year-old doctor and newcomers braving 3.5\u00b0C waters."
-  },
-  {
-   "title": "Afghan migrant killed flatmate in UK after being asked to leave shared accommodation; he's now found unfit to stand trial",
-   "link": "https://timesofindia.indiatimes.com/world/uk/afghan-migrant-killed-flatmate-in-uk-after-being-asked-to-leave-shared-accommodation-hes-now-found-unfit-to-stand-trial/articleshow/137048771.cms",
-   "published": "2026-12-25T19:31:41+00:00",
-   "image": "https://timesofindia.indiatimes.com/photo/137048771.cms",
-   "source": "The Times of India: World",
-   "section": "asia-pacific",
-   "summary": ""
-  },
-  {
-   "title": "Australian shop worker wins unfair dismissal case but receives no compensation",
-   "link": "https://timesofindia.indiatimes.com/world/australia/an-australian-shop-workers-shifts-fell-from-about-20-hours-a-week-to-three-or-four-and-then-to-none-a-tribunal-has-ruled-that-she-was-unfairly-dismissed-but-refused-to-award-her-a-single-dollar-in-compensation/articleshow/137038639.cms",
-   "published": "2026-12-25T19:30:00+00:00",
-   "image": "https://timesofindia.indiatimes.com/photo/137038639.cms",
-   "source": "The Times of India: World",
-   "section": "asia-pacific",
-   "summary": ""
-  },
-  {
-   "title": "South African influencer Sbahle Mpisane, 33, found dead in Johannesburg",
-   "link": "https://www.bbc.co.uk/news/articles/c3ewwx2r91eko?at_medium=RSS&at_campaign=rss",
-   "published": "2026-12-25T19:26:38+00:00",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ca2c/live/a98329b0-0091-11f2-ab96-45b32b02d0a2.jpg",
-   "source": "BBC News: Africa",
-   "section": "africa",
-   "summary": "Police say Mpisane, a fitness influencer and reality TV star, had been stabbed."
-  },
-  {
-   "title": "Rare pygmy hippo born at Virginia zoo days before Christmas",
-   "link": "https://www.bbc.co.uk/news/videos/c5zjjde47nwno?at_medium=RSS&at_campaign=rss",
-   "published": "2026-12-25T19:25:43+00:00",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/88ef/live/c4bbcb50-0097-11f2-857b-116d6e26972c.jpg",
-   "source": "BBC News: US & Canada",
-   "section": "americas",
-   "summary": "Endangered pygmy hippos Iris and Corwin welcomed a calf at the Metro Richmond Zoo on 21 December."
-  },
-  {
-   "title": "Meet Matteo Paz: Teen who uncovered 1.5 million space objects using AI; his work won $250,000 and a place at MIT",
-   "link": "https://timesofindia.indiatimes.com/world/us/meet-matteo-paz-california-teenager-who-used-ai-to-sift-through-200-billion-entries-of-nasa-data-and-flagged-1-5-million-potential-new-space-objects-his-discovery-won-him-a-250000-science-prize-and-took-him-to-mit/articleshow/137008536.cms",
-   "published": "2026-12-25T19:25:00+00:00",
-   "image": "https://timesofindia.indiatimes.com/photo/137008536.cms",
-   "source": "The Times of India: World",
-   "section": "asia-pacific",
-   "summary": ""
-  },
-  {
-   "title": "Wisconsin doctor restored farmland for endangered butterflies; land trust buys 230 acres",
-   "link": "https://timesofindia.indiatimes.com/science/nature/a-wisconsin-eye-doctor-turned-old-farmland-into-habitat-for-endangered-butterflies-planting-the-wild-lupine-their-larvae-need-a-year-after-his-death-a-land-trust-reportedly-bought-230-acres-for-a-public-preserve/articleshow/137014127.cms",
-   "published": "2026-12-25T19:20:00+00:00",
-   "image": "https://timesofindia.indiatimes.com/photo/137014127.cms",
-   "source": "The Times of India: World",
-   "section": "asia-pacific",
-   "summary": ""
-  },
-  {
-   "title": "\u2018Kept in the dark\u2019: family of woman shot dead by Oregon police demand answers",
-   "link": "https://www.theguardian.com/us-news/2026/dec/25/oregon-police-shooting",
-   "published": "2026-12-25T19:15:56+00:00",
-   "image": "https://i.guim.co.uk/img/media/f4c6abe204a85016df59a803d74bfc353e054666/707_476_3464_2771/master/3464.jpg?width=140&quality=85&auto=format&fit=max&s=f598de05952a10d18edf0630baf20d9d",
-   "source": "The Guardian: World",
-   "section": "middle-east",
-   "summary": "Relatives say police have not been forthcoming about why unnamed officer shot and killed Katie Timmerman, 26 The family of a 26-year-old woman who was shot and killed by Oregon police while traveling for Christmas are demanding answers from law enforcement officials, who they claim have provided few details in the\u2026"
-  },
-  {
-   "title": "Israeli strikes leave widespread destruction across Gaza",
-   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/25/israeli-strikes-leave-widespread-destruction-across-gaza?traffic_source=rss",
-   "published": "2026-12-25T19:15:44+00:00",
-   "image": "",
-   "source": "Al Jazeera",
-   "section": "middle-east",
-   "summary": ""
-  },
-  {
-   "title": "How a childhood Christmas wish brought Bradley Cooper to Bernstein",
-   "link": "https://timesofindia.indiatimes.com/world/us/bradley-cooper-was-just-8-when-he-asked-santa-for-a-conductors-baton-after-watching-tom-and-jerry-years-later-the-boy-who-conducted-imaginary-orchestras-brought-legendary-maestro-leonard-bernstein-to-life-on-screen-in-maestro/articleshow/137003015.cms",
-   "published": "2026-12-25T19:15:00+00:00",
-   "image": "https://timesofindia.indiatimes.com/photo/137003015.cms",
-   "source": "The Times of India: World",
-   "section": "asia-pacific",
-   "summary": ""
-  },
-  {
-   "title": "Trump says \u2018MERRY CHRISTMAS\u2019 while railing against criminals, immigration",
-   "link": "https://www.aljazeera.com/economy/2026/12/25/trump-says-merry-christmas-while-railing-against-criminals-immigration?traffic_source=rss",
-   "published": "2026-12-25T19:12:43+00:00",
-   "image": "",
-   "source": "Al Jazeera",
-   "section": "americas",
-   "summary": "US president touted his administration\u2019s record on crime and deportations while downplaying Republicans\u2019 midterm losses."
   }
  ]
 }
