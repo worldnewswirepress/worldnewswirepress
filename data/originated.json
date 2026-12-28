@@ -2,6 +2,26 @@
  "_note": "Our own stories. wire.py reads this list. A story appears on the site ONLY if signed_off_by is filled in and its embargo time (UTC, or null) has passed. kind: story | release. sponsored: true puts a SPONSORED label on every card and in the RSS title. lead: true makes it the homepage lead. Every image needs photo_credit, and its license is recorded in data/image-credits.json.",
  "articles": [
   {
+   "url": "noreaster-bomb-cyclone-falling-trees-kill-four-680000-without-power-december-28-2026.html",
+   "kind": "story",
+   "section": "americas",
+   "tag": "Americas",
+   "lead": false,
+   "title": "Falling Trees Kill Four as a Bomb Cyclone Batters the East Coast and 680,000 Lose Power",
+   "dek": "A couple in Virginia went out to clear the road, and another tree came down. The storm is moving north tonight. Is your power still on?",
+   "image": "img/noreaster-deaths-wnp-photo-web.jpg",
+   "image_alt": "National Guard soldiers drag fallen branches off a snowy road in the West Virginia woods",
+   "photo_credit": "Photo: Master Sgt. Sean Brennan, U.S. National Guard, public domain, via Wikimedia Commons (West Virginia, 2012; file photo)",
+   "social_image": "img/noreaster-deaths-wnp-photo-card.jpg",
+   "date": "2026-12-28",
+   "published": "2026-12-28T23:51:00+00:00",
+   "byline": "By the World Desk, World Newswire Press",
+   "byline_short": "World Desk",
+   "signed_off_by": "Terry Bryant (Breaking News Desk standing sign-off)",
+   "embargo": null,
+   "sponsored": false
+  },
+  {
    "url": "us-strikes-cuba-havana-shipyard-f-35-cuba-severs-ties-trump-not-finished-december-28-2026.html",
    "kind": "story",
    "section": "americas",
