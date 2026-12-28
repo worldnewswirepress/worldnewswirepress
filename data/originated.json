@@ -2,6 +2,26 @@
  "_note": "Our own stories. wire.py reads this list. A story appears on the site ONLY if signed_off_by is filled in and its embargo time (UTC, or null) has passed. kind: story | release. sponsored: true puts a SPONSORED label on every card and in the RSS title. lead: true makes it the homepage lead. Every image needs photo_credit, and its license is recorded in data/image-credits.json.",
  "articles": [
   {
+   "url": "us-strikes-cuba-havana-shipyard-f-35-cuba-severs-ties-trump-not-finished-december-28-2026.html",
+   "kind": "story",
+   "section": "americas",
+   "tag": "Americas",
+   "lead": false,
+   "title": "U.S. Jets Bomb a Havana Shipyard, Cuba Cuts All Ties, and Trump Warns: ‘We’re Not Finished’",
+   "dek": "Trump says Cuba was building drones that could hit America. Cuba calls that a lie. Four days ago he said he did not know. What changed?",
+   "image": "img/us-strikes-cuba-wnp-photo-web.jpg",
+   "image_alt": "Dock cranes on Havana Bay in silhouette under a deep orange and red sky",
+   "photo_credit": "Photo: kuhnmi, CC BY 2.0, via Wikimedia Commons (Havana Bay, 2018; file photo)",
+   "social_image": "img/us-strikes-cuba-wnp-photo-card.jpg",
+   "date": "2026-12-28",
+   "published": "2026-12-28T19:51:00+00:00",
+   "byline": "By the World Desk, World Newswire Press",
+   "byline_short": "World Desk",
+   "signed_off_by": "Terry Bryant (Breaking News Desk standing sign-off)",
+   "embargo": null,
+   "sponsored": false
+  },
+  {
    "url": "sheikh-hasina-turned-back-petrapole-benapole-border-son-says-pointless-december-28-2026.html",
    "kind": "story",
    "section": "asia-pacific",
