@@ -2,6 +2,33 @@
  "_note": "Last good wire items, so a run where every feed fails does not blank the site. Rewritten by wire.py every run.",
  "items": [
   {
+   "title": "Crossbow arrow 'narrowly missed' police officer after overnight ram raids",
+   "link": "https://www.abc.net.au/news/2026-12-29/nine-arrested-following-ram-raids-berrimah-yarrawonga-six-youths/107542408",
+   "published": "2026-12-28T23:50:20+00:00",
+   "image": "https://live-production.wcms.abc-cdn.net.au/9f7f43975546b892d3ad78283f2c136e?impolicy=wcms_crop_resize&cropH=2268&cropW=4032&xPos=0&yPos=378&width=862&height=485",
+   "source": "ABC News (Australia)",
+   "section": "asia-pacific",
+   "summary": "NT Police have arrested nine people, including six youths, after a cache of weapons including crossbows and arrows were allegedly stolen from a Darwin business following two ram raids."
+  },
+  {
+   "title": "Live: Victoria and South Australia brace for catastrophic fire danger",
+   "link": "https://www.abc.net.au/news/2026-12-29/victoria-south-australia-extreme-heat-bushfire-danger/107541346",
+   "published": "2026-12-28T23:48:14+00:00",
+   "image": "https://live-production.wcms.abc-cdn.net.au/a7016b231ac86cbabb0ed1eba43020ea?impolicy=wcms_crop_resize&cropH=180&cropW=320&xPos=10&yPos=0&width=862&height=485",
+   "source": "ABC News (Australia)",
+   "section": "asia-pacific",
+   "summary": "Soaring temperatures are forecast across Victoria and South Australia today, with residents in several districts of both states warned of catastrophic fire conditions."
+  },
+  {
+   "title": "Hooray Hogwarts! David Ellison Lauds \u2018Harry Potter\u2019 TV Series Debut Success: \u201cCan\u2019t Wait For You To See The Rest Of The Season\u201d",
+   "link": "https://deadline.com/2026/12/harry-potter-david-ellison-congratulations-1237259392/",
+   "published": "2026-12-28T23:44:14+00:00",
+   "image": "https://deadline.com/wp-content/uploads/2026/12/David-Ellison-Harry-Potter.jpg",
+   "source": "Deadline",
+   "section": "entertainment",
+   "summary": "The corporate headmaster is pretty stoked over the boy wizard\u2019s opening trick. After record breaking viewership numbers dropped for the Christmas Day debuting Harry Potter and the Philosopher\u2019s Stone, Skydance CEO David Ellison took to social media today to effusively praise the TV series and everyone involved with it. \u2026"
+  },
+  {
    "title": "Craig Baldwin, Influential Collage and Experimental Filmmaker, Dies at 74",
    "link": "https://variety.com/2026/film/people-news/craig-baldwin-dead-collage-and-experimental-filmmaker-1236985376/",
    "published": "2026-12-28T23:40:48+00:00",
@@ -9,6 +36,15 @@
    "source": "Variety",
    "section": "entertainment",
    "summary": "Craig Baldwin, the influential collage and experimental filmmaker, died Sunday in San Francisco after a battle with throat cancer. He was 74. \u201cCraig Baldwin, our dear friend and comrade, died this morning in San Francisco after a long struggle with cancer,\u201d read a statement shared to Baldwin\u2019s Facebook page. \u2026"
+  },
+  {
+   "title": "British couple imprisoned in Iran plead for international help",
+   "link": "https://www.aljazeera.com/news/2026/12/28/british-couple-imprisoned-in-iran-plead-for-international-help?traffic_source=rss",
+   "published": "2026-12-28T23:34:13+00:00",
+   "image": "",
+   "source": "Al Jazeera",
+   "section": "europe",
+   "summary": "Craig and Lindsay Foreman, on hunger strike in Evin Prison, urge governments and global bodies to help free them."
   },
   {
    "title": "Utah woman can pursue divorce in US despite husband's bid to move case to Japan",
@@ -27,6 +63,15 @@
    "source": "The Times of India: World",
    "section": "asia-pacific",
    "summary": ""
+  },
+  {
+   "title": "Bengaluru man says date ghosted him after dinner; calls dating scene 'scary'",
+   "link": "https://timesofindia.indiatimes.com/relationships/i-suggested-coffee-but-she-wanted-dinner-and-drinks-bengaluru-man-calls-dating-scene-scary-after-woman-he-matched-with-online-allegedly-ghosts-him-following-dinner-date/articleshow/137102998.cms",
+   "published": "2026-12-28T23:26:00+00:00",
+   "image": "",
+   "source": "The Times of India: Top Stories",
+   "section": "asia-pacific",
+   "summary": "A week of messages led Bengaluru\u2019s Aamil to meet a Bumble match for dinner and drinks, despite his preference for coffee dates. He described the conversation as sparse, yet covered the bill and walked her home. She thanked him and said she had enjoyed the evening, then unmatched and blocked him. \u2026"
   },
   {
    "title": "Baby Jesus stolen from New York church on Christmas; bias probe sought",
@@ -65,7 +110,7 @@
    "summary": "A wave of recent attacks in Nigeria's Zamfara State has killed dozens of people."
   },
   {
-   "title": "Breaking: Jarman Impey named as AFL player missing in Murray River boating accident",
+   "title": "Jarman Impey named as AFL player missing in Murray River boating accident",
    "link": "https://www.abc.net.au/news/2026-12-29/jarman-impey-named-afl-player-missing-murray-river/107542428",
    "published": "2026-12-28T23:00:20+00:00",
    "image": "https://live-production.wcms.abc-cdn.net.au/f66d9629b1c7fe43c8f12b9230fe978c?impolicy=wcms_crop_resize&cropH=197&cropW=351&xPos=0&yPos=69&width=862&height=485",
@@ -155,13 +200,13 @@
    "summary": "Several yachts finished overnight and early this morning, with the majority of the fleet expected to arrive in Hobart over the next two days."
   },
   {
-   "title": "Live: Smith takes another one-hander as Green's double-strike halts NZ",
+   "title": "Live: NZ dismissed for 374 as Smith takes another brilliant one-handed catch",
    "link": "https://www.abc.net.au/news/2026-12-29/australia-vs-new-zealand-boxing-day-test-live-updates-day-four/107542326",
    "published": "2026-12-28T22:45:29+00:00",
    "image": "https://live-production.wcms.abc-cdn.net.au/c708123d369d1da537b80d05e58b0569?impolicy=wcms_crop_resize&cropH=1091&cropW=1940&xPos=0&yPos=16&width=862&height=485",
    "source": "ABC News (Australia)",
    "section": "asia-pacific",
-   "summary": "Steve Smith adds another spectacular catch to his lengthy catalogue as Cam Green gets some just rewards for hard work with the ball. Follow live."
+   "summary": "Steve Smith adds another spectacular catch to his lengthy catalogue as Australia's bowlers limit the first innings deficit to 146 runs. Follow live."
   },
   {
    "title": "\u2018The Only Living Pickpocket In New York\u2019: Read The Screenplay For Noah Segan\u2019s Bite Of A Changing Big Apple",
@@ -668,7 +713,7 @@
    "summary": "As OpenAI and Anthropic expand into new markets, a venture capitalist and two tech executives share five lessons for AI startup founders looking to stay competitive and succeed in 2027."
   },
   {
-   "title": "Cuba crisis: Thousands rally in Havana; Dems move to block further military action",
+   "title": "Cuba claims US bid to 'exterminate' it after strikes; protests spread worldwide; key points",
    "link": "https://timesofindia.indiatimes.com/world/us/us-strikes-on-cuba-thousands-rally-in-havana-as-democrats-move-to-block-further-military-action-key-points/articleshow/137121594.cms",
    "published": "2026-12-28T20:30:16+00:00",
    "image": "",
@@ -1287,6 +1332,15 @@
    "source": "ABC News (Australia)",
    "section": "asia-pacific",
    "summary": "From Cuba's War for Independence to Donald Trump's actions, here are some of the defining events in more than a century of relations between Cuba and the US."
+  },
+  {
+   "title": "How a tragic crash bonded an outback cop and an Italian dog named Grinch McFly",
+   "link": "https://www.bbc.co.uk/news/articles/c81dvdnxgwelo?at_medium=RSS&at_campaign=rss",
+   "published": "2026-12-28T19:00:14+00:00",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7523/live/192a3fe0-fe64-11f1-857b-116d6e26972c.jpg",
+   "source": "BBC News: Asia",
+   "section": "asia-pacific",
+   "summary": "David Worcester was determined to save the injured dog after witnessing the Malamute's devotion to its dead owner."
   },
   {
    "title": "Cameroon: Death toll rises to 21 after crowd crush before French rap star\u2019s concert",
@@ -17073,33 +17127,6 @@
    "source": "Al Jazeera",
    "section": "americas",
    "summary": "Iran's Foreign Minister Abbas Araghchi says Washington has made no serious moves since the US midterm elections."
-  },
-  {
-   "title": "Pro-unification parties agree to form Northern Cyprus government",
-   "link": "https://www.aljazeera.com/news/2026/12/25/pro-unification-parties-agree-to-form-northern-cyprus-government?traffic_source=rss",
-   "published": "2026-12-25T23:50:58+00:00",
-   "image": "",
-   "source": "Al Jazeera",
-   "section": "americas",
-   "summary": "This is the first time since 2019 that the Turkish enclave's president and prime minister are aligned on reunification."
-  },
-  {
-   "title": "Jamie Lee Curtis Shares Holiday Message Inspired By Her Troubled Character on \u2018The Bear\u2019: \u201cTry To Stay Clear Of The Chaos\u201d",
-   "link": "https://deadline.com/2026/12/jamie-lee-curtis-shares-holiday-message-the-bear-donna-1237258693/",
-   "published": "2026-12-25T23:46:33+00:00",
-   "image": "https://deadline.com/wp-content/uploads/2024/08/Jamie-Lee-Curtis-The-Bear-01.jpg",
-   "source": "Deadline",
-   "section": "entertainment",
-   "summary": "Jamie Lee Curtis is sharing a special Christmas Day message for those who may have a woman in the family that seems awfully similar to her character from The Bear. In a Dec. 25 Instagram post, Curtis urged her followers to show some grace to those difficult relatives who are \u201cstruggling with so many things"
-  },
-  {
-   "title": "A look back at the European unicorns of 2026",
-   "link": "https://techcrunch.com/2026/12/25/meet-the-new-european-unicorns-of-2026/",
-   "published": "2026-12-25T23:45:00+00:00",
-   "image": "",
-   "source": "TechCrunch",
-   "section": "tech",
-   "summary": "57 new unicorns were born out of Europe in 2026 \u2014 more than one a week."
   }
  ]
 }
