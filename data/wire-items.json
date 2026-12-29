@@ -2,6 +2,42 @@
  "_note": "Last good wire items, so a run where every feed fails does not blank the site. Rewritten by wire.py every run.",
  "items": [
   {
+   "title": "Historic French paper mill keeps centuries-old craft alive",
+   "link": "https://www.euronews.com/video/2026/12/29/historic-french-paper-mill-keeps-centuries-old-craft-alive",
+   "published": "2026-12-29T19:48:10+00:00",
+   "image": "",
+   "source": "Euronews",
+   "section": "europe",
+   "summary": "The Richard-de-Bas mill in central France preserves 15th-century papermaking, using plant pulp and petals for sheets famed by artists and historic documents."
+  },
+  {
+   "title": "SiriusXM\u2019s Annual \u2018Toast to the Hosts\u2019 Brunch, in Partnership With Variety, to Celebrate Podcasting\u2019s Biggest Names During Golden Globes Weekend",
+   "link": "https://variety.com/2026/biz/news/siriusxm-annual-toast-to-the-hosts-podcasting-brunch-1236985396/",
+   "published": "2026-12-29T19:46:52+00:00",
+   "image": "https://variety.com/wp-content/uploads/2026/12/siriusxm-ea.png",
+   "source": "Variety",
+   "section": "entertainment",
+   "summary": "In partnership with Variety, SiriusXM will host its second annual Toast to the Hosts brunch celebrating some of the biggest names in podcasting on Jan. 9 in Los Angeles. The intimate, invite-only gathering will kick off Golden Globes weekend. \u2026"
+  },
+  {
+   "title": "SpaceX made Future Ventures\u2019 investors a lot of money. Now they want more.",
+   "link": "https://techcrunch.com/2026/12/29/spacex-made-future-ventures-investors-a-lot-of-money-now-they-want-more/",
+   "published": "2026-12-29T19:44:30+00:00",
+   "image": "",
+   "source": "TechCrunch",
+   "section": "tech",
+   "summary": "Steve Jurvetson and Maryanna Saenko have made their Future Ventures investors a lot of money, largely thanks to SpaceX. And although plenty more people now want in, the two are keeping their new fund small and pouring it into big swings like chips made with atoms and a universal flu vaccine."
+  },
+  {
+   "title": "School graduation marks milestone in Canberra family's fight for inclusion",
+   "link": "https://www.abc.net.au/news/2026-12-30/how-schools-can-support-accessible-pathways-to-employment/107508140",
+   "published": "2026-12-29T19:40:36+00:00",
+   "image": "https://live-production.wcms.abc-cdn.net.au/47d7a56baa69553955bfa4e7785344d1?impolicy=wcms_crop_resize&cropH=432&cropW=768&xPos=0&yPos=250&width=862&height=485",
+   "source": "ABC News (Australia)",
+   "section": "asia-pacific",
+   "summary": "Nineteen-year-old Sethmi Lekamarachchi is working towards award-wage employment through her microbusiness and support from her Canberra school."
+  },
+  {
    "title": "Renter says her Sydney home heats up 'like a pizza oven' in summer",
    "link": "https://www.abc.net.au/news/2026-12-30/nsw-rental-homes-energy-efficiency-dilemma-amid-hot-summer/107533860",
    "published": "2026-12-29T19:40:07+00:00",
@@ -29,13 +65,13 @@
    "summary": "A Mexican horror author has said \u201ca lesson has to be learned\u201d after he was detained over allegations that his vampire novel resulted in a real-life murder. Free expression advocates condemned the arrest earlier this month of the author, Sergio Jesus Rodriguez, who was accused of \u201cglorifying or inciting a crime\u201d when\u2026"
   },
   {
-   "title": "Australian man wins A$95,948 over undisclosed dam order on A$2.05m property",
+   "title": "Buyer Awarded Dam Repair Costs: Queensland court orders seller to pay A$95,948; for withheld council notice",
    "link": "https://timesofindia.indiatimes.com/world/australia/an-australian-man-paid-a2-05-million-for-a-rural-property-but-the-seller-never-told-him-of-a-council-letter-ordering-work-on-its-dam-to-stop-a-judge-has-now-awarded-him-the-a95948-he-spent-on-the-dam-plus-interest/articleshow/137096776.cms",
    "published": "2026-12-29T19:28:00+00:00",
-   "image": "",
-   "source": "The Times of India: Top Stories",
+   "image": "https://timesofindia.indiatimes.com/photo/137096776.cms",
+   "source": "The Times of India: World",
    "section": "asia-pacific",
-   "summary": "Barry Seabrook was awarded A$95,948 after Queensland's Supreme Court ruled that a property seller breached contractual obligations concerning a dam. He paid A$2.05 million for a Palmwoods property in April 2022, without knowing the council had issued a stop-work notice. \u2026"
+   "summary": ""
   },
   {
    "title": "Punjab boy scaled Europe's highest peak at 6; receives national award at 7",
@@ -19206,33 +19242,6 @@
    "source": "The Times of India: Top Stories",
    "section": "asia-pacific",
    "summary": ""
-  },
-  {
-   "title": "INDIA bloc cracks widen as RJD backs Akhilesh Yadav\u2019s \u2018Ahir PM\u2019 pitch",
-   "link": "https://timesofindia.indiatimes.com/city/patna/india-bloc-cracks-widen-as-rjd-backs-akhileshs-ahir-pm-pitch/articleshow/137066101.cms",
-   "published": "2026-12-26T19:49:00+00:00",
-   "image": "",
-   "source": "The Times of India: Top Stories",
-   "section": "asia-pacific",
-   "summary": ""
-  },
-  {
-   "title": "Hobart stadium contract posted online, but 1,000 pages blacked out",
-   "link": "https://www.abc.net.au/news/2026-12-27/hobart-stadium-contract-details-heavily-redacted/107537838",
-   "published": "2026-12-26T19:48:31+00:00",
-   "image": "https://live-production.wcms.abc-cdn.net.au/82b7b1811529e22a9ceb10c4e0f4f55b?impolicy=wcms_crop_resize&cropH=406&cropW=722&xPos=0&yPos=0&width=862&height=485",
-   "source": "ABC News (Australia)",
-   "section": "asia-pacific",
-   "summary": "The contract for Hobart\u2019s new $1.25 billion stadium has been published online, but more than two-thirds of the 1,453-page document have been blacked out \u2013 and some details could remain secret until 2042."
-  },
-  {
-   "title": "Shark drone surveillance technology 'refined' as swimmers urged to stay safe",
-   "link": "https://www.abc.net.au/news/2026-12-27/nsw-shark-attack-water-safety-warning-amid-el-nino-weather/107518628",
-   "published": "2026-12-26T19:48:05+00:00",
-   "image": "https://live-production.wcms.abc-cdn.net.au/faf8ec6d145c48c6c399604c0a13682b?impolicy=wcms_crop_resize&cropH=610&cropW=1084&xPos=0&yPos=328&width=862&height=485",
-   "source": "ABC News (Australia)",
-   "section": "asia-pacific",
-   "summary": "There is no evidence of an increase in overall shark numbers, but their behaviour has changed, a marine ecology professor says, as authorities ask beachgoers to take safety precautions."
   }
  ]
 }
