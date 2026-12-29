@@ -2,6 +2,51 @@
  "_note": "Last good wire items, so a run where every feed fails does not blank the site. Rewritten by wire.py every run.",
  "items": [
   {
+   "title": "Chevy Chase Drops Out of National Lampoon Live Event Due to Health Issues",
+   "link": "https://variety.com/2026/film/news/chevy-chase-drops-out-national-lampoon-event-health-1236985828/",
+   "published": "2026-12-29T23:52:00+00:00",
+   "image": "https://variety.com/wp-content/uploads/2026/01/GettyImages-1462589247.jpg",
+   "source": "Variety",
+   "section": "entertainment",
+   "summary": "Chevy Chase will no longer appear at an upcoming National Lampoon event, the actor confirmed Tuesday. TMZ reported that Chase dropped out of the appearance via a statement from his rep, who noted the actor was still recovering from his earlier health issues. \u2026"
+  },
+  {
+   "title": "US arrests Venezuelan businessman with Maduro ties on money laundering charges, DoJ says",
+   "link": "https://www.scmp.com/news/world/united-states-canada/article/3379737/us-arrests-venezuelan-businessman-maduro-ties-money-laundering-charges-doj-says",
+   "published": "2026-12-29T23:49:42+00:00",
+   "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/30/90b5ab63-dd25-4628-a5e0-3fdbac9804af_1dd9b5e1.jpg?itok=MWLR-Ce4&v=1798588117",
+   "source": "South China Morning Post: World",
+   "section": "americas",
+   "summary": "The \u2060US Justice \u2060Department said on Tuesday that \u2060a Homeland Security task force arrested a Venezuelan businessman with ties to the government of ousted Venezuelan President Nicolas Maduro on money laundering charges involving Venezuelan food \u200ccontracts and oil. \u2026"
+  },
+  {
+   "title": "Impey remembered as 'true leader and one-of-a-kind person'",
+   "link": "https://www.abc.net.au/news/2026-12-30/hawks-power-afl-teammates-remember-jarman-impey/107544702",
+   "published": "2026-12-29T23:47:16+00:00",
+   "image": "https://live-production.wcms.abc-cdn.net.au/977c3a69b4d5d6bdab257d7ede997fd7?impolicy=wcms_crop_resize&cropH=1581&cropW=2810&xPos=0&yPos=68&width=862&height=485",
+   "source": "ABC News (Australia)",
+   "section": "asia-pacific",
+   "summary": "Tributes continue to flow for Hawthorn AFL player Jarman Impey, with Tom Mitchell describing his ex-teammate as the \"most caring and encouraging person\"."
+  },
+  {
+   "title": "Four dead after storms in US northeast as West Coast braces for more severe weather",
+   "link": "https://www.bbc.co.uk/news/articles/cmeqqj05qlj4o?at_medium=RSS&at_campaign=rss",
+   "published": "2026-12-29T23:46:29+00:00",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a057/live/1c059e30-03b9-11f2-b462-6bbda1ac84cb.jpg",
+   "source": "BBC News: World",
+   "section": "americas",
+   "summary": "After already being hit by severe storms last week, parts of the eastern US are struggling with power outages and flooded roads with the latest bad weather."
+  },
+  {
+   "title": "The Next Level: Video Game Adaptations Heading To Film & TV In 2027 And Beyond",
+   "link": "https://deadline.com/2026/12/video-game-movies-tv-shows-2027-beyond-1237253275/",
+   "published": "2026-12-29T23:45:00+00:00",
+   "image": "https://deadline.com/wp-content/uploads/2026/12/2027-A-Look-Ahead-Stewart-Clarke.jpg",
+   "source": "Deadline",
+   "section": "entertainment",
+   "summary": "After Mario, Luigi and Sonic became movie stars \u2013 and Street Fighter and Mortal Kombat and Resident Evil brought their video game worlds to the big screen \u2013 studios, producers and writers are advancing to the next level with a raft of new adaptations. On the heels of Fallout, The Last of Us and Arcane"
+  },
+  {
    "title": "Ancient rock art rediscovered with help of AI-equipped drones",
    "link": "https://www.abc.net.au/news/2026-12-30/ai-drones-used-to-conserve-murujuga-rock-art/107523940",
    "published": "2026-12-29T23:35:46+00:00",
@@ -20,13 +65,13 @@
    "summary": "Cuba responds furiously to US envoy at emergency meeting where US use of military force is condemned as violation of international law Full report: US isolated as UN security council members condemn attack on Cuba Are you Cuban? \u2026"
   },
   {
-   "title": "Tree damaged Ohio home's fence; court rejects lawsuit over $1,519 claim",
+   "title": "Ohio man loses lawsuit over $1,519 fence damage caused by neighbour's fallen tree",
    "link": "https://timesofindia.indiatimes.com/world/us/a-neighbours-tree-fell-on-an-ohio-homes-fence-and-the-repair-cost-about-1519-the-owners-father-later-sued-the-neighbour-her-insurer-and-its-lawyer-over-how-the-claim-was-fought-and-appeals-judges-have-rejected-it/articleshow/137107542.cms",
    "published": "2026-12-29T23:32:00+00:00",
-   "image": "",
-   "source": "The Times of India: Top Stories",
+   "image": "https://timesofindia.indiatimes.com/photo/137107542.cms",
+   "source": "The Times of India: World",
    "section": "asia-pacific",
-   "summary": "An Ohio appeals court has upheld the dismissal of Denver Barry\u2019s lawsuit against his neighbour, Allstate and attorney Randy Ice. The dispute followed a 2024 tree fall that damaged a fence at a property Frank Barry had purchased weeks earlier. \u2026"
+   "summary": ""
   },
   {
    "title": "Bihar woman makes up to Rs 45k profit per chariot; gets Republic Day invite",
@@ -182,13 +227,13 @@
    "summary": ""
   },
   {
-   "title": "Live: Horror start for Aussies as Black Caps strike immediately with new ball",
+   "title": "Live: Australia counterattacking after NZ claims crucial early scalp",
    "link": "https://www.abc.net.au/news/2026-12-30/australia-vs-new-zealand-boxing-day-test-live-updates-day-five/107543468",
    "published": "2026-12-29T22:31:36+00:00",
    "image": "https://live-production.wcms.abc-cdn.net.au/39c3901db108a745acdc90b3fd93e507?impolicy=wcms_crop_resize&cropH=1688&cropW=3000&xPos=0&yPos=99&width=862&height=485",
    "source": "ABC News (Australia)",
    "section": "asia-pacific",
-   "summary": "Josh Inglis is out LBW in the third over of the day as the Black Caps look to set up a chase on day five at the MCG. Follow live."
+   "summary": "It was a horror start for Australia with Josh Inglis dismissed LBW three overs into the final day of the Boxing Day Test, but Steve Smith and Alex Carey have looked fluid since, taking the hosts' lead past 100. Follow live."
   },
   {
    "title": "US Congress talked tough on China but passed few bills",
@@ -270,15 +315,6 @@
    "source": "The Guardian: World",
    "section": "asia-pacific",
    "summary": "Kailum Graves, who won at least eight awards in 2026, has denied using generative AI, but some of the prize-givers now say they have serious concerns An Australian writer has been accused of winning a swathe of local and international literary prizes with AI-generated poetry and prose, including one worth $15,000 and\u2026"
-  },
-  {
-   "title": "Four dead after storms in US northeast as West Coast braces for more severe weather",
-   "link": "https://www.bbc.co.uk/news/articles/cmeqqj05qlj4o?at_medium=RSS&at_campaign=rss",
-   "published": "2026-12-29T22:06:58+00:00",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a057/live/1c059e30-03b9-11f2-b462-6bbda1ac84cb.jpg",
-   "source": "BBC News: World",
-   "section": "americas",
-   "summary": "After already being hit by severe storms last week, parts of the eastern US are struggling with power outages and flooded roads with the latest bad weather."
   },
   {
    "title": "Elizabeth Holmes\u2019 Claim Feds Hid Evidence In Theranos Fraud Trial Mocked As \u201cD\u00e9j\u00e0 Vu\u201d By Prosecutors",
@@ -19359,33 +19395,6 @@
    "source": "Al Jazeera",
    "section": "middle-east",
    "summary": "Iraq deploys security forces as Kataib Hezbollah warns residents to avoid the US Embassy and banks linked to the PM."
-  },
-  {
-   "title": "Cobb & Co restorer finds connection, mateship and something to do in retirement",
-   "link": "https://www.abc.net.au/news/2026-12-27/cobb-and-co-restorer-outback-wheelwright/107458176",
-   "published": "2026-12-26T23:48:17+00:00",
-   "image": "https://live-production.wcms.abc-cdn.net.au/d45f8342038f3e85bf4e494a4ab5c520?impolicy=wcms_crop_resize&cropH=2813&cropW=5000&xPos=0&yPos=260&width=862&height=485",
-   "source": "ABC News (Australia)",
-   "section": "asia-pacific",
-   "summary": "In his backyard workshop, the former drover has resurrected Cobb & Co wagons from piles of scrap and shared his wheelwrighting skills with a mate."
-  },
-  {
-   "title": "US turns up heat on Cuba: Warship spotted off coast as 19 tankers move to Florida",
-   "link": "https://timesofindia.indiatimes.com/world/us/us-turns-up-heat-on-cuba-warship-spotted-off-coast-as-19-tankers-move-to-florida/articleshow/137073064.cms",
-   "published": "2026-12-26T23:47:59+00:00",
-   "image": "",
-   "source": "The Times of India: Top Stories",
-   "section": "asia-pacific",
-   "summary": ""
-  },
-  {
-   "title": "Millions of Americans celebrate beginning of 60th anniversary of Kwanzaa",
-   "link": "https://www.theguardian.com/us-news/2026/dec/26/kwanzaa-60th-anniversary-celebration",
-   "published": "2026-12-26T23:44:34+00:00",
-   "image": "https://i.guim.co.uk/img/media/dfe97c971e8e8b12f21ca5193771f1f2f98c1f0f/379_0_2997_2398/master/2997.jpg?width=140&quality=85&auto=format&fit=max&s=d7d5e9e9d3106ca3e023bbbdbc0f729a",
-   "source": "The Guardian: World",
-   "section": "americas",
-   "summary": "Although it is often a private celebration, more Americans are publicly honoring the Pan African festive holiday Millions of people across the US were gathering on Saturday to celebrate the beginning of Kwanzaa, marking the 60th anniversary of the Pan-African festive holiday. \u2026"
   }
  ]
 }
