@@ -2,6 +2,26 @@
  "_note": "Our own stories. wire.py reads this list. A story appears on the site ONLY if signed_off_by is filled in and its embargo time (UTC, or null) has passed. kind: story | release. sponsored: true puts a SPONSORED label on every card and in the RSS title. lead: true makes it the homepage lead. Every image needs photo_credit, and its license is recorded in data/image-credits.json.",
  "articles": [
   {
+   "url": "us-isolated-un-security-council-cuba-strike-waltz-guterres-colombia-december-29-2026.html",
+   "kind": "story",
+   "section": "americas",
+   "tag": "Americas",
+   "lead": false,
+   "title": "U.S. Stands Nearly Alone at the U.N. as Britain and France Refuse to Back the Cuba Strike",
+   "dek": "“He was damn right,” America’s ambassador says of Trump. Of the big powers, none agreed, and only Colombia spoke up in support. Who made the better case?",
+   "image": "img/us-alone-un-wnp-photo-web.jpg",
+   "image_alt": "Mike Waltz, the U.S. ambassador to the United Nations, in a navy suit and blue tie in front of an American flag",
+   "photo_credit": "Photo: U.S. Mission to the United Nations, public domain, via Wikimedia Commons (official portrait, September 2025; file photo)",
+   "social_image": "img/us-alone-un-wnp-photo-card.jpg",
+   "date": "2026-12-29",
+   "published": "2026-12-29T19:47:00+00:00",
+   "byline": "By the World Desk, World Newswire Press",
+   "byline_short": "World Desk",
+   "signed_off_by": "Terry Bryant (Breaking News Desk standing sign-off)",
+   "embargo": null,
+   "sponsored": false
+  },
+  {
    "url": "uk-burnham-cannot-support-us-strike-cuba-un-security-council-emergency-meeting-december-29-2026.html",
    "kind": "story",
    "section": "europe",
