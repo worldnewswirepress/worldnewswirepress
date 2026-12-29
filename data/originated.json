@@ -2,6 +2,26 @@
  "_note": "Our own stories. wire.py reads this list. A story appears on the site ONLY if signed_off_by is filled in and its embargo time (UTC, or null) has passed. kind: story | release. sponsored: true puts a SPONSORED label on every card and in the RSS title. lead: true makes it the homepage lead. Every image needs photo_credit, and its license is recorded in data/image-credits.json.",
  "articles": [
   {
+   "url": "putin-apologizes-finland-stubb-kh-101-cruise-missile-technical-malfunction-december-28-2026.html",
+   "kind": "story",
+   "section": "europe",
+   "tag": "Europe",
+   "lead": false,
+   "title": "Putin Admits the Missile Finland Shot Down Was Russia’s, and Finland’s President Says He Apologized",
+   "dek": "Moscow blames a technical malfunction. Stubb calls the apology “quite rare” and still wants a full explanation. Do you believe it was an accident?",
+   "image": "img/putin-finland-apology-wnp-photo-web.jpg",
+   "image_alt": "Russian President Vladimir Putin, in a black suit and dark red tie, sits at a white table in the Kremlin",
+   "photo_credit": "Photo: Kremlin.ru, CC BY 4.0, via Wikimedia Commons (Vladimir Putin at the Kremlin, December 2, 2025; file photo)",
+   "social_image": "img/putin-finland-apology-wnp-photo-card.jpg",
+   "date": "2026-12-29",
+   "published": "2026-12-29T03:50:00+00:00",
+   "byline": "By the World Desk, World Newswire Press",
+   "byline_short": "World Desk",
+   "signed_off_by": "Terry Bryant (Breaking News Desk standing sign-off)",
+   "embargo": null,
+   "sponsored": false
+  },
+  {
    "url": "noreaster-bomb-cyclone-falling-trees-kill-four-680000-without-power-december-28-2026.html",
    "kind": "story",
    "section": "americas",
