@@ -6,8 +6,20 @@
 <atom:link href="https://worldnewswirepress.com/feed.xml" rel="self" type="application/rss+xml"/>
 <description>Giving the world a voice. World news from every region.</description>
 <language>en</language>
-<lastBuildDate>Tue, 29 Dec 2026 03:44:03 +0000</lastBuildDate>
+<lastBuildDate>Tue, 29 Dec 2026 03:52:32 +0000</lastBuildDate>
 <image><url>https://worldnewswirepress.com/img/logo-512.png</url><title>World Newswire Press</title><link>https://worldnewswirepress.com/</link></image>
+<item>
+<title>Putin Admits the Missile Finland Shot Down Was Russia’s, and Finland’s President Says He Apologized</title>
+<link>https://worldnewswirepress.com/putin-apologizes-finland-stubb-kh-101-cruise-missile-technical-malfunction-december-28-2026.html</link>
+<guid isPermaLink="true">https://worldnewswirepress.com/putin-apologizes-finland-stubb-kh-101-cruise-missile-technical-malfunction-december-28-2026.html</guid>
+<pubDate>Tue, 29 Dec 2026 03:50:00 +0000</pubDate>
+<dc:creator>By the World Desk, World Newswire Press</dc:creator>
+<category>Europe</category>
+<description>Moscow blames a technical malfunction. Stubb calls the apology “quite rare” and still wants a full explanation. Do you believe it was an accident?</description>
+<media:content url="https://worldnewswirepress.com/img/putin-finland-apology-wnp-photo-web.jpg" medium="image" type="image/jpeg">
+<media:credit>Photo: Kremlin.ru, CC BY 4.0, via Wikimedia Commons (Vladimir Putin at the Kremlin, December 2, 2025; file photo)</media:credit>
+</media:content>
+</item>
 <item>
 <title>Falling Trees Kill Four as a Bomb Cyclone Batters the East Coast and 680,000 Lose Power</title>
 <link>https://worldnewswirepress.com/noreaster-bomb-cyclone-falling-trees-kill-four-680000-without-power-december-28-2026.html</link>
@@ -354,18 +366,6 @@
 <description>It bans sales of Nvidia’s advanced Blackwell chips to China and requires exported chips to carry a way to prove where they are. Not one House member voted no. Will Trump sign it?</description>
 <media:content url="https://worldnewswirepress.com/img/wnp-congress-ai-chip-bill-photo-web.jpg" medium="image" type="image/jpeg">
 <media:credit>Photo: Coolcaesar, CC BY-SA 4.0, via Wikimedia Commons (Nvidia headquarters, Santa Clara; file photo)</media:credit>
-</media:content>
-</item>
-<item>
-<title>Seattle Gets Most of a Year’s Snow in One Day, Shutting All Three Sea-Tac Runways and Cutting Power to More Than 500,000</title>
-<link>https://worldnewswirepress.com/seattle-snow-storm-sea-tac-runways-closed-power-outages-christmas-travel.html</link>
-<guid isPermaLink="true">https://worldnewswirepress.com/seattle-snow-storm-sea-tac-runways-closed-power-outages-christmas-travel.html</guid>
-<pubDate>Mon, 21 Dec 2026 19:51:00 +0000</pubDate>
-<dc:creator>By the World Desk, World Newswire Press</dc:creator>
-<category>Americas</category>
-<description>More than 500 flights were canceled and passengers sat stuck on the tarmac for hours, four days before Christmas. Now the storm is heading east. Are your holiday plans in its path?</description>
-<media:content url="https://worldnewswirepress.com/img/wnp-seattle-snow-storm-photo-web.jpg" medium="image" type="image/jpeg">
-<media:credit>Photo: Seattle City Council, CC BY 2.0, via Wikimedia Commons (Space Needle, February 2021 snowstorm; file photo)</media:credit>
 </media:content>
 </item>
 </channel>
