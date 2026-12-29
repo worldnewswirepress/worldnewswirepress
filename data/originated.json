@@ -2,6 +2,26 @@
  "_note": "Our own stories. wire.py reads this list. A story appears on the site ONLY if signed_off_by is filled in and its embargo time (UTC, or null) has passed. kind: story | release. sponsored: true puts a SPONSORED label on every card and in the RSS title. lead: true makes it the homepage lead. Every image needs photo_credit, and its license is recorded in data/image-credits.json.",
  "articles": [
   {
+   "url": "judge-oetken-truth-social-truth-api-paid-early-access-trump-posts-likely-unconstitutional-december-29-2026.html",
+   "kind": "story",
+   "section": "americas",
+   "tag": "Americas",
+   "lead": false,
+   "title": "Wall Street Pays Up to $100,000 a Month to See Trump’s Posts First. A Judge Says That Likely Breaks the Constitution",
+   "dek": "The head start is measured in milliseconds, but traders can make money on it. The service is still running for now. Should anyone get presidential news early?",
+   "image": "img/truth-social-ruling-wnp-photo-web.jpg",
+   "image_alt": "President Donald Trump at a lectern with the presidential seal, holding up a signed document in an open folder",
+   "photo_credit": "Photo: Daniel Torok, The White House, public domain, via Wikimedia Commons (December 4, 2026; file photo)",
+   "social_image": "img/truth-social-ruling-wnp-photo-card.jpg",
+   "date": "2026-12-29",
+   "published": "2026-12-29T23:51:00+00:00",
+   "byline": "By the World Desk, World Newswire Press",
+   "byline_short": "World Desk",
+   "signed_off_by": "Terry Bryant (Breaking News Desk standing sign-off)",
+   "embargo": null,
+   "sponsored": false
+  },
+  {
    "url": "us-isolated-un-security-council-cuba-strike-waltz-guterres-colombia-december-29-2026.html",
    "kind": "story",
    "section": "americas",
