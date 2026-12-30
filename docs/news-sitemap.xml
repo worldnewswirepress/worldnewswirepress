@@ -2,6 +2,22 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://worldnewswirepress.com/rose-parade-2027-postponed-january-2-storm-pasadena-first-weather-postponement-december-30-2026.html</loc>
+    <news:news>
+      <news:publication><news:name>World Newswire Press</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-30T23:51:00+00:00</news:publication_date>
+      <news:title>For the First Time Ever, Weather Pushes Back the Rose Parade: It Moves to Saturday as a Powerful Storm Nears Pasadena</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://worldnewswirepress.com/snap-snapchat-350-million-settlement-39-attorneys-general-teen-safety-90-minute-limit-december-30-2026.html</loc>
+    <news:news>
+      <news:publication><news:name>World Newswire Press</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-30T23:51:00+00:00</news:publication_date>
+      <news:title>Snapchat’s Owner Will Pay at Least $350 Million Over Teen Safety, and Kids Will Get a 90-Minute Daily Limit</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://worldnewswirepress.com/california-storm-flooding-san-anselmo-yosemite-closed-los-angeles-rose-parade-december-30-2026.html</loc>
     <news:news>
       <news:publication><news:name>World Newswire Press</news:name><news:language>en</news:language></news:publication>
@@ -55,14 +71,6 @@
       <news:publication><news:name>World Newswire Press</news:name><news:language>en</news:language></news:publication>
       <news:publication_date>2026-12-29T03:50:00+00:00</news:publication_date>
       <news:title>Putin Admits the Missile Finland Shot Down Was Russia’s, and Finland’s President Says He Apologized</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://worldnewswirepress.com/noreaster-bomb-cyclone-falling-trees-kill-four-680000-without-power-december-28-2026.html</loc>
-    <news:news>
-      <news:publication><news:name>World Newswire Press</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-28T23:51:00+00:00</news:publication_date>
-      <news:title>Falling Trees Kill Four as a Bomb Cyclone Batters the East Coast and 680,000 Lose Power</news:title>
     </news:news>
   </url>
 </urlset>
