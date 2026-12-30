@@ -2,6 +2,33 @@
  "_note": "Last good wire items, so a run where every feed fails does not blank the site. Rewritten by wire.py every run.",
  "items": [
   {
+   "title": "Trump's Cuba strikes raise stakes for Rubio in 2028",
+   "link": "https://www.cnbc.com/2026/12/30/trump-cuba-rubio-vance-2028-republican-megadonors.html",
+   "published": "2026-12-30T13:48:53+00:00",
+   "image": "",
+   "source": "CNBC: World Markets",
+   "section": "business",
+   "summary": "JD Vance's 2028 presidential election polling lead has narrowed amid the Iran war, GOP midterm losses and divisions within Donald Trump's MAGA movement."
+  },
+  {
+   "title": "Treasury yields edge higher ahead of Fed minutes, as traders weigh a January hike",
+   "link": "https://www.cnbc.com/2026/12/30/us-treasurys-bonds-yields.html",
+   "published": "2026-12-30T13:48:35+00:00",
+   "image": "",
+   "source": "CNBC: World Markets",
+   "section": "business",
+   "summary": "Treasury yields moved higher Wednesday as investors awaited minutes from the Federal Reserve's December meeting."
+  },
+  {
+   "title": "A real threat? What the images of alleged Cuban drones shared by Trump can tell us",
+   "link": "https://www.france24.com/en/americas/20261230-threat-bluff-images-alleged-cuban-drones-trump",
+   "published": "2026-12-30T13:43:06+00:00",
+   "image": "https://s.france24.com/media/display/17a714ba-03b2-11f2-9edb-59ec80bf33d0/w:1024/p:16x9/couv-3.png",
+   "source": "France 24: World",
+   "section": "americas",
+   "summary": "To justify the December 28 strikes on Cuba, US President Donald Trump posted a series of photos of what he said were Cuban drones, without sharing any context. While US Secretary of State Marco Rubio called Cuba\u2019s drone program a \u201crisk to national security\u201d, analysis of the images identifies only rudimentary aircraft."
+  },
+  {
    "title": "Germany joins growing international criticism of US attack on Cuba, warns against dividing world into \u2018spheres of influence\u2019 \u2013 live updates",
    "link": "https://www.theguardian.com/world/live/2026/dec/30/cuba-strikes-us-donald-trump-marco-rubio-latest-news-updates",
    "published": "2026-12-30T13:38:32+00:00",
@@ -20,13 +47,31 @@
    "summary": "Gadi Eisenkot may have ousted Benjamin Netanyahu from office, but he has yet to physically replace his predecessor at the official prime minister\u2019s residence, according to Israeli media. \u2026"
   },
   {
-   "title": "Tennessee man moved $21k from joint accounts; court upholds equal divorce split",
+   "title": "China embraces the skiing boom",
+   "link": "https://www.france24.com/en/china-embraces-the-skiing-boom",
+   "published": "2026-12-30T13:37:22+00:00",
+   "image": "https://s.france24.com/media/display/d18ad38c-0455-11f2-b36c-c96e65c7c051/w:1024/p:16x9/EN-20261230-140859-141114-CS.jpg",
+   "source": "France 24: World",
+   "section": "europe",
+   "summary": "Skiing is rapidly gaining popularity in China, with the government actively promoting the sport as part of an effort to encourage more citizens to take to the slopes and boost the country's performance in international competitions. France 24\u2019s Solange Mougin and colleagues at France T\u00e9l\u00e9visions report."
+  },
+  {
+   "title": "Tennessee Man Who Withdrew $21,000 During Divorce Loses Alimony Bid as Court Upholds Equal Property Split",
    "link": "https://timesofindia.indiatimes.com/world/us/a-tennessee-man-moved-21000-from-joint-accounts-when-his-wife-said-she-wanted-a-divorce-after-nearly-20-years-of-marriage-judges-have-now-upheld-an-equal-split-of-their-marital-property-and-the-denial-of-alimony/articleshow/137170904.cms",
    "published": "2026-12-30T13:36:00+00:00",
-   "image": "",
-   "source": "The Times of India: Top Stories",
+   "image": "https://timesofindia.indiatimes.com/photo/137170904.cms",
+   "source": "The Times of India: World",
    "section": "asia-pacific",
-   "summary": "After Cieanna and Michael Sisk divorced following a 20-year marriage, they disputed property and support. Before filing, Michael moved $21,000 from joint accounts, and the courts treated the funds as marital property. The trial court split assets equally, awarded Cieanna the home, and denied alimony. \u2026"
+   "summary": ""
+  },
+  {
+   "title": "Meet 16-Year-Old Manhattan Student Who Earned Full Wharton Scholarship After 12 AP Courses",
+   "link": "https://timesofindia.indiatimes.com/world/us/meet-prince-adjovi-the-16-year-old-manhattan-student-who-completed-12-advanced-placement-courses-and-earned-a-full-scholarship-to-wharton-becoming-the-first-in-his-family-set-to-attend-college/articleshow/137171144.cms",
+   "published": "2026-12-30T13:35:00+00:00",
+   "image": "https://timesofindia.indiatimes.com/photo/137171144.cms",
+   "source": "The Times of India: World",
+   "section": "asia-pacific",
+   "summary": ""
   },
   {
    "title": "Santos goalkeeper Diogenes, 25, confirmed dead after Brazil boat tragedy",
@@ -45,6 +90,24 @@
    "source": "CNBC: World Markets",
    "section": "business",
    "summary": "Oracle could buy the chips and lease them to OpenAI, The Information reported. The custom processors could reduce OpenAI\u2019s reliance on Nvidia for inference."
+  },
+  {
+   "title": "A coyote pup was found in Arizona covered from head to tail in thousands of cactus spines; rescuers spent more than two hours pulling them out, and six months later, it has run back into the wild",
+   "link": "https://timesofindia.indiatimes.com/world/us/a-coyote-pup-was-found-in-arizona-covered-from-head-to-tail-in-thousands-of-cactus-spines-rescuers-spent-more-than-two-hours-pulling-them-out-and-six-months-later-it-has-run-back-into-the-wild/articleshow/137138827.cms",
+   "published": "2026-12-30T13:33:00+00:00",
+   "image": "https://timesofindia.indiatimes.com/photo/137138827.cms",
+   "source": "The Times of India: World",
+   "section": "asia-pacific",
+   "summary": ""
+  },
+  {
+   "title": "Massachusetts volunteers began restoring habitats at Allens Pond in 2020",
+   "link": "https://timesofindia.indiatimes.com/science/wildlife/massachusetts-volunteers-began-restoring-habitats-at-allens-pond-in-2020-six-years-later-researchers-counted-a-record-310-nesting-attempts-and-found-four-saltmarsh-bird-species-breeding-in-restored-areas/articleshow/137118638.cms",
+   "published": "2026-12-30T13:32:28+00:00",
+   "image": "https://timesofindia.indiatimes.com/photo/137118638.cms",
+   "source": "The Times of India: World",
+   "section": "asia-pacific",
+   "summary": ""
   },
   {
    "title": "US strikes on Cuba draw African criticism",
@@ -146,15 +209,6 @@
    "summary": "Footage captures the moment a train slams into an SUV stuck on a railway track in New York."
   },
   {
-   "title": "Trump's Cuba strikes raise stakes for Rubio in 2028",
-   "link": "https://www.cnbc.com/2026/12/30/trump-cuba-rubio-vance-2028-republican-megadonors.html",
-   "published": "2026-12-30T13:12:43+00:00",
-   "image": "",
-   "source": "CNBC: World Markets",
-   "section": "business",
-   "summary": "JD Vance's 2028 presidential election polling lead has narrowed amid the Iran war, GOP midterm losses and divisions within Donald Trump's MAGA movement."
-  },
-  {
    "title": "Less power, less complexity, less latency: Lambda sings praise for CPO switching",
    "link": "https://www.theregister.com/networks/2026/12/30/less-power-less-complexity-less-latency-lambda-sings-praise-for-cpo-switching/5318365",
    "published": "2026-12-30T13:11:00+00:00",
@@ -209,7 +263,7 @@
    "summary": "Leo urges Washington and Havana to peacefully resolve confrontation in first public response to strike on naval shipyard US attack on Cuba \u2013 latest updates Pope Leo has expressed concern at the welfare of Cuban people in the aftermath of the US attack on the island and called for urgent diplomacy between the two\u2026"
   },
   {
-   "title": "A Ukrainian's double life as a stage director and air defence volunteer",
+   "title": "Watch: Combining life on Kyiv's front line and backstage at the ballet",
    "link": "https://www.bbc.co.uk/news/videos/cr7443w7kyp7o?at_medium=RSS&at_campaign=rss",
    "published": "2026-12-30T13:02:34+00:00",
    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5891/live/c11e3650-03c5-11f2-b462-6bbda1ac84cb.jpg",
@@ -305,7 +359,7 @@
    "image": "",
    "source": "DW: Top Stories",
    "section": "asia-pacific",
-   "summary": "India and Pakistan have not played a bilateral cricket series in over a decade. Diplomats barely speak, but Pakistani music continues to find audiences across borders, thanks to streaming platforms."
+   "summary": "India and Pakistan have not played a bilateral cricket series in over a decade, and diplomats barely speak. But Pakistani music continues to find audiences across borders, thanks to streaming platforms."
   },
   {
    "title": "German police suspect Leverkusen explosion that killed eight was deliberate",
@@ -1332,15 +1386,6 @@
    "source": "The Times of India: World",
    "section": "asia-pacific",
    "summary": ""
-  },
-  {
-   "title": "Treasury yields edge higher ahead of Fed minutes, as traders weigh a January hike",
-   "link": "https://www.cnbc.com/2026/12/30/us-treasurys-bonds-yields.html",
-   "published": "2026-12-30T10:15:02+00:00",
-   "image": "",
-   "source": "CNBC: World Markets",
-   "section": "business",
-   "summary": "Treasury yields moved higher Wednesday as investors awaited minutes from the Federal Reserve's December meeting."
   },
   {
    "title": "Niger expels Mahamid Arabs as thousands flee ahead of December 31 deadline",
@@ -4776,7 +4821,7 @@
    "link": "https://www.france24.com/en/tv-shows/eye-on-africa/20261229-trump-plans-to-ban-money-transfers-from-the-us-to-somalia",
    "published": "2026-12-29T21:44:47+00:00",
    "image": "https://s.france24.com/media/display/d9263418-042a-11f2-aa30-dda51d11c6f2/w:1024/p:16x9/capture-8344688d.jpg",
-   "source": "France 24: World",
+   "source": "France 24: Africa",
    "section": "africa",
    "summary": "Somalia urges the Trump administration to roll back plans to stop Somalis living in the United States from sending money back home to support their families. Next, the families of the victims of a stampede at the Yaound\u00e9 Military Stadium on December 26, which left at least 21 people dead and 30 injured before a\u2026"
   },
@@ -20898,33 +20943,6 @@
    "source": "The Times of India: Top Stories",
    "section": "asia-pacific",
    "summary": "India is weighing changes to its aviation policy to make it easier for airlines to launch and grow. Options include shorter pilot notice periods, airport slot reservations, and revised rules for international routes. \u2026"
-  },
-  {
-   "title": "Beyond passport: How digital borders are changing travel for Indians",
-   "link": "https://timesofindia.indiatimes.com/business/india-business/digital-borders-explained-how-biometric-checks-are-changing-international-travel-for-indians/articleshow/137081909.cms",
-   "published": "2026-12-27T13:53:50+00:00",
-   "image": "",
-   "source": "The Times of India: Top Stories",
-   "section": "asia-pacific",
-   "summary": "Biometrics, electronic travel authorisations and automated immigration systems are transforming international travel. For Indian travellers and businesses, the changes promise greater efficiency but also bring new compliance expectations."
-  },
-  {
-   "title": "Germany news: Police probe homophobic attack at Berlin bar",
-   "link": "https://www.dw.com/en/germany-news-police-probe-homophobic-attack-at-berlin-bar/live-80300799?maca=en-rss-en-top-1022-rdf",
-   "published": "2026-12-27T13:53:00+00:00",
-   "image": "",
-   "source": "DW: Top Stories",
-   "section": "europe",
-   "summary": "After a street attack this week, Berlin police are investigating a second homophobic hate crime. Meanwhile, police probing a blast at a property in North Rhine-Westphalia have found homemade explosives."
-  },
-  {
-   "title": "IndiGo crew gets Christmas gifts from passenger, but captain has a surprise waiting",
-   "link": "https://timesofindia.indiatimes.com/city/delhi/indigo-crew-gets-surprise-christmas-gifts-from-passenger-at-30000-feet-but-captain-has-a-heartwarming-surprise-waiting-for-him-after-landing-complete-with-handwritten-notes-and-handmade-flowers/articleshow/137083113.cms",
-   "published": "2026-12-27T13:51:49+00:00",
-   "image": "",
-   "source": "The Times of India: Top Stories",
-   "section": "asia-pacific",
-   "summary": "Ravneet Pahwa surprised IndiGo crew members with Christmas gifts during a flight, thanking holiday workers. A cabin attendant later told him the captain requested a photograph after the flight landed. Pilots gave Pahwa a handwritten note while cabin staff presented flowers made from tissue paper. \u2026"
   }
  ]
 }
