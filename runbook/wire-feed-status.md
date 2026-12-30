@@ -2,9 +2,9 @@
 
 Rewritten by wire.py on every run. Plain English: which feeds answered on the latest run, which were dropped and why, and which of our stories are being held.
 
-Latest run: 2026-12-30 22:06 UTC. Feeds answering: 38 of 40. Wire items on the site: 2410.
+Latest run: 2026-12-30 23:43 UTC. Feeds answering: 38 of 40. Wire items on the site: 2425.
 
-Story pages (trial, STORY_PAGES = True): 178 live in docs/s/ (167 written or updated this run, 66 removed because their headline left the wire).
+Story pages (trial, STORY_PAGES = True): 177 live in docs/s/ (137 written or updated this run, 50 removed because their headline left the wire).
 
 | Feed | Section | Result | Items | With photo |
 |---|---|---|---|---|
@@ -16,19 +16,19 @@ Story pages (trial, STORY_PAGES = True): 178 live in docs/s/ (167 written or upd
 | BBC News: Middle East | middle-east | ok | 30 | 30 |
 | BBC News: Asia | asia-pacific | ok | 17 | 17 |
 | BBC News: Business | business | ok | 49 | 49 |
-| BBC News: Entertainment & Arts | entertainment | ok | 26 | 26 |
+| BBC News: Entertainment & Arts | entertainment | ok | 28 | 28 |
 | Al Jazeera | world | ok | 25 | 0 |
 | The Guardian: World | world | ok | 45 | 45 |
 | The Guardian: Americas | americas | ok | 20 | 20 |
 | The Guardian: Africa | africa | ok | 20 | 20 |
 | The Guardian: Middle East | middle-east | ok | 20 | 20 |
 | The Guardian: Asia-Pacific | asia-pacific | ok | 20 | 20 |
-| NPR: World | world | ok | 10 | 6 |
+| NPR: World | world | ok | 10 | 5 |
 | DW: Top Stories | world | ok | 21 | 0 |
 | DW: Business | business | ok | 20 | 0 |
 | France 24: World | world | ok | 24 | 24 |
 | France 24: Africa | africa | ok | 30 | 29 |
-| France 24: Middle East | middle-east | dropped (HTTP 403) | 0 | 0 |
+| France 24: Middle East | middle-east | ok | 30 | 30 |
 | CBC News: World | world | dropped (TimeoutError) | 0 | 0 |
 | Euronews | europe | ok | 50 | 0 |
 | Africanews | africa | ok | 50 | 50 |
@@ -46,7 +46,7 @@ Story pages (trial, STORY_PAGES = True): 178 live in docs/s/ (167 written or upd
 | Vatican News | faith-culture | ok | 50 | 49 |
 | BBC News: Technology | tech | ok | 21 | 21 |
 | Ars Technica | tech | ok | 20 | 20 |
-| The Register | tech | ok | 50 | 50 |
+| The Register | tech | dropped (HTTP 403) | 0 | 0 |
 | TechCrunch | tech | ok | 20 | 0 |
 
 ## Held stories (not on any page, feed or sitemap)
