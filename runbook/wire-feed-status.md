@@ -2,9 +2,9 @@
 
 Rewritten by wire.py on every run. Plain English: which feeds answered on the latest run, which were dropped and why, and which of our stories are being held.
 
-Latest run: 2026-12-30 19:43 UTC. Feeds answering: 39 of 40. Wire items on the site: 2395.
+Latest run: 2026-12-30 19:51 UTC. Feeds answering: 35 of 40. Wire items on the site: 2399.
 
-Story pages (trial, STORY_PAGES = True): 179 live in docs/s/ (178 written or updated this run, 126 removed because their headline left the wire).
+Story pages (trial, STORY_PAGES = True): 179 live in docs/s/ (179 written or updated this run, 5 removed because their headline left the wire).
 
 | Feed | Section | Result | Items | With photo |
 |---|---|---|---|---|
@@ -26,9 +26,9 @@ Story pages (trial, STORY_PAGES = True): 179 live in docs/s/ (178 written or upd
 | NPR: World | world | ok | 10 | 6 |
 | DW: Top Stories | world | ok | 21 | 0 |
 | DW: Business | business | ok | 20 | 0 |
-| France 24: World | world | ok | 24 | 24 |
-| France 24: Africa | africa | ok | 30 | 29 |
-| France 24: Middle East | middle-east | ok | 30 | 30 |
+| France 24: World | world | dropped (HTTP 403) | 0 | 0 |
+| France 24: Africa | africa | dropped (HTTP 403) | 0 | 0 |
+| France 24: Middle East | middle-east | dropped (HTTP 403) | 0 | 0 |
 | CBC News: World | world | dropped (TimeoutError) | 0 | 0 |
 | Euronews | europe | ok | 50 | 0 |
 | Africanews | africa | ok | 50 | 50 |
@@ -46,7 +46,7 @@ Story pages (trial, STORY_PAGES = True): 179 live in docs/s/ (178 written or upd
 | Vatican News | faith-culture | ok | 50 | 49 |
 | BBC News: Technology | tech | ok | 21 | 21 |
 | Ars Technica | tech | ok | 20 | 20 |
-| The Register | tech | ok | 50 | 50 |
+| The Register | tech | dropped (no parseable items) | 0 | 0 |
 | TechCrunch | tech | ok | 20 | 0 |
 
 ## Held stories (not on any page, feed or sitemap)

@@ -2,6 +2,33 @@
  "_note": "Last good wire items, so a run where every feed fails does not blank the site. Rewritten by wire.py every run.",
  "items": [
   {
+   "title": "Global temperatures rise again as record-breaking El Ni\u00f1o wreaks havoc",
+   "link": "https://www.theguardian.com/environment/2026/dec/30/temperatures-rise-again-el-nino-wreaks-havoc-pacific",
+   "published": "2026-12-30T19:50:05+00:00",
+   "image": "https://i.guim.co.uk/img/media/920baa04f4ed1b51d2e060403ed85429e53a7a7f/252_0_7560_6048/master/7560.jpg?width=140&quality=85&auto=format&fit=max&s=34ed64d0d7c1e9945967a7b8850f562d",
+   "source": "The Guardian: Americas",
+   "section": "americas",
+   "summary": "Deadly floods, mudslides and costly droughts devastate countries on both sides of the Pacific Global temperatures have returned to more than 2C above preindustrial levels as the latest, record-breaking El Ni\u00f1o shows no sign of fading. \u2026"
+  },
+  {
+   "title": "Snap to pay up to US$500 million, overhaul platform to settle US teenage addiction claims",
+   "link": "https://www.scmp.com/news/world/united-states-canada/article/3379865/snap-pay-us500-million-overhaul-platform-settle-us-teenage-addiction-claims",
+   "published": "2026-12-30T19:48:21+00:00",
+   "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/31/f8939110-9307-4973-bd80-5d5a8dc5b8ab_f8e0a3a6.jpg?itok=iIxkmFK6&v=1798659758",
+   "source": "South China Morning Post: World",
+   "section": "americas",
+   "summary": "Snap will pay up to US$500 million and impose new restrictions on how teenagers use its social media platform, the company said on Wednesday, settling claims by most US states that it designed Snapchat to addict children and misled the public about its safety. \u2026"
+  },
+  {
+   "title": "Prediction market traders are split on rate outlook for 2027",
+   "link": "https://www.cnbc.com/2026/12/30/prediction-market-traders-are-split-on-rate-outlook-for-2027.html",
+   "published": "2026-12-30T19:47:49+00:00",
+   "image": "",
+   "source": "CNBC: World Markets",
+   "section": "business",
+   "summary": "Traders see similar odds that the bank raises rates by exactly 25, 50 or 75 basis points next year."
+  },
+  {
    "title": "Fed officials see more rate hikes ahead, with some open to bigger moves, minutes show",
    "link": "https://www.cnbc.com/2026/12/30/fed-officials-see-more-rate-hikes-ahead-with-some-open-to-bigger-moves-minutes-show.html",
    "published": "2026-12-30T19:43:41+00:00",
@@ -9,6 +36,15 @@
    "source": "CNBC: World Markets",
    "section": "business",
    "summary": "The Federal Reserve on Wednesday released minutes from its Dec. 8-9 meeting."
+  },
+  {
+   "title": "SP scales up its offer from 26 to 45 seats, Congress not amused",
+   "link": "https://timesofindia.indiatimes.com/city/lucknow/sp-scales-up-its-offer-from-26-to-45-seats-cong-not-amused/articleshow/137180801.cms",
+   "published": "2026-12-30T19:42:06+00:00",
+   "image": "",
+   "source": "The Times of India: Top Stories",
+   "section": "asia-pacific",
+   "summary": "List Has No Cong Candidate In 30 Dists"
   },
   {
    "title": "Athlete's diagnosis prompts study on 'heartbreaking' under-fuelling condition",
@@ -38,15 +74,6 @@
    "summary": "On Christmas Eve, the Houston Texans came back to beat the Philadelphia Eagles in a messy game that ended with a Marvin Harrison Jr. touchdown with less than a minute left to play. The rainy game was the first time that the Texans had beaten the Eagles in franchise history, but more remarkably it was"
   },
   {
-   "title": "ABC news quiz: Can you remember what happened when?",
-   "link": "https://www.abc.net.au/news/2026-12-31/more-or-less-abc-quiz-yearender/107519100",
-   "published": "2026-12-30T19:32:39+00:00",
-   "image": "https://live-production.wcms.abc-cdn.net.au/0a2ff040d08f5bd97af3b2396ea26e96?impolicy=wcms_crop_resize&cropH=394&cropW=700&xPos=0&yPos=227&width=862&height=485",
-   "source": "ABC News (Australia)",
-   "section": "asia-pacific",
-   "summary": "This bonus round quiz presents a series of headlines from the year. Your challenge is to put them in order."
-  },
-  {
    "title": "It's our five-round mega news quiz on the big moments of 2026",
    "link": "https://www.abc.net.au/news/2026-12-31/december-31-news-quiz/107501198",
    "published": "2026-12-30T19:32:39+00:00",
@@ -54,6 +81,15 @@
    "source": "ABC News (Australia)",
    "section": "asia-pacific",
    "summary": "Our quiz-apalooza will help you send off 2026 with a bang. May your score be as impressive as Taylor and Travis's guest list."
+  },
+  {
+   "title": "ABC news quiz: Can you remember what happened when?",
+   "link": "https://www.abc.net.au/news/2026-12-31/more-or-less-abc-quiz-yearender/107519100",
+   "published": "2026-12-30T19:32:39+00:00",
+   "image": "https://live-production.wcms.abc-cdn.net.au/0a2ff040d08f5bd97af3b2396ea26e96?impolicy=wcms_crop_resize&cropH=394&cropW=700&xPos=0&yPos=227&width=862&height=485",
+   "source": "ABC News (Australia)",
+   "section": "asia-pacific",
+   "summary": "This bonus round quiz presents a series of headlines from the year. Your challenge is to put them in order."
   },
   {
    "title": "End-of-year news quiz: 2026 in numbers",
@@ -477,6 +513,15 @@
    "source": "The Guardian: World",
    "section": "americas",
    "summary": "Location under federal protection after 1921 attack on Greenwood\u2019s Black Wall Street, one of worst racial violence outbreaks in US Donald Trump has designated the site of the 1921 Tulsa race massacre as a national monument, putting the location of one of the most horrific outbreaks of racial violence in the US under\u2026"
+  },
+  {
+   "title": "Google says the Gemini hack was material. It hasn\u2019t said why",
+   "link": "https://www.cnbc.com/2026/12/30/google-says-the-gemini-hack-was-material-it-hasnt-said-why.html",
+   "published": "2026-12-30T18:24:15+00:00",
+   "image": "",
+   "source": "CNBC: World Markets",
+   "section": "business",
+   "summary": "In disclosing a hack related to its Gemini models, Alphabet chose to go the SEC route."
   },
   {
    "title": "Religion in 2026: Theobros, the Religious Left and a Ballpark Full of Popes",
@@ -1109,15 +1154,6 @@
    "summary": "Havana's crude imports this year have cratered with the exception of some Russian supplies entering the island nation in March, according to the Kpler data."
   },
   {
-   "title": "Trump overturns Obama's openings to Iran and Cuba",
-   "link": "https://www.france24.com/en/trump-overturns-obama-s-openings-to-iran-and-cuba",
-   "published": "2026-12-30T16:35:02+00:00",
-   "image": "https://s.france24.com/media/display/ee864efe-046d-11f2-b16b-595a5dbdf734/w:1024/p:16x9/EN-20261230-170514-170953-CS.jpg",
-   "source": "France 24: World",
-   "section": "americas",
-   "summary": "The Trump administration has cited allegations of Tehran delivering drones to Havana as a justification for US strikes on Cuba. FRANCE 24\u2019s Leela Jacinto explains the rationals and links between the conflicts in the Middle East and the Caribbean \u2013 and how President Trump has overturned the Obama administration\u2019s\u2026"
-  },
-  {
    "title": "Most wickets in 2026: Arshdeep, Axar in top 10 as Lamichhane finishes at the top",
    "link": "https://timesofindia.indiatimes.com/sports/cricket/news/most-wickets-in-2026-arshdeep-singh-axar-patel-in-top-10-as-sandeep-lamichhane-finishes-as-the-leading-wicket-taker/articleshow/137176292.cms",
    "published": "2026-12-30T16:35:02+00:00",
@@ -1125,6 +1161,15 @@
    "source": "The Times of India: Top Stories",
    "section": "asia-pacific",
    "summary": "Arshdeep Singh led India\u2019s international wicket-takers in 2026, collecting 59 wickets in 44 matches across formats. Axar Patel placed eighth with 51 from 42 games, making them India\u2019s only bowlers past 50. Nepal\u2019s Sandeep Lamichhane topped the overall list with 63, while Arshdeep shared fourth with Brad Evans. \u2026"
+  },
+  {
+   "title": "Trump overturns Obama's openings to Iran and Cuba",
+   "link": "https://www.france24.com/en/trump-overturns-obama-s-openings-to-iran-and-cuba",
+   "published": "2026-12-30T16:35:02+00:00",
+   "image": "https://s.france24.com/media/display/ee864efe-046d-11f2-b16b-595a5dbdf734/w:1024/p:16x9/EN-20261230-170514-170953-CS.jpg",
+   "source": "France 24: World",
+   "section": "americas",
+   "summary": "The Trump administration has cited allegations of Tehran delivering drones to Havana as a justification for US strikes on Cuba. FRANCE 24\u2019s Leela Jacinto explains the rationals and links between the conflicts in the Middle East and the Caribbean \u2013 and how President Trump has overturned the Obama administration\u2019s\u2026"
   },
   {
    "title": "Comedian Chris Spencer Signs With SMAC Entertainment",
@@ -1305,15 +1350,6 @@
    "source": "The Guardian: World",
    "section": "europe",
    "summary": "Attacks came as US president said fresh call with Russian counterpart had left him with \u2018strong feeling\u2019 that Moscow wanted to end war Russia has launched a massive missile and drone attack on Ukraine, on the eve of the second of three short ceasefires marking the Christmas and new year holidays, which was due to\u2026"
-  },
-  {
-   "title": "Global temperatures rise again as record-breaking El Ni\u00f1o wreaks havoc",
-   "link": "https://www.theguardian.com/environment/2026/dec/30/temperatures-rise-again-el-nino-wreaks-havoc-pacific",
-   "published": "2026-12-30T16:02:15+00:00",
-   "image": "https://i.guim.co.uk/img/media/920baa04f4ed1b51d2e060403ed85429e53a7a7f/252_0_7560_6048/master/7560.jpg?width=140&quality=85&auto=format&fit=max&s=34ed64d0d7c1e9945967a7b8850f562d",
-   "source": "The Guardian: World",
-   "section": "asia-pacific",
-   "summary": "Deadly floods, mudslides and costly droughts devastate countries on both sides of the Pacific Global temperatures have returned to more than 2C above preindustrial levels as the latest, record-breaking El Ni\u00f1o shows no sign of fading. \u2026"
   },
   {
    "title": "Hezbollah supporters block Beirut roads as protests erupt over Lebanese government crackdown",
