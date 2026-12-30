@@ -2,6 +2,42 @@
  "_note": "Last good wire items, so a run where every feed fails does not blank the site. Rewritten by wire.py every run.",
  "items": [
   {
+   "title": "Trump says patience with 'Cuban dictatorship is not unlimited' as UN condemns American strikes",
+   "link": "https://www.cnbc.com/2026/12/30/us-cuba-attack-trump-un.html",
+   "published": "2026-12-30T03:52:15+00:00",
+   "image": "",
+   "source": "CNBC: World Markets",
+   "section": "business",
+   "summary": "\"We want to see a free Cuba, and I think it's going to happen. Hopefully, quickly. If it's not quickly, doesn't matter. It's going to happen,\" Trump said."
+  },
+  {
+   "title": "Cubans crave change but fear upheaval after U.S. strikes",
+   "link": "https://www.japantimes.co.jp/news/2026/12/30/world/politics/cubans-change-fear-us-strikes/",
+   "published": "2026-12-30T03:47:00+00:00",
+   "image": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/30/581758.jpg",
+   "source": "The Japan Times",
+   "section": "asia-pacific",
+   "summary": "The White House has sent mixed messages about why it bombed Cuba, and whether there will be more attacks."
+  },
+  {
+   "title": "Google says cutting-edge AI code stolen in Christmas hack",
+   "link": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss",
+   "published": "2026-12-30T03:43:45+00:00",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4778/live/9740ef40-03f6-11f2-b436-6f12950215c0.jpg",
+   "source": "BBC News: World",
+   "section": "world",
+   "summary": "The breach adds to a wave of cyber-attacks that have been linked to the rise of advanced new AI systems."
+  },
+  {
+   "title": "Rare rift at UN: UK, France refuse to back Cuba strikes as US defends bombing",
+   "link": "https://timesofindia.indiatimes.com/world/us/rare-rift-at-un-uk-france-refuse-to-back-uss-cuba-strikes-as-washington-defends-bombing/articleshow/137157294.cms",
+   "published": "2026-12-30T03:39:05+00:00",
+   "image": "",
+   "source": "The Times of India: Top Stories",
+   "section": "asia-pacific",
+   "summary": ""
+  },
+  {
    "title": "Heavy snow expected along Sea of Japan around New Year\u2019s Day",
    "link": "https://www.japantimes.co.jp/news/2026/12/30/japan/snow-forecast-japan-sea-new-year/",
    "published": "2026-12-30T03:37:00+00:00",
@@ -36,6 +72,15 @@
    "source": "Variety",
    "section": "entertainment",
    "summary": "If you\u2019ve ever wondered how Marvel\u2019s screenwriters keep track of every character, plot point and storyline within the 39-film franchise, you\u2019re not alone. During a recent episode of the \u201cHUGE Conversations\u201d podcast, host Cleo Abram asked Marvel Studios president Kevin Feige how he keeps every detail straight \u2014 \u201cIs\u2026"
+  },
+  {
+   "title": "Watch: Moment when US struck Cuba; Havana gym CCTV captures explosions hitting shipyard",
+   "link": "https://timesofindia.indiatimes.com/world/us/watch-moment-when-us-struck-cuba-havana-gym-cctv-captures-explosions-hitting-shipyard/articleshow/137157193.cms",
+   "published": "2026-12-30T03:33:58+00:00",
+   "image": "",
+   "source": "The Times of India: Top Stories",
+   "section": "asia-pacific",
+   "summary": "Havana gym CCTV captured flashes and explosions near a shipyard shortly before 3 a.m. Monday, with footage spreading online after reports of U.S. strikes on Cuba. President Donald Trump defended the operation, alleging Cuba was developing weapons that threatened the United States. \u2026"
   },
   {
    "title": "'Rig and die': Nigeria's controversial campaign against voter fraud",
@@ -101,15 +146,6 @@
    "summary": "The journal says it pulled stories by Kailum Graves due to \"troubling\" claims they were AI-generated."
   },
   {
-   "title": "Google says cutting-edge AI code stolen in Christmas hack",
-   "link": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss",
-   "published": "2026-12-30T03:24:29+00:00",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4778/live/9740ef40-03f6-11f2-b436-6f12950215c0.jpg",
-   "source": "BBC News: World",
-   "section": "world",
-   "summary": "The breach adds to a wave of cyber-attacks that have been linked to the rise of advanced new AI systems."
-  },
-  {
    "title": "From Tung Chee-hwa to Zhu Rongji: a year of losses for Hong Kong, mainland China",
    "link": "https://www.scmp.com/news/china/article/3378467/tung-chee-hwa-zhu-rongji-year-losses-hong-kong-mainland-china",
    "published": "2026-12-30T03:20:08+00:00",
@@ -164,15 +200,6 @@
    "summary": "The Reserve Bank of India has shifted most dollar purchases by state-owned oil refiners to the open market, after previously meeting their needs through a special facility at two public-sector lenders. Since the change began in October, refiners have sourced more than half\u2014and reportedly as much as 70%\u2014from markets. \u2026"
   },
   {
-   "title": "Trump says patience with 'Cuban dictatorship is not unlimited' as UN condemns American strikes",
-   "link": "https://www.cnbc.com/2026/12/30/us-cuba-attack-trump-un.html",
-   "published": "2026-12-30T03:07:50+00:00",
-   "image": "",
-   "source": "CNBC: World Markets",
-   "section": "business",
-   "summary": "\"We want to see a free Cuba, and I think it's going to happen. Hopefully, quickly. If it's not quickly, doesn't matter. It's going to happen,\" Trump said."
-  },
-  {
    "title": "Bomb Cyclone Forecast To Dump More Than Half A Year\u2019s Worth Of Rain On L.A. In Just A Few Days",
    "link": "https://deadline.com/2026/12/los-angeles-bomb-cyclone-rain-1237259916/",
    "published": "2026-12-30T03:04:56+00:00",
@@ -216,6 +243,15 @@
    "source": "South China Morning Post: World",
    "section": "asia-pacific",
    "summary": "Hanwha Aerospace, one of South Korea\u2019s biggest defence manufacturers, has begun shipping its first domestically developed anti-tank missile designed to arm the country\u2019s light attack helicopters, bringing a home-grown precision-strike weapon closer to deployment and reducing reliance on foreign technology. \u2026"
+  },
+  {
+   "title": "Hyderabad man reports credit card fraud within 7 minutes, gets Rs 35,000 relief",
+   "link": "https://timesofindia.indiatimes.com/city/hyderabad/a-hyderabad-man-reported-a-suspicious-credit-card-transaction-within-seven-minutes-but-the-bank-still-demanded-rs-2-33-lakh-from-him-consumer-commission-orders-it-to-waive-dues-and-pay-rs-35000/articleshow/137156202.cms",
+   "published": "2026-12-30T02:40:34+00:00",
+   "image": "",
+   "source": "The Times of India: Top Stories",
+   "section": "asia-pacific",
+   "summary": "A Hyderabad consumer commission ordered a bank to waive disputed credit card dues for him. He reported the Rs 2.91 lakh transaction within seven minutes of receiving the bank's alerts. The commission said OTP delivery alone could not prove customer consent for the disputed transaction. \u2026"
   },
   {
    "title": "Fifth body found at scene of Sunday\u2019s fire in Hokkaido town",
@@ -389,7 +425,7 @@
    "summary": "The US air strikes on Cuba may not affect China directly but they do have implications for Beijing in defence, economic security and diplomacy, according to observers. The attack on a military facility and naval shipyard in Havana\u2019s port on Monday was the third major American intervention this year. \u2026"
   },
   {
-   "title": "Family rescued after kayaks capsize off Yorke Peninsula",
+   "title": "Family of capsized kayakers rescued after drifting from shore",
    "link": "https://www.abc.net.au/news/2026-12-30/family-rescued-after-kayaks-capsize-on-rough-waters/107544840",
    "published": "2026-12-30T01:59:46+00:00",
    "image": "https://live-production.wcms.abc-cdn.net.au/67b4b39d056668283a309f4bca677986?impolicy=wcms_crop_resize&cropH=1152&cropW=2048&xPos=0&yPos=210&width=862&height=485",
@@ -1250,7 +1286,7 @@
    "image": "https://live-production.wcms.abc-cdn.net.au/6b25fbbf9c646840ad50816b82ba194f?impolicy=wcms_crop_resize&cropH=1688&cropW=3000&xPos=0&yPos=0&width=862&height=485",
    "source": "ABC News (Australia)",
    "section": "asia-pacific",
-   "summary": "Just a single over is bowled in the second session before rain pauses play, with Australia hanging on despite losing the big wickets of Steve Smith and Alex Carey. Follow live."
+   "summary": "New Zealand has taken quick wickets following the rain delay as Australia edges its lead close to 200 on day five of the Boxing Day Test. Follow live."
   },
   {
    "title": "US Congress talked tough on China but passed few bills",
@@ -4454,7 +4490,7 @@
    "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/29/caf3546a-fac3-4974-b244-4b7f250d4a28_258e8e25.jpg?itok=fNTF35UX&v=1798545690",
    "source": "South China Morning Post: World",
    "section": "americas",
-   "summary": "Hong Kong health authorities are investigating a data breach at Matilda International Hospital involving a system maintained by a third-party service provider as patients\u2019 personal details and information about their spouses may have been compromised. \u2026"
+   "summary": "Hong Kong health authorities are investigating a data breach at Matilda International Hospital involving a system maintained by a third-party service provider as patients\u2019 personal details, including identity card numbers of more than 1,100 people, may have been compromised. \u2026"
   },
   {
    "title": "Eating 12 grapes for good luck in 2027? Inside New Year\u2019s Eve rituals tied to Venezuelan culture",
@@ -19719,51 +19755,6 @@
    "source": "The Times of India: Top Stories",
    "section": "asia-pacific",
    "summary": "Coinbase said attackers exploited a deposit bug to steal corporate funds, without affecting customers or operations. Jeff Lunglhofer said the vulnerability was fixed, and Coinbase pursued the attackers while seeking recovery. Reports cited USDC and cbBTC withdrawals, but Coinbase withheld total losses. \u2026"
-  },
-  {
-   "title": "'No idea how they are funding that': ECB chief questions PSL's massive deals",
-   "link": "https://timesofindia.indiatimes.com/sports/cricket/news/no-idea-how-they-are-funding-that-ecb-chief-raises-questions-over-psls-massive-player-deals/articleshow/137074316.cms",
-   "published": "2026-12-27T03:51:33+00:00",
-   "image": "",
-   "source": "The Times of India: Top Stories",
-   "section": "asia-pacific",
-   "summary": "ECB chief Richard Gould has questioned the sustainability of the PSL\u2019s expensive overseas signings, citing the PCB\u2019s limited revenue compared to the IPL. He also defended England\u2019s strict NOC rules, which restrict multi-format players from joining the PSL during the domestic season while making an exception for the\u2026"
-  },
-  {
-   "title": "Newcombe says de Minaur can crack world's top four",
-   "link": "https://www.abc.net.au/news/2026-12-27/barty-trait-tennis-great-believes-can-help-de-minaur/107539112",
-   "published": "2026-12-27T03:50:03+00:00",
-   "image": "https://live-production.wcms.abc-cdn.net.au/776a7c214522fd45b2e1efec7561e2c5?impolicy=wcms_crop_resize&cropH=1867&cropW=3319&xPos=0&yPos=241&width=862&height=485",
-   "source": "ABC News (Australia)",
-   "section": "asia-pacific",
-   "summary": "Alex de Minaur has never reached a grand slam semi-final, but Australian tennis great John Newcombe thinks he can, and crack the world's top four."
-  },
-  {
-   "title": "Haryana man gets Rs 11,000 as seller stalls Maruti 800 ownership transfer",
-   "link": "https://timesofindia.indiatimes.com/city/gurgaon/a-haryana-man-bought-second-hand-maruti-800-and-got-its-registration-extended-sellers-repeated-absence-at-sdms-office-stalled-ownership-transfer-consumer-commission-directs-seller-to-complete-formalities-and-pay-rs-11000-for-mental-harassment/articleshow/137074388.cms",
-   "published": "2026-12-27T03:49:51+00:00",
-   "image": "",
-   "source": "The Times of India: Top Stories",
-   "section": "asia-pacific",
-   "summary": "Yamuna Nagar's consumer commission ordered a seller to complete ownership transfer of a Maruti 800. It directed him to bear fees and pay Rs 11,000 for harassment and litigation expenses. Buyer Khalsa Singh said Ravinder Partap Singh missed appointments for transfer at Jagdhari's SDM office. \u2026"
-  },
-  {
-   "title": "Hong Kong\u2019s Livi Bank suspends FPS transfers on app after detecting \u2018unusual activity\u2019",
-   "link": "https://www.scmp.com/news/hong-kong/society/article/3379431/hong-kongs-livi-bank-suspends-fps-transfers-app-after-detecting-unusual-activity",
-   "published": "2026-12-27T03:46:10+00:00",
-   "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/27/b0349136-d97f-4822-8b28-5185fda90b50_7679c323.jpg?itok=zL816ahQ&v=1798342081",
-   "source": "South China Morning Post: World",
-   "section": "asia-pacific",
-   "summary": "Faster Payment System (FPS) services remain suspended for customers of Hong Kong virtual lender Livi Bank after it flagged unusual activity on its app, without saying when they will resume. \u2026"
-  },
-  {
-   "title": "Protesters tear down posters of Shah Rukh Khan\u2019s latest film",
-   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/27/protesters-tear-down-posters-of-shah-rukh-khans-latest-film?traffic_source=rss",
-   "published": "2026-12-27T03:44:05+00:00",
-   "image": "",
-   "source": "Al Jazeera",
-   "section": "world",
-   "summary": "Protesters tore down posters for Bollywood star Shah Rukh Khan\u2019s latest film \u2018King\u2019 over a controversial fight scene."
   }
  ]
 }

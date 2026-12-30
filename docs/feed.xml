@@ -6,8 +6,20 @@
 <atom:link href="https://worldnewswirepress.com/feed.xml" rel="self" type="application/rss+xml"/>
 <description>Giving the world a voice. World news from every region.</description>
 <language>en</language>
-<lastBuildDate>Wed, 30 Dec 2026 03:43:26 +0000</lastBuildDate>
+<lastBuildDate>Wed, 30 Dec 2026 03:52:18 +0000</lastBuildDate>
 <image><url>https://worldnewswirepress.com/img/logo-512.png</url><title>World Newswire Press</title><link>https://worldnewswirepress.com/</link></image>
+<item>
+<title>Russian Missiles Hit Kyiv Hours Before a New Year Truce, Killing One Person Near the Capital</title>
+<link>https://worldnewswirepress.com/russia-ballistic-missiles-kyiv-boryspil-hours-before-new-year-ceasefire-december-30-2026.html</link>
+<guid isPermaLink="true">https://worldnewswirepress.com/russia-ballistic-missiles-kyiv-boryspil-hours-before-new-year-ceasefire-december-30-2026.html</guid>
+<pubDate>Wed, 30 Dec 2026 03:50:00 +0000</pubDate>
+<dc:creator>By the World Desk, World Newswire Press</dc:creator>
+<category>Europe</category>
+<description>Zelenskyy warned for days that it was coming. A U.S.-brokered pause is still due to start tonight. Will it hold?</description>
+<media:content url="https://worldnewswirepress.com/img/kyiv-new-year-wnp-photo-web.jpg" medium="image" type="image/jpeg">
+<media:credit>Photo: Government of Ukraine, CC BY 4.0, via Wikimedia Commons (Kyiv, September 7, 2025; file photo)</media:credit>
+</media:content>
+</item>
 <item>
 <title>Wall Street Pays Up to $100,000 a Month to See Trump’s Posts First. A Judge Says That Likely Breaks the Constitution</title>
 <link>https://worldnewswirepress.com/judge-oetken-truth-social-truth-api-paid-early-access-trump-posts-likely-unconstitutional-december-29-2026.html</link>
@@ -354,18 +366,6 @@
 <description>The biggest rocket ever flown went to orbit, and both of its giant stages came home to the same launch tower. Nobody had done that before. What should it carry first?</description>
 <media:content url="https://worldnewswirepress.com/img/wnp-starship-double-catch-photo-web.jpg" medium="image" type="image/jpeg">
 <media:credit>Photo: Steve Jurvetson, CC BY 2.0, via Wikimedia Commons (A Super Heavy booster on final approach to the Starbase tower on an earlier flight; file photo)</media:credit>
-</media:content>
-</item>
-<item>
-<title>Maradona’s Doctor Gets 10 Years as an Argentine Court Convicts Six of His Medical Team Over the Soccer Legend’s Death</title>
-<link>https://worldnewswirepress.com/maradona-medical-team-convicted-luque-10-years-cosachov-forlini-san-isidro-verdict.html</link>
-<guid isPermaLink="true">https://worldnewswirepress.com/maradona-medical-team-convicted-luque-10-years-cosachov-forlini-san-isidro-verdict.html</guid>
-<pubDate>Tue, 22 Dec 2026 19:51:00 +0000</pubDate>
-<dc:creator>By the World Desk, World Newswire Press</dc:creator>
-<category>Americas</category>
-<description>Judges in San Isidro were unanimous, six years after he died at a rented house following brain surgery. But nobody goes to prison yet. Is it justice?</description>
-<media:content url="https://worldnewswirepress.com/img/wnp-maradona-verdict-photo-web.jpg" medium="image" type="image/jpeg">
-<media:credit>Photo: J Dimas, CC BY 2.0, via Wikimedia Commons (A street mural of Diego Maradona in Argentina’s number 10 shirt (file photo))</media:credit>
 </media:content>
 </item>
 </channel>

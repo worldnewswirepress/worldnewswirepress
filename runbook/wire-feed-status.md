@@ -2,9 +2,9 @@
 
 Rewritten by wire.py on every run. Plain English: which feeds answered on the latest run, which were dropped and why, and which of our stories are being held.
 
-Latest run: 2026-12-30 03:43 UTC. Feeds answering: 39 of 40. Wire items on the site: 2196.
+Latest run: 2026-12-30 03:52 UTC. Feeds answering: 39 of 40. Wire items on the site: 2195.
 
-Story pages (trial, STORY_PAGES = True): 200 live in docs/s/ (166 written or updated this run, 73 removed because their headline left the wire).
+Story pages (trial, STORY_PAGES = True): 201 live in docs/s/ (201 written or updated this run, 4 removed because their headline left the wire).
 
 | Feed | Section | Result | Items | With photo |
 |---|---|---|---|---|
