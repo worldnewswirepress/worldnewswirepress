@@ -2,6 +2,14 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://worldnewswirepress.com/russia-ukraine-350-for-350-prisoner-swap-belarus-novaya-guta-new-year-truce-december-30-2026.html</loc>
+    <news:news>
+      <news:publication><news:name>World Newswire Press</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-30T13:55:00+00:00</news:publication_date>
+      <news:title>Russia and Ukraine Swap 350 Prisoners Each, Hours After a 55-Missile Barrage and Just Before a New Year Truce</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://worldnewswirepress.com/russia-ballistic-missiles-kyiv-boryspil-hours-before-new-year-ceasefire-december-30-2026.html</loc>
     <news:news>
       <news:publication><news:name>World Newswire Press</news:name><news:language>en</news:language></news:publication>
@@ -55,14 +63,6 @@
       <news:publication><news:name>World Newswire Press</news:name><news:language>en</news:language></news:publication>
       <news:publication_date>2026-12-28T19:51:00+00:00</news:publication_date>
       <news:title>U.S. Jets Bomb a Havana Shipyard, Cuba Cuts All Ties, and Trump Warns: ‘We’re Not Finished’</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://worldnewswirepress.com/sheikh-hasina-turned-back-petrapole-benapole-border-son-says-pointless-december-28-2026.html</loc>
-    <news:news>
-      <news:publication><news:name>World Newswire Press</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-28T13:49:00+00:00</news:publication_date>
-      <news:title>Sheikh Hasina Reached the Bangladesh Border and Was Turned Back. She Vows to Try Again, but Her Son Says It Would Be ‘Pointless’</news:title>
     </news:news>
   </url>
 </urlset>
