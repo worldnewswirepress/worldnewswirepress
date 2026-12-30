@@ -2,6 +2,14 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://worldnewswirepress.com/russia-ballistic-missiles-kyiv-boryspil-hours-before-new-year-ceasefire-december-30-2026.html</loc>
+    <news:news>
+      <news:publication><news:name>World Newswire Press</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-30T03:50:00+00:00</news:publication_date>
+      <news:title>Russian Missiles Hit Kyiv Hours Before a New Year Truce, Killing One Person Near the Capital</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://worldnewswirepress.com/judge-oetken-truth-social-truth-api-paid-early-access-trump-posts-likely-unconstitutional-december-29-2026.html</loc>
     <news:news>
       <news:publication><news:name>World Newswire Press</news:name><news:language>en</news:language></news:publication>
@@ -55,14 +63,6 @@
       <news:publication><news:name>World Newswire Press</news:name><news:language>en</news:language></news:publication>
       <news:publication_date>2026-12-28T13:49:00+00:00</news:publication_date>
       <news:title>Sheikh Hasina Reached the Bangladesh Border and Was Turned Back. She Vows to Try Again, but Her Son Says It Would Be ‘Pointless’</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://worldnewswirepress.com/sheikh-hasina-lands-kolkata-petrapole-border-bangladesh-army-jashore-december-28-2026.html</loc>
-    <news:news>
-      <news:publication><news:name>World Newswire Press</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-28T03:50:00+00:00</news:publication_date>
-      <news:title>Sheikh Hasina Lands in Kolkata and Heads for the Border, Her Party Says, as Bangladesh Sends In the Army</news:title>
     </news:news>
   </url>
 </urlset>
