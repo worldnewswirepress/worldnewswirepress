@@ -2,14 +2,14 @@
 
 Rewritten by wire.py on every run. Plain English: which feeds answered on the latest run, which were dropped and why, and which of our stories are being held.
 
-Latest run: 2026-12-30 19:51 UTC. Feeds answering: 35 of 40. Wire items on the site: 2399.
+Latest run: 2026-12-30 22:06 UTC. Feeds answering: 38 of 40. Wire items on the site: 2410.
 
-Story pages (trial, STORY_PAGES = True): 179 live in docs/s/ (179 written or updated this run, 5 removed because their headline left the wire).
+Story pages (trial, STORY_PAGES = True): 178 live in docs/s/ (167 written or updated this run, 66 removed because their headline left the wire).
 
 | Feed | Section | Result | Items | With photo |
 |---|---|---|---|---|
-| BBC News: World | world | ok | 29 | 29 |
-| BBC News: US & Canada | americas | ok | 25 | 25 |
+| BBC News: World | world | ok | 27 | 27 |
+| BBC News: US & Canada | americas | ok | 24 | 24 |
 | BBC News: Latin America | americas | ok | 19 | 19 |
 | BBC News: Europe | europe | ok | 22 | 22 |
 | BBC News: Africa | africa | ok | 31 | 31 |
@@ -26,8 +26,8 @@ Story pages (trial, STORY_PAGES = True): 179 live in docs/s/ (179 written or upd
 | NPR: World | world | ok | 10 | 6 |
 | DW: Top Stories | world | ok | 21 | 0 |
 | DW: Business | business | ok | 20 | 0 |
-| France 24: World | world | dropped (HTTP 403) | 0 | 0 |
-| France 24: Africa | africa | dropped (HTTP 403) | 0 | 0 |
+| France 24: World | world | ok | 24 | 24 |
+| France 24: Africa | africa | ok | 30 | 29 |
 | France 24: Middle East | middle-east | dropped (HTTP 403) | 0 | 0 |
 | CBC News: World | world | dropped (TimeoutError) | 0 | 0 |
 | Euronews | europe | ok | 50 | 0 |
@@ -46,7 +46,7 @@ Story pages (trial, STORY_PAGES = True): 179 live in docs/s/ (179 written or upd
 | Vatican News | faith-culture | ok | 50 | 49 |
 | BBC News: Technology | tech | ok | 21 | 21 |
 | Ars Technica | tech | ok | 20 | 20 |
-| The Register | tech | dropped (no parseable items) | 0 | 0 |
+| The Register | tech | ok | 50 | 50 |
 | TechCrunch | tech | ok | 20 | 0 |
 
 ## Held stories (not on any page, feed or sitemap)
