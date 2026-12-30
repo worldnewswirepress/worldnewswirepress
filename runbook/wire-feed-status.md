@@ -2,9 +2,9 @@
 
 Rewritten by wire.py on every run. Plain English: which feeds answered on the latest run, which were dropped and why, and which of our stories are being held.
 
-Latest run: 2026-12-30 00:40 UTC. Feeds answering: 39 of 40. Wire items on the site: 2158.
+Latest run: 2026-12-30 03:43 UTC. Feeds answering: 39 of 40. Wire items on the site: 2196.
 
-Story pages (trial, STORY_PAGES = True): 186 live in docs/s/ (144 written or updated this run, 24 removed because their headline left the wire).
+Story pages (trial, STORY_PAGES = True): 200 live in docs/s/ (166 written or updated this run, 73 removed because their headline left the wire).
 
 | Feed | Section | Result | Items | With photo |
 |---|---|---|---|---|
@@ -15,7 +15,7 @@ Story pages (trial, STORY_PAGES = True): 186 live in docs/s/ (144 written or upd
 | BBC News: Africa | africa | ok | 32 | 32 |
 | BBC News: Middle East | middle-east | ok | 29 | 29 |
 | BBC News: Asia | asia-pacific | ok | 17 | 17 |
-| BBC News: Business | business | ok | 50 | 50 |
+| BBC News: Business | business | ok | 49 | 49 |
 | BBC News: Entertainment & Arts | entertainment | ok | 19 | 19 |
 | Al Jazeera | world | ok | 25 | 0 |
 | The Guardian: World | world | ok | 45 | 45 |
