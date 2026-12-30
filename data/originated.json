@@ -2,6 +2,26 @@
  "_note": "Our own stories. wire.py reads this list. A story appears on the site ONLY if signed_off_by is filled in and its embargo time (UTC, or null) has passed. kind: story | release. sponsored: true puts a SPONSORED label on every card and in the RSS title. lead: true makes it the homepage lead. Every image needs photo_credit, and its license is recorded in data/image-credits.json.",
  "articles": [
   {
+   "url": "california-storm-flooding-san-anselmo-yosemite-closed-los-angeles-rose-parade-december-30-2026.html",
+   "kind": "story",
+   "section": "americas",
+   "tag": "Americas",
+   "lead": false,
+   "title": "‘Almost a Month’ of Rain in One Day: Monster Storm Floods Northern California, Shuts Yosemite and Heads for Los Angeles",
+   "dek": "Boats pulled people from flooded streets, and L.A. canceled its downtown New Year’s Eve party. The worst for Southern California may land on Rose Parade day. Are you ready?",
+   "image": "img/california-storm-wnp-photo-web.jpg",
+   "image_alt": "Cars sit half under brown floodwater on a street as a rescue boat floats nearby",
+   "photo_credit": "Photo: 1-184 Infantry Regiment, California National Guard, public domain, via Wikimedia Commons (March 2023; file photo)",
+   "social_image": "img/california-storm-wnp-photo-card.jpg",
+   "date": "2026-12-30",
+   "published": "2026-12-30T19:52:00+00:00",
+   "byline": "By the World Desk, World Newswire Press",
+   "byline_short": "World Desk",
+   "signed_off_by": "Terry Bryant (Breaking News Desk standing sign-off)",
+   "embargo": null,
+   "sponsored": false
+  },
+  {
    "url": "russia-ukraine-350-for-350-prisoner-swap-belarus-novaya-guta-new-year-truce-december-30-2026.html",
    "kind": "story",
    "section": "europe",
