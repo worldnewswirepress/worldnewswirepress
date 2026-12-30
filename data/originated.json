@@ -2,6 +2,26 @@
  "_note": "Our own stories. wire.py reads this list. A story appears on the site ONLY if signed_off_by is filled in and its embargo time (UTC, or null) has passed. kind: story | release. sponsored: true puts a SPONSORED label on every card and in the RSS title. lead: true makes it the homepage lead. Every image needs photo_credit, and its license is recorded in data/image-credits.json.",
  "articles": [
   {
+   "url": "russia-ballistic-missiles-kyiv-boryspil-hours-before-new-year-ceasefire-december-30-2026.html",
+   "kind": "story",
+   "section": "europe",
+   "tag": "Europe",
+   "lead": false,
+   "title": "Russian Missiles Hit Kyiv Hours Before a New Year Truce, Killing One Person Near the Capital",
+   "dek": "Zelenskyy warned for days that it was coming. A U.S.-brokered pause is still due to start tonight. Will it hold?",
+   "image": "img/kyiv-new-year-wnp-photo-web.jpg",
+   "image_alt": "Firefighters stand at the end of a dark, burned-out hallway with hanging wires and rubble on the floor",
+   "photo_credit": "Photo: Government of Ukraine, CC BY 4.0, via Wikimedia Commons (Kyiv, September 7, 2025; file photo)",
+   "social_image": "img/kyiv-new-year-wnp-photo-card.jpg",
+   "date": "2026-12-30",
+   "published": "2026-12-30T03:50:00+00:00",
+   "byline": "By the World Desk, World Newswire Press",
+   "byline_short": "World Desk",
+   "signed_off_by": "Terry Bryant (Breaking News Desk standing sign-off)",
+   "embargo": null,
+   "sponsored": false
+  },
+  {
    "url": "judge-oetken-truth-social-truth-api-paid-early-access-trump-posts-likely-unconstitutional-december-29-2026.html",
    "kind": "story",
    "section": "americas",
