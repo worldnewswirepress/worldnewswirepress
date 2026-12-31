@@ -2,6 +2,22 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://worldnewswirepress.com/trump-weighs-new-iran-strikes-mar-a-lago-meeting-pickaxe-mountain-no-decision-december-31-2026.html</loc>
+    <news:news>
+      <news:publication><news:name>World Newswire Press</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-31T03:50:00+00:00</news:publication_date>
+      <news:title>Trump Gathers His Security Team at Mar-a-Lago to Weigh New Strikes on Iran, Days After Bombing Cuba</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://worldnewswirepress.com/new-mexico-epstein-truth-commission-final-report-zorro-ranch-nine-survivors-18-recommendations-december-30-2026.html</loc>
+    <news:news>
+      <news:publication><news:name>World Newswire Press</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-31T03:50:00+00:00</news:publication_date>
+      <news:title>‘Many People Chose to Look the Other Way’: New Mexico’s Epstein Report Details Decades of Missed Warnings at Zorro Ranch</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://worldnewswirepress.com/rose-parade-2027-postponed-january-2-storm-pasadena-first-weather-postponement-december-30-2026.html</loc>
     <news:news>
       <news:publication><news:name>World Newswire Press</news:name><news:language>en</news:language></news:publication>
@@ -63,14 +79,6 @@
       <news:publication><news:name>World Newswire Press</news:name><news:language>en</news:language></news:publication>
       <news:publication_date>2026-12-29T13:49:00+00:00</news:publication_date>
       <news:title>Britain Says It ‘Can’t Support’ the U.S. Strike on Cuba as the U.N. Security Council Calls an Emergency Meeting</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://worldnewswirepress.com/putin-apologizes-finland-stubb-kh-101-cruise-missile-technical-malfunction-december-28-2026.html</loc>
-    <news:news>
-      <news:publication><news:name>World Newswire Press</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-29T03:50:00+00:00</news:publication_date>
-      <news:title>Putin Admits the Missile Finland Shot Down Was Russia’s, and Finland’s President Says He Apologized</news:title>
     </news:news>
   </url>
 </urlset>
