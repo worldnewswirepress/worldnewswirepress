@@ -2,6 +2,22 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://worldnewswirepress.com/gurez-avalanche-gund-gul-sheikh-village-kashmir-31-bodies-dozens-missing-december-31-2026.html</loc>
+    <news:news>
+      <news:publication><news:name>World Newswire Press</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-31T13:52:00+00:00</news:publication_date>
+      <news:title>Avalanche Buries a Kashmir Village, and It Took Days for the World to Find Out</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://worldnewswirepress.com/trump-signs-connected-vehicle-security-act-chinese-cars-banned-until-2042.html</loc>
+    <news:news>
+      <news:publication><news:name>World Newswire Press</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-31T13:52:00+00:00</news:publication_date>
+      <news:title>Trump Signs a Law Keeping Chinese Cars Out of America Until at Least 2042</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://worldnewswirepress.com/trump-weighs-new-iran-strikes-mar-a-lago-meeting-pickaxe-mountain-no-decision-december-31-2026.html</loc>
     <news:news>
       <news:publication><news:name>World Newswire Press</news:name><news:language>en</news:language></news:publication>
@@ -71,14 +87,6 @@
       <news:publication><news:name>World Newswire Press</news:name><news:language>en</news:language></news:publication>
       <news:publication_date>2026-12-29T19:47:00+00:00</news:publication_date>
       <news:title>U.S. Stands Nearly Alone at the U.N. as Britain and France Refuse to Back the Cuba Strike</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://worldnewswirepress.com/uk-burnham-cannot-support-us-strike-cuba-un-security-council-emergency-meeting-december-29-2026.html</loc>
-    <news:news>
-      <news:publication><news:name>World Newswire Press</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-29T13:49:00+00:00</news:publication_date>
-      <news:title>Britain Says It ‘Can’t Support’ the U.S. Strike on Cuba as the U.N. Security Council Calls an Emergency Meeting</news:title>
     </news:news>
   </url>
 </urlset>
