@@ -2,6 +2,22 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://worldnewswirepress.com/trump-raises-canada-car-auto-parts-tariffs-35-percent-carney-entirely-unjustified-december-31-2026.html</loc>
+    <news:news>
+      <news:publication><news:name>World Newswire Press</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-31T23:52:00+00:00</news:publication_date>
+      <news:title>Trump Raises Tariffs on Canadian Cars to 35%, and Some of America’s Best-Selling Models Are Built There</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://worldnewswirepress.com/lee-zeldin-acting-un-ambassador-epa-chief-replaces-mike-waltz-press-secretary-december-31-2026.html</loc>
+    <news:news>
+      <news:publication><news:name>World Newswire Press</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-31T23:52:00+00:00</news:publication_date>
+      <news:title>Trump’s Environment Chief Lee Zeldin Is Now Also America’s Voice at the U.N., Effective Immediately</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://worldnewswirepress.com/los-angeles-new-years-storm-level-4-flood-risk-evacuation-orders-december-31-2026.html</loc>
     <news:news>
       <news:publication><news:name>World Newswire Press</news:name><news:language>en</news:language></news:publication>
@@ -87,14 +103,6 @@
       <news:publication><news:name>World Newswire Press</news:name><news:language>en</news:language></news:publication>
       <news:publication_date>2026-12-30T03:50:00+00:00</news:publication_date>
       <news:title>Russian Missiles Hit Kyiv Hours Before a New Year Truce, Killing One Person Near the Capital</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://worldnewswirepress.com/judge-oetken-truth-social-truth-api-paid-early-access-trump-posts-likely-unconstitutional-december-29-2026.html</loc>
-    <news:news>
-      <news:publication><news:name>World Newswire Press</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-29T23:51:00+00:00</news:publication_date>
-      <news:title>Wall Street Pays Up to $100,000 a Month to See Trump’s Posts First. A Judge Says That Likely Breaks the Constitution</news:title>
     </news:news>
   </url>
 </urlset>
