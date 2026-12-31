@@ -2,6 +2,24 @@
  "_note": "Our own stories. wire.py reads this list. A story appears on the site ONLY if signed_off_by is filled in and its embargo time (UTC, or null) has passed. kind: story | release. sponsored: true puts a SPONSORED label on every card and in the RSS title. lead: true makes it the homepage lead. Every image needs photo_credit, and its license is recorded in data/image-credits.json.",
  "articles": [
   {
+   "url": "dj-matari-djmatari-com-make-the-night-move-merch-press-release.html",
+   "kind": "release",
+   "section": "entertainment",
+   "tag": "Press release",
+   "title": "DJ Matari Opens DJMatari.com With a First Merch Drop From New Single “Make the Night Move”",
+   "dek": "The R&B love song has its own six-piece collection: tee, hoodie, cap, tote and poster. Fans can hear the single and reserve the first drop now at DJMatari.com.",
+   "image": "img/dj-matari-2026/make-the-night-move-cover.jpg",
+   "image_alt": "Make the Night Move cover: DJ Matari in a rose-embroidered tuxedo under pink neon and a night skyline",
+   "photo_credit": "Courtesy of DJ Matari / PR STARPOWER",
+   "date": "2026-12-31",
+   "published": "2026-12-31T16:04:22+00:00",
+   "byline": "PR STARPOWER Publishing (press release)",
+   "byline_short": "Press release",
+   "signed_off_by": "Terry Bryant, Editor (directed in chat Dec 31, 2026)",
+   "embargo": null,
+   "sponsored": false
+  },
+  {
    "url": "gurez-avalanche-gund-gul-sheikh-village-kashmir-31-bodies-dozens-missing-december-31-2026.html",
    "kind": "story",
    "section": "asia-pacific",
