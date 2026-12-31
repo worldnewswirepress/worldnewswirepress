@@ -2,6 +2,33 @@
  "_note": "Last good wire items, so a run where every feed fails does not blank the site. Rewritten by wire.py every run.",
  "items": [
   {
+   "title": "Critic Removes Negative \u2018Harry Potter\u2019 Review From Rotten Tomatoes After Being Slammed for Not Watching the Show",
+   "link": "https://variety.com/2026/tv/news/critic-removes-negative-harry-potter-review-rotten-tomatoes-1236987272/",
+   "published": "2026-12-31T23:49:45+00:00",
+   "image": "https://variety.com/wp-content/uploads/2027/01/HarryPotter-Episode3-Snape-Harry.1.jpg",
+   "source": "Variety",
+   "section": "entertainment",
+   "summary": "YouTuber and critic Jessie Earl, known as Jessie Gender on X and YouTube, has removed her negative review of HBO\u2019s new \u201cHarry Potter\u201d series from Rotten Tomatoes after social media users complained that she admitted she had not watched the show. \u201cI have personally pulled down my review from RT. While I stand by my"
+  },
+  {
+   "title": "Trump raises US auto tariffs on Canada in trade war escalation",
+   "link": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss",
+   "published": "2026-12-31T23:49:15+00:00",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f9a0/live/ce48cbe0-0570-11f2-ae76-e99a99eb498d.jpg",
+   "source": "BBC News: World",
+   "section": "americas",
+   "summary": "Experts say the levies could disrupt North America's automotive sector - the second-largest in the world behind China."
+  },
+  {
+   "title": "U.S. raises tariff on Canadian autos, intensifying trade war",
+   "link": "https://www.japantimes.co.jp/business/2027/01/01/economy/us-raises-tariff-canadian-cars/",
+   "published": "2026-12-31T23:43:00+00:00",
+   "image": "https://www.japantimes.co.jp/japantimes/uploads/images/2027/01/01/582029.JPG",
+   "source": "The Japan Times",
+   "section": "asia-pacific",
+   "summary": "U.S. leader Donald Trump has raised tariffs on Canadian passenger vehicles and automotive parts to 35% from 25%, reigniting a trade war with Ottawa."
+  },
+  {
    "title": "In New Year\u2019s message, Takaichi vows to tangible economic results in 2027",
    "link": "https://www.japantimes.co.jp/business/2027/01/01/economy/takaichi-2027-japan-new-year/",
    "published": "2026-12-31T23:32:00+00:00",
@@ -20,13 +47,13 @@
    "summary": "PM says in new year message that now is the time to get UK \u2018back on the right track\u2019 \u2013 but makes no mention of energy price cap rise Andy Burnham has said his government has \u201cdone the talking\u201d as he put tackling the cost of living crisis at the heart of his plans for 2027. \u2026"
   },
   {
-   "title": "Illinois woman ordered to pay $20k credit card debt; court reverses verdict",
+   "title": "Illinois woman wins appeal after debt buyer fails to prove $22,799 credit card debt",
    "link": "https://timesofindia.indiatimes.com/world/us/a-debt-buying-company-told-an-illinois-jury-that-a-woman-owed-22799-04-on-a-credit-card-account-it-had-acquired-she-was-ordered-to-pay-20018-95-but-appeals-judges-have-now-thrown-out-the-verdict-over-its-paperwork/articleshow/137163420.cms",
    "published": "2026-12-31T23:30:00+00:00",
-   "image": "",
-   "source": "The Times of India: Top Stories",
+   "image": "https://timesofindia.indiatimes.com/photo/137163420.cms",
+   "source": "The Times of India: World",
    "section": "asia-pacific",
-   "summary": "An Illinois appeals court has overturned a $20,018.95 jury award against a woman sued over an unpaid credit card account. The judges found that debt buyer LVNV Funding had not properly established the reliability of account records received from the original creditor. \u2026"
+   "summary": ""
   },
   {
    "title": "From chocolates to cars, foreign stuff could cost less from today",
@@ -47,22 +74,13 @@
    "summary": "The Trump administration has asserted its desire for dominance in the Western Hemisphere, referencing what it calls the \"Donroe Doctrine.\""
   },
   {
-   "title": "Psychology: What children's elaborate stories reveal about their imagination",
+   "title": "Psychology says children who turn ordinary moments into elaborate stories may have an active imagination",
    "link": "https://timesofindia.indiatimes.com/life-style/parenting/moments/psychology-says-children-who-turn-ordinary-moments-into-elaborate-stories-may-have-an-active-imagination-what-does-making-up-stories-reveal-about-creativity-and-emotional-development/articleshow/137169511.cms",
    "published": "2026-12-31T23:28:00+00:00",
-   "image": "",
-   "source": "The Times of India: Top Stories",
+   "image": "https://timesofindia.indiatimes.com/photo/137169511.cms",
+   "source": "The Times of India: World",
    "section": "asia-pacific",
-   "summary": "Children often turn everyday experiences into stories, using characters and events to organise ideas and practise language. Research suggests children with imaginary companions create richer narratives, though their vocabulary may not differ from peers. \u2026"
-  },
-  {
-   "title": "Trump raises US auto tariffs on Canada in trade war escalation",
-   "link": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss",
-   "published": "2026-12-31T23:26:28+00:00",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f9a0/live/ce48cbe0-0570-11f2-ae76-e99a99eb498d.jpg",
-   "source": "BBC News: World",
-   "section": "americas",
-   "summary": "Experts say the levies could disrupt North America's automotive sector - the second-largest in the world behind China."
+   "summary": ""
   },
   {
    "title": "Missouri Couple Discover 23-Foot Water-Filled Well Beneath Bedroom Floor Before Baby's Arrival",
@@ -322,8 +340,8 @@
    "published": "2026-12-31T22:01:34+00:00",
    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/bc52/live/d055a950-0564-11f2-83aa-1be806eb3ef7.jpg",
    "source": "BBC News: World",
-   "section": "middle-east",
-   "summary": "Large parts of Asia and the Middle East, including the United Arab Emirates, have welcomed 2027."
+   "section": "europe",
+   "summary": "Asia, Middle East, Africa and large parts of Europe have welcomed 2027."
   },
   {
    "title": "The future of AI is in China, says computational psychologist Michal Kosinski",
@@ -846,6 +864,15 @@
    "source": "ABC News (Australia)",
    "section": "asia-pacific",
    "summary": "Ben Stokes's all-round genius lifts the Strikers to a 64-run trouncing of the Stars in front of a bumper crowd in Adelaide."
+  },
+  {
+   "title": "No needle needed! Play your records with an iPhone camera and GPT instead",
+   "link": "https://www.theregister.com/offbeat/2026/12/31/no-needle-needed-play-your-records-with-an-iphone-camera-and-gpt-instead/5318770",
+   "published": "2026-12-31T19:42:50+00:00",
+   "image": "https://image.theregister.com/?imageId=5318783&width=800",
+   "source": "The Register",
+   "section": "tech",
+   "summary": "Does vinyl still sound better when the music comes from pixels?"
   },
   {
    "title": "Cuba opposition leader released after 57-hour detention, NGO says",
@@ -21501,33 +21528,6 @@
    "source": "The Times of India: Top Stories",
    "section": "asia-pacific",
    "summary": ""
-  },
-  {
-   "title": "Crossbow arrow 'narrowly missed' police officer after overnight ram raids",
-   "link": "https://www.abc.net.au/news/2026-12-29/nine-arrested-following-ram-raids-berrimah-yarrawonga-six-youths/107542408",
-   "published": "2026-12-28T23:50:20+00:00",
-   "image": "https://live-production.wcms.abc-cdn.net.au/9f7f43975546b892d3ad78283f2c136e?impolicy=wcms_crop_resize&cropH=2268&cropW=4032&xPos=0&yPos=378&width=862&height=485",
-   "source": "ABC News (Australia)",
-   "section": "asia-pacific",
-   "summary": "NT Police have arrested nine people, including six youths, after a cache of weapons including crossbows and arrows were allegedly stolen from a Darwin business following two ram raids."
-  },
-  {
-   "title": "Live: Victoria and South Australia brace for catastrophic fire danger",
-   "link": "https://www.abc.net.au/news/2026-12-29/victoria-south-australia-extreme-heat-bushfire-danger/107541346",
-   "published": "2026-12-28T23:48:14+00:00",
-   "image": "https://live-production.wcms.abc-cdn.net.au/a7016b231ac86cbabb0ed1eba43020ea?impolicy=wcms_crop_resize&cropH=180&cropW=320&xPos=10&yPos=0&width=862&height=485",
-   "source": "ABC News (Australia)",
-   "section": "asia-pacific",
-   "summary": "Soaring temperatures are forecast across Victoria and South Australia today, with residents in several districts of both states warned of catastrophic fire conditions."
-  },
-  {
-   "title": "Hooray Hogwarts! David Ellison Lauds \u2018Harry Potter\u2019 TV Series Debut Success: \u201cCan\u2019t Wait For You To See The Rest Of The Season\u201d",
-   "link": "https://deadline.com/2026/12/harry-potter-david-ellison-congratulations-1237259392/",
-   "published": "2026-12-28T23:44:14+00:00",
-   "image": "https://deadline.com/wp-content/uploads/2026/12/David-Ellison-Harry-Potter.jpg",
-   "source": "Deadline",
-   "section": "entertainment",
-   "summary": "The corporate headmaster is pretty stoked over the boy wizard\u2019s opening trick. After record breaking viewership numbers dropped for the Christmas Day debuting Harry Potter and the Philosopher\u2019s Stone, Skydance CEO David Ellison took to social media today to effusively praise the TV series and everyone involved with it. \u2026"
   }
  ]
 }

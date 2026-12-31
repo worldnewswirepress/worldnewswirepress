@@ -2,9 +2,9 @@
 
 Rewritten by wire.py on every run. Plain English: which feeds answered on the latest run, which were dropped and why, and which of our stories are being held.
 
-Latest run: 2026-12-31 23:43 UTC. Feeds answering: 38 of 40. Wire items on the site: 2392.
+Latest run: 2026-12-31 23:53 UTC. Feeds answering: 39 of 40. Wire items on the site: 2392.
 
-Story pages (trial, STORY_PAGES = True): 191 live in docs/s/ (172 written or updated this run, 85 removed because their headline left the wire).
+Story pages (trial, STORY_PAGES = True): 192 live in docs/s/ (192 written or updated this run, 5 removed because their headline left the wire).
 
 | Feed | Section | Result | Items | With photo |
 |---|---|---|---|---|
@@ -46,7 +46,7 @@ Story pages (trial, STORY_PAGES = True): 191 live in docs/s/ (172 written or upd
 | Vatican News | faith-culture | ok | 50 | 49 |
 | BBC News: Technology | tech | ok | 21 | 21 |
 | Ars Technica | tech | ok | 20 | 20 |
-| The Register | tech | dropped (no parseable items) | 0 | 0 |
+| The Register | tech | ok | 50 | 50 |
 | TechCrunch | tech | ok | 20 | 0 |
 
 ## Held stories (not on any page, feed or sitemap)
