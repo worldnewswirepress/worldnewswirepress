@@ -6,8 +6,32 @@
 <atom:link href="https://worldnewswirepress.com/feed.xml" rel="self" type="application/rss+xml"/>
 <description>Giving the world a voice. World news from every region.</description>
 <language>en</language>
-<lastBuildDate>Thu, 31 Dec 2026 13:43:31 +0000</lastBuildDate>
+<lastBuildDate>Thu, 31 Dec 2026 13:53:25 +0000</lastBuildDate>
 <image><url>https://worldnewswirepress.com/img/logo-512.png</url><title>World Newswire Press</title><link>https://worldnewswirepress.com/</link></image>
+<item>
+<title>Avalanche Buries a Kashmir Village, and It Took Days for the World to Find Out</title>
+<link>https://worldnewswirepress.com/gurez-avalanche-gund-gul-sheikh-village-kashmir-31-bodies-dozens-missing-december-31-2026.html</link>
+<guid isPermaLink="true">https://worldnewswirepress.com/gurez-avalanche-gund-gul-sheikh-village-kashmir-31-bodies-dozens-missing-december-31-2026.html</guid>
+<pubDate>Thu, 31 Dec 2026 13:52:00 +0000</pubDate>
+<dc:creator>By the World Desk, World Newswire Press</dc:creator>
+<category>Asia-Pacific</category>
+<description>At least 31 bodies have been found, one child is alive, and officials fear more than 60 people died. The snow had knocked out every phone. How do you call for help when nobody can hear you?</description>
+<media:content url="https://worldnewswirepress.com/img/gurez-avalanche-wnp-photo-web.jpg" medium="image" type="image/jpeg">
+<media:credit>Photo: Journo Mohsin, CC BY-SA 4.0, via Wikimedia Commons (file photo)</media:credit>
+</media:content>
+</item>
+<item>
+<title>Trump Signs a Law Keeping Chinese Cars Out of America Until at Least 2042</title>
+<link>https://worldnewswirepress.com/trump-signs-connected-vehicle-security-act-chinese-cars-banned-until-2042.html</link>
+<guid isPermaLink="true">https://worldnewswirepress.com/trump-signs-connected-vehicle-security-act-chinese-cars-banned-until-2042.html</guid>
+<pubDate>Thu, 31 Dec 2026 13:52:00 +0000</pubDate>
+<dc:creator>By the World Desk, World Newswire Press</dc:creator>
+<category>Business</category>
+<description>No imports, no sales, not even cars built here by Chinese companies. Supporters say it protects jobs and your data. Critics say it keeps cheap electric cars away. Would you buy one?</description>
+<media:content url="https://worldnewswirepress.com/img/chinese-car-ban-wnp-photo-web.jpg" medium="image" type="image/jpeg">
+<media:credit>Photo: User3204, CC BY-SA 4.0, via Wikimedia Commons (file photo)</media:credit>
+</media:content>
+</item>
 <item>
 <title>Trump Gathers His Security Team at Mar-a-Lago to Weigh New Strikes on Iran, Days After Bombing Cuba</title>
 <link>https://worldnewswirepress.com/trump-weighs-new-iran-strikes-mar-a-lago-meeting-pickaxe-mountain-no-decision-december-31-2026.html</link>
@@ -342,30 +366,6 @@
 <description>Most of the deaths came from one burst of rain. Congo’s capital is now racing to stop cholera. What should come first: drains, housing or warnings?</description>
 <media:content url="https://worldnewswirepress.com/img/kinshasa-floods-wnp-photo-web.jpg" medium="image" type="image/jpeg">
 <media:credit>Photo: Nicaciel, CC0, via Wikimedia Commons (The Ndjili River in Kinshasa, one of the rivers that flooded this week (file photo, taken before these floods))</media:credit>
-</media:content>
-</item>
-<item>
-<title>Astronauts Spend Christmas Eve Outside the Space Station Fixing Its Cooling System, and a Stuck Clamp Cuts the Job Short</title>
-<link>https://worldnewswirepress.com/christmas-eve-spacewalk-iss-cooling-pump-anil-menon-joshua-kutryk-stuck-ammonia-line.html</link>
-<guid isPermaLink="true">https://worldnewswirepress.com/christmas-eve-spacewalk-iss-cooling-pump-anil-menon-joshua-kutryk-stuck-ammonia-line.html</guid>
-<pubDate>Thu, 24 Dec 2026 19:51:00 +0000</pubDate>
-<dc:creator>By the World Desk, World Newswire Press</dc:creator>
-<category>Tech &amp; AI</category>
-<description>Anil Menon and Joshua Kutryk worked for 6 hours and 20 minutes, but the dead pump is still in place. Would you spend Christmas Eve on a spacewalk?</description>
-<media:content url="https://worldnewswirepress.com/img/wnp-christmas-spacewalk-photo-web.jpg" medium="image" type="image/jpeg">
-<media:credit>Photo: NASA Johnson Space Center, public domain, via Wikimedia Commons (NASA astronaut Anil Menon during an earlier spacewalk outside the International Space Station this year (file photo))</media:credit>
-</media:content>
-</item>
-<item>
-<title>Iran Says Four More Tankers Hit Mines Near Hormuz, but Shipping Experts Say Drones and Missiles Are Doing the Damage</title>
-<link>https://worldnewswirepress.com/iran-four-more-tankers-hormuz-mines-claim-shipping-experts-drones-missiles-sohar.html</link>
-<guid isPermaLink="true">https://worldnewswirepress.com/iran-four-more-tankers-hormuz-mines-claim-shipping-experts-drones-missiles-sohar.html</guid>
-<pubDate>Thu, 24 Dec 2026 13:54:00 +0000</pubDate>
-<dc:creator>By the World Desk, World Newswire Press</dc:creator>
-<category>Middle East</category>
-<description>Tehran counts 11 vessels on fire in two days. A review of about 200 attacks found no report of a ship hitting a mine. Who do you believe?</description>
-<media:content url="https://worldnewswirepress.com/img/wnp-hormuz-mines-claim-photo-web.jpg" medium="image" type="image/jpeg">
-<media:credit>Photo: U.S. Navy, public domain, via Wikimedia Commons (Iranian forces board the tanker MT Wila, Aug. 12, 2020; file photo, not this week’s ships)</media:credit>
 </media:content>
 </item>
 </channel>
