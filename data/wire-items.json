@@ -2,6 +2,96 @@
  "_note": "Last good wire items, so a run where every feed fails does not blank the site. Rewritten by wire.py every run.",
  "items": [
   {
+   "title": "April local elections to test resilience of Takaichi and ruling bloc",
+   "link": "https://www.japantimes.co.jp/news/2027/01/01/japan/politics/spring-local-elections/",
+   "published": "2027-01-01T08:08:00+00:00",
+   "image": "https://www.japantimes.co.jp/japantimes/uploads/images/2027/01/01/580957.jpg",
+   "source": "The Japan Times",
+   "section": "asia-pacific",
+   "summary": "Voters' financial woes are seen as a key issue, but attention may fall on the challenges surrounding more foreign nationals in the country."
+  },
+  {
+   "title": "Will the Iran war end in 2027? Why experts see a prolonged standoff",
+   "link": "https://www.cnbc.com/2027/01/01/will-the-iran-war-end-in-2027.html",
+   "published": "2027-01-01T08:05:30+00:00",
+   "image": "",
+   "source": "CNBC: World Markets",
+   "section": "business",
+   "summary": "A June deal unraveled. The U.S. and Iran are at odds over sanctions and a naval blockade, and analysts differ on the prospects for a ceasefire in 2027"
+  },
+  {
+   "title": "\u2018I\u2019ve completely stopped using the oven\u2019: how British households cope with ever-higher energy bills",
+   "link": "https://www.theguardian.com/money/2027/jan/01/how-readers-cope-with-ever-higher-energy-bills",
+   "published": "2027-01-01T08:00:14+00:00",
+   "image": "https://i.guim.co.uk/img/media/3538c16a1da34a9eecac3a188917c025d7a29d4b/642_23_6172_4940/master/6172.jpg?width=140&quality=85&auto=format&fit=max&s=6806490dc8241918efc4bea7c9aa8381",
+   "source": "The Guardian: World",
+   "section": "europe",
+   "summary": "Even before the 26% Ofgem price cap rise some people were finding normal activities such as cooking and putting on the heating out of reach Energy bills for millions of British households are due to leap from Friday, as the Ofgem price cap rises by 26% to the equivalent of \u00a32,166 for a typical household\u2019s annual use\u2026"
+  },
+  {
+   "title": "UK launches tariffs on high-carbon imports to level playing field for domestic firms",
+   "link": "https://www.theguardian.com/environment/2027/jan/01/uk-launches-tariffs-on-high-carbon-imports",
+   "published": "2027-01-01T08:00:13+00:00",
+   "image": "https://i.guim.co.uk/img/media/990c6efcbd756384530aa2d46fdff72bd1edc1b7/960_0_4566_3656/master/4566.jpg?width=140&quality=85&auto=format&fit=max&s=67544d45da4d09bf2b736b95b7c69be9",
+   "source": "The Guardian: World",
+   "section": "europe",
+   "summary": "Green levies will initially cover aluminium, cement, fertiliser, hydrogen, iron and steel High-carbon goods imported into the UK are to face financial penalties for the first time, based on their impact on the climate. \u2026"
+  },
+  {
+   "title": "China\u2019s lifestyle app Rednote quietly makes AI push with Dots models",
+   "link": "https://www.scmp.com/tech/tech-trends/article/3379950/chinas-lifestyle-app-rednote-quietly-makes-ai-push-dots-models",
+   "published": "2027-01-01T08:00:10+00:00",
+   "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/31/3d95624f-32e0-45ef-a3e7-efc04a9907a4_b998d4c2.jpg?itok=5JO-C6PA&v=1798709392",
+   "source": "South China Morning Post: World",
+   "section": "asia-pacific",
+   "summary": "Rednote is best known as a Chinese lifestyle app for travel itineraries, health tips and shopping inspiration. But on Hugging Face, its open-source AI models have quietly amassed nearly 11 million downloads, making the Shanghai-based firm an unlikely participant in the global AI race. \u2026"
+  },
+  {
+   "title": "More than 1,300 fined for possessing alternative smoking products since ban",
+   "link": "https://www.scmp.com/news/hong-kong/health-environment/article/3380047/more-1300-fined-possessing-alternative-smoking-products-ban",
+   "published": "2027-01-01T07:58:09+00:00",
+   "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2027/01/01/d47de4e8-c1f7-440a-9644-e6b405333703_6c166f25.jpg?itok=0YPKgr4L&v=1798790288",
+   "source": "South China Morning Post: World",
+   "section": "asia-pacific",
+   "summary": "Hong Kong health authorities have issued more than 1,300 fixed penalty notices for the illegal possession of alternative smoking products, including vape pods and heat sticks, since a ban took effect in April last year. \u2026"
+  },
+  {
+   "title": "More than 30 dead and dozens missing in Kashmir avalanche that buried village",
+   "link": "https://www.bbc.co.uk/news/articles/cw0778394981o?at_medium=RSS&at_campaign=rss",
+   "published": "2027-01-01T07:50:49+00:00",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3035/live/1e112a10-0584-11f2-aa76-ddabb8e2293b.jpg",
+   "source": "BBC News: World",
+   "section": "world",
+   "summary": "The death toll is expected to go up as rescue operations at the remote village in Gurez valley enter the second day."
+  },
+  {
+   "title": "\u2018Significant\u2019 operation under way in WA as police hunt for allegedly armed man after person dies",
+   "link": "https://www.theguardian.com/australia-news/2027/jan/01/significant-police-operation-in-hunt-for-allegedly-armed-man-after-person-dies-ntwnfb",
+   "published": "2027-01-01T07:48:50+00:00",
+   "image": "https://i.guim.co.uk/img/media/8b6daa46d8e37d5233b03f8087f131537ff640e0/92_0_765_612/master/765.jpg?width=140&quality=85&auto=format&fit=max&s=7afd0df5b68e03bb33f2dc224e221252",
+   "source": "The Guardian: World",
+   "section": "asia-pacific",
+   "summary": "Western Australian police are searching for Tristan Lemuel Archer, 37, in Wagin and Dumbleyung south of Perth Get our breaking news email , free app or daily news podcast An urgent police operation is under way to find an armed man suspected of assaulting two people, leaving one dead. \u2026"
+  },
+  {
+   "title": "India's heaviest snowfall in decades claims 65 lives in Kashmir",
+   "link": "https://www.abc.net.au/news/2027-01-01/indian-avalanche-worst-snowfall-kashmir-65-killed/107550254",
+   "published": "2027-01-01T07:47:51+00:00",
+   "image": "https://live-production.wcms.abc-cdn.net.au/1c7521df1b6d478537e7b6546af97980?impolicy=wcms_crop_resize&cropH=720&cropW=1280&xPos=0&yPos=0&width=862&height=485",
+   "source": "ABC News (Australia)",
+   "section": "asia-pacific",
+   "summary": "At least 65 people have been killed by a massive avalanche in a remote village in Indian-administered Kashmir, after \"too much snow\" fell."
+  },
+  {
+   "title": "One dead, three serious after Great Ocean Road crash",
+   "link": "https://www.abc.net.au/news/2027-01-01/vic-fatal-truck-car-crash-great-ocean-road/107550398",
+   "published": "2027-01-01T07:47:44+00:00",
+   "image": "https://live-production.wcms.abc-cdn.net.au/d888d8249605c8885cfc630d66991518?impolicy=wcms_crop_resize&cropH=1080&cropW=1920&xPos=0&yPos=0&width=862&height=485",
+   "source": "ABC News (Australia)",
+   "section": "asia-pacific",
+   "summary": "A car and truck collided on the tourist road on New Year's afternoon."
+  },
+  {
    "title": "Trump says US working to get stranded Americans out of Cuba",
    "link": "https://www.bbc.co.uk/news/articles/c6d99l5721g3o?at_medium=RSS&at_campaign=rss",
    "published": "2027-01-01T07:43:07+00:00",
@@ -54,6 +144,15 @@
    "source": "South China Morning Post: World",
    "section": "asia-pacific",
    "summary": "Hongkongers and mainland Chinese visitors have welcomed the new year by exploring a normally off-limits People\u2019s Liberation Army (PLA) garrison compound, with many saying they relished the opportunity to get a rare glimpse of the military site. \u2026"
+  },
+  {
+   "title": "Fireworks light up sky over Lagas as Nigerians usher in election year",
+   "link": "http://www.africanews.com/2027/01/01/fireworks-light-up-sky-over-lagas-as-nigerians-usher-in-election-year/",
+   "published": "2027-01-01T07:28:07+00:00",
+   "image": "http://images.euronews.com/articles/stories/10/05/45/47/640x360_cmsv2_c390c546-bf6b-5207-81b1-94650da85ca9-10054547.jpg?1798781735",
+   "source": "Africanews",
+   "section": "africa",
+   "summary": "Fireworks lit up the night sky above Lagos on Thursday to see in the New Year. Thousands of people gathered in Tafawa Balewa Square to celebrate the arrival of 2027. The new year is bringing with it a new general election, with the presidential vote taking place on January 16."
   },
   {
    "title": "Wembanyama makes San Antonio Spurs history in win over Charlotte Hornets",
@@ -161,7 +260,7 @@
    "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2027/01/01/0026c321-9572-412d-81f8-ced054b38eef_9eea3fb8.jpg?itok=UwmzjHLR&v=1798780748",
    "source": "South China Morning Post: World",
    "section": "asia-pacific",
-   "summary": "Days before the New Year, news of a doctor\u2019s death rippled across China\u2019s internet, sparking a strong outpouring of support and reviving a nationwide debate. Tan Qindong, a former Chinese anaesthesiologist whose cross-province arrest over a social media post sparked nationwide discussions on the limits of police power\u2026"
+   "summary": "Tan Qindong, a former Chinese anaesthesiologist whose arrest over a social media post sparked nationwide discussions on the limits of police power and free speech, died on Monday. He was 47. \u2026"
   },
   {
    "title": "Farmer paid for tubewell connection billed Rs 1.73L; panel orders UHBVN to pay Rs 21K",
@@ -713,6 +812,15 @@
    "summary": "A tuxedoed Ryan Seacrest once again counted down the seconds to the start of 2027 on ABC\u2019s \u201cDick Clark\u2019s New Year\u2019s Rockin\u2019 Eve With Ryan Seacrest 2027\u201d \u2014 alongside a packed roster of celebs, musical guests and more on the annual broadcast. Seacrest was joined by artist and actress Rita Ora, who served as co-host"
   },
   {
+   "title": "The strongest El Ni\u00f1o in decades is set to push up shipping and food prices in 2027",
+   "link": "https://www.cnbc.com/2027/01/01/el-nino-shipping-costs-food-prices-2027.html",
+   "published": "2027-01-01T05:01:01+00:00",
+   "image": "",
+   "source": "CNBC: World Markets",
+   "section": "business",
+   "summary": "The strongest El Ni\u00f1o since 1950 could raise shipping costs and food prices in 2027 as weather disrupts crop production and complicates freight routes."
+  },
+  {
    "title": "Biggest sporting events of 2027: AFCON, Cricket World Cup and more",
    "link": "https://www.aljazeera.com/sports/2027/1/1/biggest-sporting-events-of-2027-afcon-cricket-world-cup-and-more?traffic_source=rss",
    "published": "2027-01-01T05:00:35+00:00",
@@ -848,6 +956,15 @@
    "summary": "After a big year for Taylor Swift, the newlywed graced fans with a special message to help them ring in 2027. With 30 minutes left in the year, the 14x Grammy winner made a surprise video appearance during Dick Clark\u2019s New Year\u2019s Rockin\u2019 Eve with Ryan Seacrest, wishing her fans \u201chigh hopes and good vibes\u201d"
   },
   {
+   "title": "J&K avalanche rescue ops: IAF's AN-32 lands in Kargil with aid, food supplies",
+   "link": "https://timesofindia.indiatimes.com/india/jk-avalanche-rescue-ops-iafs-an-32-lands-in-kargil-with-aid-food-supplies/articleshow/137215375.cms",
+   "published": "2027-01-01T04:33:53+00:00",
+   "image": "",
+   "source": "The Times of India: Top Stories",
+   "section": "asia-pacific",
+   "summary": ""
+  },
+  {
    "title": "Army airlifts 75 people from avalanche-hit Gurez; toll 30, 26 missing",
    "link": "https://timesofindia.indiatimes.com/india/army-airlifts-75-people-from-avalanche-hit-gurez-toll-30-26-missing/articleshow/137215375.cms",
    "published": "2027-01-01T04:33:53+00:00",
@@ -956,7 +1073,7 @@
    "summary": "A new law enters into force Friday across the UK aiming to create a new generation of young adults who will never be legally allowed to buy cigarettes. In what health minister Yvette Cooper called a \u201chistoric milestone\u201d, it becomes illegal for shops to sell cigarettes and tobacco products to those born on or after\u2026"
   },
   {
-   "title": "Data stolen from mycar, Peter Alexander and Smiggle in latest cyber breaches",
+   "title": "Data stolen as cyber breaches impact mycar, Peter Alexander and Smiggle",
    "link": "https://www.abc.net.au/news/2027-01-01/smiggle-peter-alexander-hacks-customer-data-taken/107549748",
    "published": "2027-01-01T04:01:08+00:00",
    "image": "https://live-production.wcms.abc-cdn.net.au/879c8a94a0e82c6b98862c9110f8b0e7?impolicy=wcms_crop_resize&cropH=2813&cropW=5000&xPos=0&yPos=135&width=862&height=485",
@@ -1133,7 +1250,7 @@
    "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2027/01/01/c060b605-4fa7-4fcc-a2bd-6890e5dcdac3_e7f54818.jpg?itok=5YK0I9Z4&v=1798773219",
    "source": "South China Morning Post: World",
    "section": "asia-pacific",
-   "summary": "Hong Kong welcomed at least five babies into the world in the first 20 minutes of New Year\u2019s Day, with a boy born at the stroke of midnight becoming the latest addition to a family of five. \u2026"
+   "summary": "Hong Kong welcomed at least five babies in the first 20 minutes of New Year\u2019s Day, including a boy born at the stroke of midnight who became the fifth member of his family. \u2026"
   },
   {
    "title": "Australian ex-minister questions whether plane hit Pentagon on 9/11",
@@ -1476,15 +1593,6 @@
    "source": "The Times of India: Top Stories",
    "section": "asia-pacific",
    "summary": "Donald Trump directed his administration to assess whether the Communist Control Act could apply to people supporting Cuba\u2019s government. The order asks the attorney general to examine possible liability for individuals and organisations linked to its communist government. \u2026"
-  },
-  {
-   "title": "At least 60 dead after avalanche buries Kashmir village",
-   "link": "https://www.bbc.co.uk/news/articles/cw0778394981o?at_medium=RSS&at_campaign=rss",
-   "published": "2027-01-01T01:43:18+00:00",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3035/live/1e112a10-0584-11f2-aa76-ddabb8e2293b.jpg",
-   "source": "BBC News: World",
-   "section": "world",
-   "summary": "The recovery of bodies \"is proving difficult\" because of extreme weather conditions, a minister has said."
   },
   {
    "title": "Trump announces 15 percent tariff on copper imports to US",
@@ -2099,15 +2207,6 @@
    "summary": "After losing more than 3.5 per cent against the US dollar in 2026, the Japanese yen could stage a recovery in 2027, according to analysts, although a hawkish US Federal Reserve and sustained strength in the American currency could keep it under pressure in the early months. \u2026"
   },
   {
-   "title": "This year, what if I decide not to improve myself?",
-   "link": "https://www.abc.net.au/news/2027-01-01/why-i-am-not-chasing-self-improvement-this-year/107420512",
-   "published": "2026-12-31T23:00:00+00:00",
-   "image": "https://live-production.wcms.abc-cdn.net.au/f73f3e8bfdf083a7c64dc966b4204a36?impolicy=wcms_crop_resize&cropH=720&cropW=1280&xPos=0&yPos=246&width=862&height=485",
-   "source": "ABC News (Australia)",
-   "section": "asia-pacific",
-   "summary": "While there's nothing wrong with wanting to grow, I've started to wonder why so much of the messaging begins with the assumption that who I already am isn't quite enough."
-  },
-  {
    "title": "Japan Times 1952: Japan ready to enter treaty with Taipei, Yoshida letter says",
    "link": "https://www.japantimes.co.jp/news/2027/01/01/japan/history/japan-times-gone-by-january-2027/",
    "published": "2026-12-31T23:00:00+00:00",
@@ -2115,6 +2214,15 @@
    "source": "The Japan Times",
    "section": "asia-pacific",
    "summary": "Also in the archives, Japan receives 'blue-eyed' friendship dolls from the U.S. and pledges top $4.5 billion at Afghan aid conference in Tokyo."
+  },
+  {
+   "title": "This year, what if I decide not to improve myself?",
+   "link": "https://www.abc.net.au/news/2027-01-01/why-i-am-not-chasing-self-improvement-this-year/107420512",
+   "published": "2026-12-31T23:00:00+00:00",
+   "image": "https://live-production.wcms.abc-cdn.net.au/f73f3e8bfdf083a7c64dc966b4204a36?impolicy=wcms_crop_resize&cropH=720&cropW=1280&xPos=0&yPos=246&width=862&height=485",
+   "source": "ABC News (Australia)",
+   "section": "asia-pacific",
+   "summary": "While there's nothing wrong with wanting to grow, I've started to wonder why so much of the messaging begins with the assumption that who I already am isn't quite enough."
   },
   {
    "title": "Trump taps EPA boss Lee Zeldin for acting UN ambassador",
@@ -21186,168 +21294,6 @@
    "source": "South China Morning Post: World",
    "section": "middle-east",
    "summary": "Hong Kong police are hunting three suspects after an elderly woman was allegedly attacked with a metal pipe during a dispute over two men trying to enter a women\u2019s public toilet at a housing estate in Kwai Chung. \u2026"
-  },
-  {
-   "title": "Overshadowed by Cuba, Trump\u2019s Taiwan remarks point to shift",
-   "link": "https://www.japantimes.co.jp/news/2026/12/29/asia-pacific/politics/trump-china-taiwan-cuba/",
-   "published": "2026-12-29T08:20:00+00:00",
-   "image": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/29/581663.JPG",
-   "source": "The Japan Times",
-   "section": "asia-pacific",
-   "summary": "The U.S. attack on an island nation just off its shores came only hours after Trump referred to Taiwan as being part of China."
-  },
-  {
-   "title": "Pro-Cuba rallies held across Australia to denounce US military strikes",
-   "link": "https://www.theguardian.com/australia-news/2026/dec/29/pro-cuba-rallies-held-across-australia-to-denounce-us-military-strikes",
-   "published": "2026-12-29T08:19:45+00:00",
-   "image": "https://i.guim.co.uk/img/media/3465267da8e4a265c490c9a2c9c095329b10bdb4/126_0_3779_3024/master/3779.jpg?width=140&quality=85&auto=format&fit=max&s=a2c6a987453ebb3a9d7dcdd8a32351c5",
-   "source": "The Guardian: World",
-   "section": "americas",
-   "summary": "Hundreds gather in Sydney on Tuesday night chanting \u2018no war on Cuba\u2019, as Anthony Albanese criticises US action Get our breaking news email , free app or daily news podcast As in cities around the globe, Australia hosted rallies across the country in support of Cuba after the US launched military strikes against the\u2026"
-  },
-  {
-   "title": "Yen falls as U.S. airstrikes against Cuba fuel dollar rally",
-   "link": "https://www.japantimes.co.jp/business/2026/12/29/markets/yen-weakest-since-july/",
-   "published": "2026-12-29T08:17:00+00:00",
-   "image": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/29/581589.jpg",
-   "source": "The Japan Times",
-   "section": "asia-pacific",
-   "summary": "Most currencies in the Group of 10 declined against the dollar on Monday after news of the strikes were announced."
-  },
-  {
-   "title": "K-pop star Rain faces backlash over New Year's Eve Myanmar show",
-   "link": "https://www.france24.com/en/asia-pacific/20261229-k-pop-star-rain-faces-backlash-over-new-year-s-eve-myanmar-show",
-   "published": "2026-12-29T08:16:04+00:00",
-   "image": "https://s.france24.com/media/display/17106d14-0360-11f2-9740-c96e65c7c051/w:1024/p:16x9/74f0641af529cf8bb477a30b70aa5a1f1059d480.jpg",
-   "source": "France 24: World",
-   "section": "asia-pacific",
-   "summary": "Pop star Rain, one of the biggest names in K-pop, is under pressure to cancel a New Year's Eve show in Yangon as critics say the performance risks serving as a \"propaganda tool\" for the Myanmar authorities. The International Court of Justice this year found Myanmar guilty of genocide against the Rohingya minority."
-  },
-  {
-   "title": "Victoria 'got lucky' in catastrophic conditions with minimal fire damage",
-   "link": "https://www.abc.net.au/news/2026-12-29/close-call-for-victorian-bushfires/107521584",
-   "published": "2026-12-29T08:13:29+00:00",
-   "image": "https://live-production.wcms.abc-cdn.net.au/a1693d34e89a9e4c4d0d8b83ee385d0e?impolicy=wcms_crop_resize&cropH=2813&cropW=5000&xPos=0&yPos=260&width=862&height=485",
-   "source": "ABC News (Australia)",
-   "section": "asia-pacific",
-   "summary": "Thousands of Victorians are without power but have avoided the worst of forecast catastrophic conditions as soaring temperatures and strong winds have battered the state."
-  },
-  {
-   "title": "US ship sank in Arctic ice; its wreckage inspired a daring polar experiment",
-   "link": "https://timesofindia.indiatimes.com/world/us/a-us-navy-ship-was-crushed-by-arctic-ice-off-siberia-in-1881-and-sank-three-years-later-inuit-found-its-wreckage-2900-nautical-miles-away-in-greenland-inspiring-an-explorer-to-freeze-his-own-ship-into-the-ice-to-prove-it-was-moving/articleshow/137132435.cms",
-   "published": "2026-12-29T08:11:57+00:00",
-   "image": "https://timesofindia.indiatimes.com/photo/137132435.cms",
-   "source": "The Times of India: World",
-   "section": "asia-pacific",
-   "summary": ""
-  },
-  {
-   "title": "The witch hunt against JK Rowling must end. And it must end now.",
-   "link": "https://timesofindia.indiatimes.com/etimes/trending/harry-potter-author-jk-rowling-is-not-the-villain-the-campaign-against-her-is-/articleshow/137132146.cms",
-   "published": "2026-12-29T08:11:57+00:00",
-   "image": "",
-   "source": "The Times of India: Top Stories",
-   "section": "asia-pacific",
-   "summary": "From comparing her with men associated with sexual abuse to declaring that there is no ethical way to enjoy Harry Potter, the campaign against Rowling has become an ugly exercise in character assassination. \u2026"
-  },
-  {
-   "title": "Man charged with assault arising from citizen's arrest of alleged shoplifter",
-   "link": "https://www.abc.net.au/news/2026-12-29/video-shows-citizens-arrest-far-north-queensland/107543528",
-   "published": "2026-12-29T08:11:24+00:00",
-   "image": "https://live-production.wcms.abc-cdn.net.au/f2ce8d0f129f391e91dda9998ebb1072?impolicy=wcms_crop_resize&cropH=453&cropW=805&xPos=0&yPos=63&width=862&height=485",
-   "source": "ABC News (Australia)",
-   "section": "asia-pacific",
-   "summary": "A 31-year-old is due to face court next month accused of assaulting an alleged shoplifter while restraining him outside a Far North Queensland cafe."
-  },
-  {
-   "title": "Sister of victim in Setagaya family murder case speaks of grief 26 years on",
-   "link": "https://www.japantimes.co.jp/news/2026/12/29/japan/crime-legal/sister-setagaya-murder-grief/",
-   "published": "2026-12-29T08:10:00+00:00",
-   "image": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/29/581690.jpg",
-   "source": "The Japan Times",
-   "section": "asia-pacific",
-   "summary": "Mikio Miyazawa, his wife, Yasuko, their daughter, Niina, and their son, Rei, were killed at their home in the high-profile case that remains unsolved."
-  },
-  {
-   "title": "Japan preparing for rollout of entry screening system for foreign nationals",
-   "link": "https://www.japantimes.co.jp/news/2026/12/29/japan/society/jesta-entry-screening-system/",
-   "published": "2026-12-29T08:09:00+00:00",
-   "image": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/29/581660.jpg",
-   "source": "The Japan Times",
-   "section": "asia-pacific",
-   "summary": "The new system is intended to tighten the country's immigration controls while streamlining procedures."
-  },
-  {
-   "title": "Watch: People elated and dancing in Miami's Little Havana",
-   "link": "https://www.bbc.co.uk/news/videos/ck5yy00gl0r1o?at_medium=RSS&at_campaign=rss",
-   "published": "2026-12-29T08:06:39+00:00",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8a42/live/986497b0-0346-11f2-83aa-1be806eb3ef7.jpg",
-   "source": "BBC News: Latin America",
-   "section": "americas",
-   "summary": "BBC correspondent Samira Hussain reported from Miami's Little Havana as people celebrated the US launching strikes on Cuba."
-  },
-  {
-   "title": "SCMP Plus\u2019 year in review 2026: artificial intelligence",
-   "link": "https://www.scmp.com/plus/economy/china-economy/article/3378492/scmp-plus-year-review-2026-artificial-intelligence",
-   "published": "2026-12-29T08:00:06+00:00",
-   "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/17/c9c3f20b-6902-47c9-8f77-66d7b83c0acc_7be9e314.jpg?itok=LLKAN9Gy&v=1797500977",
-   "source": "South China Morning Post: World",
-   "section": "americas",
-   "summary": "Artificial intelligence (AI) moved out of the research lab and into the real world in 2026 as start-ups went from chasing benchmark scores to facing financial reality. \u2026"
-  },
-  {
-   "title": "Quick hits: A graceful grab, a shelled sitter and a Green freeze",
-   "link": "https://www.abc.net.au/news/2026-12-29/quick-hits-australia-new-zealand-boxing-day-test-day-four/107542802",
-   "published": "2026-12-29T07:58:36+00:00",
-   "image": "https://live-production.wcms.abc-cdn.net.au/1eb4220de948929548dbf39a0bbf201d?impolicy=wcms_crop_resize&cropH=450&cropW=800&xPos=0&yPos=16&width=862&height=485",
-   "source": "ABC News (Australia)",
-   "section": "asia-pacific",
-   "summary": "Two of the world's best fielders have contrasting fortunes in the cordon, Cam Green can't move and Steve Smith hurts himself while marking centre. Here are the quick hits from day four of the Boxing Day Test."
-  },
-  {
-   "title": "Lucas Wong, Ning Chang and Tsao Jui-yuan on \u2018A Time,\u2019 a Boy Frozen at 18 and the Friends Who Grow Old Without Him",
-   "link": "https://variety.com/2026/tv/news/lucas-wong-ning-chang-tsao-jui-yuan-a-time-1236985440/",
-   "published": "2026-12-29T07:58:03+00:00",
-   "image": "https://variety.com/wp-content/uploads/2026/12/A-Time.jpg",
-   "source": "Variety",
-   "section": "entertainment",
-   "summary": "The boy Lucas Wong plays in \u201cA Time\u201d is 18, adored by everyone around him and about to dive into a swimming pool with no water in it. He will spend the next four decades in a coma. As first acting jobs go, it is a lot to take on. \u201cI honestly hadn\u2019t given it"
-  },
-  {
-   "title": "Sony cracks down on viral AI-generated \u2018Demon Slayer\u2019 fan movie",
-   "link": "https://www.japantimes.co.jp/culture/2026/12/29/entertainment-news/sony-demon-slayer-ai-movie/",
-   "published": "2026-12-29T07:55:00+00:00",
-   "image": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/29/581626.jpg",
-   "source": "The Japan Times",
-   "section": "asia-pacific",
-   "summary": "A fan used storylines from the manga series' completed arc to produce an imagined sequel to the blockbuster hit anime released in 2025."
-  },
-  {
-   "title": "How did Chinese social media users respond to the US air strike on Cuba?",
-   "link": "https://www.scmp.com/news/china/diplomacy/article/3379657/how-did-chinese-social-media-users-respond-us-air-strike-cuba",
-   "published": "2026-12-29T07:53:36+00:00",
-   "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/29/9a9c90dc-e2ef-4356-96ca-878f4c2989ac_e9f6c9ff.jpg?itok=0JyaTOgv&v=1798530810",
-   "source": "South China Morning Post: World",
-   "section": "americas",
-   "summary": "Chinese social media has been flooded with condemnation of Washington and expressions of solidarity with Havana after the US military strikes on Cuba. At the same time, some commenters have suggested that Beijing should go beyond diplomatic condemnation to support partner countries facing military pressure from the\u2026"
-  },
-  {
-   "title": "Malaysia\u2019s Anwar rules out Zahid return as deputy PM, offers new role",
-   "link": "https://www.aljazeera.com/news/2026/12/29/malaysias-anwar-rules-out-zahid-return-as-deputy-pm-offers-new-role?traffic_source=rss",
-   "published": "2026-12-29T07:52:57+00:00",
-   "image": "",
-   "source": "Al Jazeera",
-   "section": "asia-pacific",
-   "summary": "Leader of the Barisan Nasional coalition offered role as minister in the Prime Minister's Department, Anwar says."
-  },
-  {
-   "title": "Prices of 4,445 food and drink products set to rise in first quarter of 2027",
-   "link": "https://www.japantimes.co.jp/business/2026/12/29/economy/japan-food-prices-hike-january-march/",
-   "published": "2026-12-29T07:50:00+00:00",
-   "image": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/29/581653.jpg",
-   "source": "The Japan Times",
-   "section": "asia-pacific",
-   "summary": "Through the whole of 2026, the total number of items whose prices rose reached 20,368, surpassing 20,000 for the second consecutive year."
   }
  ]
 }
