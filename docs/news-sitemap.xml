@@ -2,6 +2,30 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://worldnewswirepress.com/kashmir-avalanche-teenager-rescued-alive-five-days-gurez-death-toll-72-january-1-2027.html</loc>
+    <news:news>
+      <news:publication><news:name>World Newswire Press</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2027-01-01T19:53:00+00:00</news:publication_date>
+      <news:title>Five Days Under the Snow, and He Was Alive: Kashmir Rescuers Save a Teenager as the Avalanche Toll Hits 72</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://worldnewswirepress.com/rose-bowl-2027-postponed-saturday-january-2-texas-wake-forest-los-angeles-storm-flooding.html</loc>
+    <news:news>
+      <news:publication><news:name>World Newswire Press</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2027-01-01T19:53:00+00:00</news:publication_date>
+      <news:title>The Rose Bowl Has Never Been Postponed Like This: Floods Push Texas vs. Wake Forest to Saturday</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://worldnewswirepress.com/manhattan-east-village-box-truck-explosion-eight-injured-portable-stove-january-1-2027.html</loc>
+    <news:news>
+      <news:publication><news:name>World Newswire Press</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2027-01-01T19:53:00+00:00</news:publication_date>
+      <news:title>A Parked Truck Blew Up in Manhattan on New Year’s Day. Eight People Are Hurt, and Police Sources Say It Looks Like an Accident</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://worldnewswirepress.com/california-supreme-court-blocks-newsom-death-row-commutations-382-inmates-167-commuted-december-31-2026.html</loc>
     <news:news>
       <news:publication><news:name>World Newswire Press</news:name><news:language>en</news:language></news:publication>
@@ -119,14 +143,6 @@
       <news:publication><news:name>World Newswire Press</news:name><news:language>en</news:language></news:publication>
       <news:publication_date>2026-12-30T23:51:00+00:00</news:publication_date>
       <news:title>Snapchat’s Owner Will Pay at Least $350 Million Over Teen Safety, and Kids Will Get a 90-Minute Daily Limit</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://worldnewswirepress.com/california-storm-flooding-san-anselmo-yosemite-closed-los-angeles-rose-parade-december-30-2026.html</loc>
-    <news:news>
-      <news:publication><news:name>World Newswire Press</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-30T19:52:00+00:00</news:publication_date>
-      <news:title>‘Almost a Month’ of Rain in One Day: Monster Storm Floods Northern California, Shuts Yosemite and Heads for Los Angeles</news:title>
     </news:news>
   </url>
 </urlset>
