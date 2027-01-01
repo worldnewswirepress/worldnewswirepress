@@ -14,6 +14,10 @@
  "out": "docs/linkinbio.html",
  "buttons": [
   {
+   "label": "Hello, 2027: watch the world ring it in",
+   "url": "new-year-2027-around-the-world-kiribati-sydney-nairobi-lagos-accra-rio.html"
+  },
+  {
    "label": "Read today's world news",
    "url": "index.html"
   },
