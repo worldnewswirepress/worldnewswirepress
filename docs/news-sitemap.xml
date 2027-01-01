@@ -2,6 +2,14 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://worldnewswirepress.com/us-israel-strike-iran-operation-true-alliance-tehran-mashhad-january-1-2027.html</loc>
+    <news:news>
+      <news:publication><news:name>World Newswire Press</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2027-01-01T23:50:00+00:00</news:publication_date>
+      <news:title>The War Is Back On: U.S. and Israel Launch Major New Strikes on Iran, and Iran Fires Missiles in Return</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://worldnewswirepress.com/kashmir-avalanche-teenager-rescued-alive-five-days-gurez-death-toll-72-january-1-2027.html</loc>
     <news:news>
       <news:publication><news:name>World Newswire Press</news:name><news:language>en</news:language></news:publication>
@@ -127,22 +135,6 @@
       <news:publication><news:name>World Newswire Press</news:name><news:language>en</news:language></news:publication>
       <news:publication_date>2026-12-31T03:50:00+00:00</news:publication_date>
       <news:title>‘Many People Chose to Look the Other Way’: New Mexico’s Epstein Report Details Decades of Missed Warnings at Zorro Ranch</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://worldnewswirepress.com/rose-parade-2027-postponed-january-2-storm-pasadena-first-weather-postponement-december-30-2026.html</loc>
-    <news:news>
-      <news:publication><news:name>World Newswire Press</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-30T23:51:00+00:00</news:publication_date>
-      <news:title>For the First Time Ever, Weather Pushes Back the Rose Parade: It Moves to Saturday as a Powerful Storm Nears Pasadena</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://worldnewswirepress.com/snap-snapchat-350-million-settlement-39-attorneys-general-teen-safety-90-minute-limit-december-30-2026.html</loc>
-    <news:news>
-      <news:publication><news:name>World Newswire Press</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-30T23:51:00+00:00</news:publication_date>
-      <news:title>Snapchat’s Owner Will Pay at Least $350 Million Over Teen Safety, and Kids Will Get a 90-Minute Daily Limit</news:title>
     </news:news>
   </url>
 </urlset>
