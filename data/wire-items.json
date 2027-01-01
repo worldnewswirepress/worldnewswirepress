@@ -2,6 +2,24 @@
  "_note": "Last good wire items, so a run where every feed fails does not blank the site. Rewritten by wire.py every run.",
  "items": [
   {
+   "title": "2026 U.S. Box Office Ends With $10.6B, +17% From \u201925 & Best Since 2019; Disney Led With $2.4B",
+   "link": "https://deadline.com/2027/01/2026-box-office-u-s-final-1237261234/",
+   "published": "2027-01-01T19:50:06+00:00",
+   "image": "https://deadline.com/wp-content/uploads/2026/12/Avengers-Doomsday-The-Super-Mario-Galaxy-Movie-The-Odyssey-Michael.jpg",
+   "source": "Deadline",
+   "section": "entertainment",
+   "summary": "The U.S./Canada box office is wrapping up the year with $10.6 billion, +17%, per Rentrak this morning. As we told you all along, that\u2019s the best year since 2019\u2019s $11.4M, and possibly the eighth best annual gross the North American box office has ever seen. A more finite figure is coming soon which will determine"
+  },
+  {
+   "title": "North Carolina $134,748 family loan dispute sent for new trial over nine-member jury verdict",
+   "link": "https://timesofindia.indiatimes.com/world/us/a-north-carolina-man-lent-his-late-wifes-elderly-aunt-and-uncle-134748-and-took-the-aunts-share-of-150-acres-as-security-he-later-said-they-owed-over-three-times-as-much-and-judges-have-now-ordered-a-new-trial/articleshow/137233447.cms",
+   "published": "2027-01-01T19:37:30+00:00",
+   "image": "https://timesofindia.indiatimes.com/photo/137233447.cms",
+   "source": "The Times of India: World",
+   "section": "asia-pacific",
+   "summary": ""
+  },
+  {
    "title": "MCC lets aspirants who quit seats re-enter NEET-PG Round 3",
    "link": "https://timesofindia.indiatimes.com/india/mcc-lets-aspirants-who-quit-seats-re-enter-neet-pg-round-3/articleshow/137233420.cms",
    "published": "2027-01-01T19:36:42+00:00",
@@ -20214,51 +20232,6 @@
    "source": "Religion News Service",
    "section": "faith-culture",
    "summary": "(RNS) \u2014 When opposing his policies, the bishops have avoided personally attacking Trump or trying to mobilize their flock to push for changes in policy."
-  },
-  {
-   "title": "Green hints at reason for failure to convert Test starts",
-   "link": "https://www.abc.net.au/news/2026-12-30/cricket-australia-new-zealand-boxing-day-test-cameron-green/107544404",
-   "published": "2026-12-29T19:51:28+00:00",
-   "image": "https://live-production.wcms.abc-cdn.net.au/9540559ced992958a7354044f160b9a3?impolicy=wcms_crop_resize&cropH=1729&cropW=3073&xPos=0&yPos=201&width=862&height=485",
-   "source": "ABC News (Australia)",
-   "section": "asia-pacific",
-   "summary": "After wasting another promising start with the bat, Cameron Green suggests why he has missed out on posting a big score in the Test series against New Zealand."
-  },
-  {
-   "title": "Historic French paper mill keeps centuries-old craft alive",
-   "link": "https://www.euronews.com/video/2026/12/29/historic-french-paper-mill-keeps-centuries-old-craft-alive",
-   "published": "2026-12-29T19:48:10+00:00",
-   "image": "",
-   "source": "Euronews",
-   "section": "europe",
-   "summary": "The Richard-de-Bas mill in central France preserves 15th-century papermaking, using plant pulp and petals for sheets famed by artists and historic documents."
-  },
-  {
-   "title": "Wildlife hospital treating up to 300 animals a day as demand surges",
-   "link": "https://www.abc.net.au/news/2026-12-30/wildlife-hospital-wacol-demand-rise-injured-animals/107474822",
-   "published": "2026-12-29T19:47:50+00:00",
-   "image": "https://live-production.wcms.abc-cdn.net.au/e4b20af933e2f3985fe7c6bf15ceda02?impolicy=wcms_crop_resize&cropH=2813&cropW=5000&xPos=0&yPos=260&width=862&height=485",
-   "source": "ABC News (Australia)",
-   "section": "asia-pacific",
-   "summary": "A frog with a fractured femur is among the unique cases treated at this wildlife hospital, where the influx of animals needing care is putting pressure on frontline workers."
-  },
-  {
-   "title": "SiriusXM\u2019s Annual \u2018Toast to the Hosts\u2019 Brunch, in Partnership With Variety, to Celebrate Podcasting\u2019s Biggest Names During Golden Globes Weekend",
-   "link": "https://variety.com/2026/biz/news/siriusxm-annual-toast-to-the-hosts-podcasting-brunch-1236985396/",
-   "published": "2026-12-29T19:46:52+00:00",
-   "image": "https://variety.com/wp-content/uploads/2026/12/siriusxm-ea-2.png",
-   "source": "Variety",
-   "section": "entertainment",
-   "summary": "In partnership with Variety, SiriusXM will host its second annual Toast to the Hosts brunch celebrating some of the biggest names in podcasting on Jan. 9 in Los Angeles. The intimate, invite-only gathering will kick off Golden Globes weekend. \u2026"
-  },
-  {
-   "title": "SpaceX made Future Ventures\u2019 investors a lot of money. Now they want more.",
-   "link": "https://techcrunch.com/2026/12/29/spacex-made-future-ventures-investors-a-lot-of-money-now-they-want-more/",
-   "published": "2026-12-29T19:44:30+00:00",
-   "image": "",
-   "source": "TechCrunch",
-   "section": "tech",
-   "summary": "Steve Jurvetson and Maryanna Saenko have made their Future Ventures investors a lot of money, largely thanks to SpaceX. And although plenty more people now want in, the two are keeping their new fund small and pouring it into big swings like chips made with atoms and a universal flu vaccine."
   }
  ]
 }
