@@ -2,6 +2,22 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://worldnewswirepress.com/pakistan-noshki-balochistan-drone-attack-18-soldiers-killed-23-total-december-31-2026.html</loc>
+    <news:news>
+      <news:publication><news:name>World Newswire Press</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2027-01-01T03:49:00+00:00</news:publication_date>
+      <news:title>Armed Drones Hit a Pakistani Border Post, Killing 18 Soldiers on the Last Day of 2026</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://worldnewswirepress.com/altadena-tornado-flips-rv-eaton-fire-survivor-neil-smith-new-years-eve-storm-2026.html</loc>
+    <news:news>
+      <news:publication><news:name>World Newswire Press</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2027-01-01T03:49:00+00:00</news:publication_date>
+      <news:title>He Lost His Home in the Eaton Fire. On New Year’s Eve, a Tornado Flipped the RV He Was Standing In</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://worldnewswirepress.com/trump-raises-canada-car-auto-parts-tariffs-35-percent-carney-entirely-unjustified-december-31-2026.html</loc>
     <news:news>
       <news:publication><news:name>World Newswire Press</news:name><news:language>en</news:language></news:publication>
@@ -95,14 +111,6 @@
       <news:publication><news:name>World Newswire Press</news:name><news:language>en</news:language></news:publication>
       <news:publication_date>2026-12-30T13:55:00+00:00</news:publication_date>
       <news:title>Russia and Ukraine Swap 350 Prisoners Each, Hours After a 55-Missile Barrage and Just Before a New Year Truce</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://worldnewswirepress.com/russia-ballistic-missiles-kyiv-boryspil-hours-before-new-year-ceasefire-december-30-2026.html</loc>
-    <news:news>
-      <news:publication><news:name>World Newswire Press</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-30T03:50:00+00:00</news:publication_date>
-      <news:title>Russian Missiles Hit Kyiv Hours Before a New Year Truce, Killing One Person Near the Capital</news:title>
     </news:news>
   </url>
 </urlset>
