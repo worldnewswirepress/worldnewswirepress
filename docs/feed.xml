@@ -6,8 +6,20 @@
 <atom:link href="https://worldnewswirepress.com/feed.xml" rel="self" type="application/rss+xml"/>
 <description>Giving the world a voice. World news from every region.</description>
 <language>en</language>
-<lastBuildDate>Fri, 01 Jan 2027 23:40:18 +0000</lastBuildDate>
+<lastBuildDate>Fri, 01 Jan 2027 23:51:17 +0000</lastBuildDate>
 <image><url>https://worldnewswirepress.com/img/logo-512.png</url><title>World Newswire Press</title><link>https://worldnewswirepress.com/</link></image>
+<item>
+<title>The War Is Back On: U.S. and Israel Launch Major New Strikes on Iran, and Iran Fires Missiles in Return</title>
+<link>https://worldnewswirepress.com/us-israel-strike-iran-operation-true-alliance-tehran-mashhad-january-1-2027.html</link>
+<guid isPermaLink="true">https://worldnewswirepress.com/us-israel-strike-iran-operation-true-alliance-tehran-mashhad-january-1-2027.html</guid>
+<pubDate>Fri, 01 Jan 2027 23:50:00 +0000</pubDate>
+<dc:creator>By the World Desk, World Newswire Press</dc:creator>
+<category>Middle East</category>
+<description>Explosions were reported from Tehran to Mashhad. Trump threatens far worse if Iran hits the region’s energy supply. Should Congress step in?</description>
+<media:content url="https://worldnewswirepress.com/img/iran-strikes-resume-wnp-photo-web.jpg" medium="image" type="image/jpeg">
+<media:credit>Photo: Farzaaaad2000, CC BY-SA 3.0, via Wikimedia Commons (file photo)</media:credit>
+</media:content>
+</item>
 <item>
 <title>Five Days Under the Snow, and He Was Alive: Kashmir Rescuers Save a Teenager as the Avalanche Toll Hits 72</title>
 <link>https://worldnewswirepress.com/kashmir-avalanche-teenager-rescued-alive-five-days-gurez-death-toll-72-january-1-2027.html</link>
@@ -354,18 +366,6 @@
 <description>She got as far as the line between two countries. Containers blocked the gate. Is this the end of her return, or only the first attempt?</description>
 <media:content url="https://worldnewswirepress.com/img/hasina-turned-back-wnp-photo-web.jpg" medium="image" type="image/jpeg">
 <media:credit>Photo: DelwarHossain, CC BY-SA 4.0, via Wikimedia Commons (Gopalganj, 2023; file photo)</media:credit>
-</media:content>
-</item>
-<item>
-<title>Sheikh Hasina Lands in Kolkata and Heads for the Border, Her Party Says, as Bangladesh Sends In the Army</title>
-<link>https://worldnewswirepress.com/sheikh-hasina-lands-kolkata-petrapole-border-bangladesh-army-jashore-december-28-2026.html</link>
-<guid isPermaLink="true">https://worldnewswirepress.com/sheikh-hasina-lands-kolkata-petrapole-border-bangladesh-army-jashore-december-28-2026.html</guid>
-<pubDate>Mon, 28 Dec 2026 03:50:00 +0000</pubDate>
-<dc:creator>By the World Desk, World Newswire Press</dc:creator>
-<category>Asia-Pacific</category>
-<description>A death sentence is waiting on the other side. A police officer is dead and the crossing is shut. Will she really go through with it?</description>
-<media:content url="https://worldnewswirepress.com/img/hasina-border-wnp-photo-web.jpg" medium="image" type="image/jpeg">
-<media:credit>Photo: Prince ovy, CC BY-SA 4.0, via Wikimedia Commons (Benapole border crossing, 2022; file photo)</media:credit>
 </media:content>
 </item>
 </channel>
