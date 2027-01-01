@@ -6,8 +6,20 @@
 <atom:link href="https://worldnewswirepress.com/feed.xml" rel="self" type="application/rss+xml"/>
 <description>Giving the world a voice. World news from every region.</description>
 <language>en</language>
-<lastBuildDate>Fri, 01 Jan 2027 03:50:48 +0000</lastBuildDate>
+<lastBuildDate>Fri, 01 Jan 2027 07:46:03 +0000</lastBuildDate>
 <image><url>https://worldnewswirepress.com/img/logo-512.png</url><title>World Newswire Press</title><link>https://worldnewswirepress.com/</link></image>
+<item>
+<title>Hello, 2027: How the World Rang In the New Year, From Kiribati to Kenya to Copacabana</title>
+<link>https://worldnewswirepress.com/new-year-2027-around-the-world-kiribati-sydney-nairobi-lagos-accra-rio.html</link>
+<guid isPermaLink="true">https://worldnewswirepress.com/new-year-2027-around-the-world-kiribati-sydney-nairobi-lagos-accra-rio.html</guid>
+<pubDate>Fri, 01 Jan 2027 07:45:00 +0000</pubDate>
+<dc:creator>By the World Desk, World Newswire Press</dc:creator>
+<category>Faith &amp; Culture</category>
+<description>Fireworks over Sydney, 108 temple bells in Japan, overnight prayers in Kenya and Ghana, flowers in the sea at Rio. Watch the trip around the globe, and find Happy New Year in your language.</description>
+<media:content url="https://worldnewswirepress.com/img/new-year-2027-world-wnp-photo-web.jpg" medium="image" type="image/jpeg">
+<media:credit>Illustration: World Newswire Press. Earth imagery: NASA, public domain</media:credit>
+</media:content>
+</item>
 <item>
 <title>Armed Drones Hit a Pakistani Border Post, Killing 18 Soldiers on the Last Day of 2026</title>
 <link>https://worldnewswirepress.com/pakistan-noshki-balochistan-drone-attack-18-soldiers-killed-23-total-december-31-2026.html</link>
@@ -354,18 +366,6 @@
 <description>Israel killed the last two men who held this job. Hezbollah has not said a word yet. Does the June ceasefire survive the night?</description>
 <media:content url="https://worldnewswirepress.com/img/hezbollah-chief-strike-wnp-photo-web.jpg" medium="image" type="image/jpeg">
 <media:credit>Photo: Vyacheslav Argenberg, CC BY 4.0, via Wikimedia Commons (Beirut, with the hills of Mount Lebanon behind it (file photo))</media:credit>
-</media:content>
-</item>
-<item>
-<title>Falling Missile Debris Kills Two Women in Riyadh, and a Drone Hits a School Full of Displaced Families in Yemen</title>
-<link>https://worldnewswirepress.com/riyadh-missile-debris-kills-two-women-houthi-taiz-school-drone-strike-december-26-2026.html</link>
-<guid isPermaLink="true">https://worldnewswirepress.com/riyadh-missile-debris-kills-two-women-houthi-taiz-school-drone-strike-december-26-2026.html</guid>
-<pubDate>Sat, 26 Dec 2026 19:56:00 +0000</pubDate>
-<dc:creator>By the World Desk, World Newswire Press</dc:creator>
-<category>Middle East</category>
-<description>Saudi defenses stopped the missile. What fell from the sky still killed two people. Is this war about to get bigger?</description>
-<media:content url="https://worldnewswirepress.com/img/riyadh-missile-debris-wnp-photo-web.jpg" medium="image" type="image/jpeg">
-<media:credit>Photo: B.alotaby, CC BY-SA 4.0, via Wikimedia Commons (The Riyadh skyline with the Kingdom Centre tower (file photo))</media:credit>
 </media:content>
 </item>
 </channel>
