@@ -716,5 +716,11 @@
   "source": "https://visibleearth.nasa.gov/collection/1484/blue-marble",
   "license": "Original artwork using public domain NASA imagery",
   "caption": "The Earth at night as 2027 begins"
+ },
+ "img/tell-your-2027-story-wnp-cover.jpg": {
+  "credit": "Illustration: World Newswire Press; Earth imagery NASA, public domain",
+  "source": "https://visibleearth.nasa.gov/collection/1484/blue-marble",
+  "license": "Original artwork using public domain NASA imagery",
+  "caption": "Your news, in your language"
  }
 }
