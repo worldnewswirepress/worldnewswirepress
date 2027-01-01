@@ -2,18 +2,18 @@
 
 Rewritten by wire.py on every run. Plain English: which feeds answered on the latest run, which were dropped and why, and which of our stories are being held.
 
-Latest run: 2027-01-01 08:22 UTC. Feeds answering: 39 of 40. Wire items on the site: 2366.
+Latest run: 2027-01-01 13:53 UTC. Feeds answering: 39 of 40. Wire items on the site: 2293.
 
-Story pages (trial, STORY_PAGES = True): 195 live in docs/s/ (84 written or updated this run, 16 removed because their headline left the wire).
+Story pages (trial, STORY_PAGES = True): 186 live in docs/s/ (186 written or updated this run, 145 removed because their headline left the wire).
 
 | Feed | Section | Result | Items | With photo |
 |---|---|---|---|---|
-| BBC News: World | world | ok | 37 | 37 |
+| BBC News: World | world | ok | 39 | 39 |
 | BBC News: US & Canada | americas | ok | 24 | 24 |
 | BBC News: Latin America | americas | ok | 18 | 18 |
-| BBC News: Europe | europe | ok | 23 | 23 |
+| BBC News: Europe | europe | ok | 25 | 25 |
 | BBC News: Africa | africa | ok | 31 | 31 |
-| BBC News: Middle East | middle-east | ok | 30 | 30 |
+| BBC News: Middle East | middle-east | ok | 31 | 31 |
 | BBC News: Asia | asia-pacific | ok | 17 | 17 |
 | BBC News: Business | business | ok | 51 | 51 |
 | BBC News: Entertainment & Arts | entertainment | ok | 24 | 24 |
@@ -36,7 +36,7 @@ Story pages (trial, STORY_PAGES = True): 195 live in docs/s/ (84 written or upda
 | South China Morning Post: World | world | ok | 50 | 50 |
 | South China Morning Post: Asia | asia-pacific | ok | 50 | 50 |
 | The Times of India: World | world | ok | 20 | 20 |
-| The Times of India: Top Stories | asia-pacific | ok | 45 | 0 |
+| The Times of India: Top Stories | asia-pacific | ok | 46 | 0 |
 | The Japan Times | asia-pacific | ok | 30 | 30 |
 | CNBC: World Markets | business | ok | 30 | 0 |
 | Variety | entertainment | ok | 10 | 10 |
