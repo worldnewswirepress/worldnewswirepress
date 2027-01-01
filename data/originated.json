@@ -2,6 +2,26 @@
  "_note": "Our own stories. wire.py reads this list. A story appears on the site ONLY if signed_off_by is filled in and its embargo time (UTC, or null) has passed. kind: story | release. sponsored: true puts a SPONSORED label on every card and in the RSS title. lead: true makes it the homepage lead. Every image needs photo_credit, and its license is recorded in data/image-credits.json.",
  "articles": [
   {
+   "url": "us-israel-strike-iran-operation-true-alliance-tehran-mashhad-january-1-2027.html",
+   "kind": "story",
+   "section": "middle-east",
+   "tag": "Middle East",
+   "lead": false,
+   "title": "The War Is Back On: U.S. and Israel Launch Major New Strikes on Iran, and Iran Fires Missiles in Return",
+   "dek": "Explosions were reported from Tehran to Mashhad. Trump threatens far worse if Iran hits the region’s energy supply. Should Congress step in?",
+   "image": "img/iran-strikes-resume-wnp-photo-web.jpg",
+   "image_alt": "City lights across Tehran at night under an orange sky, with the Milad Tower in the distance",
+   "photo_credit": "Photo: Farzaaaad2000, CC BY-SA 3.0, via Wikimedia Commons (file photo)",
+   "social_image": "img/iran-strikes-resume-wnp-photo-card.jpg",
+   "date": "2027-01-01",
+   "published": "2027-01-01T23:50:00+00:00",
+   "byline": "By the World Desk, World Newswire Press",
+   "byline_short": "World Desk",
+   "signed_off_by": "Terry Bryant (Breaking News Desk standing sign-off)",
+   "embargo": null,
+   "sponsored": false
+  },
+  {
    "url": "kashmir-avalanche-teenager-rescued-alive-five-days-gurez-death-toll-72-january-1-2027.html",
    "kind": "story",
    "section": "asia-pacific",
