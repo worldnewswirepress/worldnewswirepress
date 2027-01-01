@@ -722,5 +722,29 @@
   "source": "https://visibleearth.nasa.gov/collection/1484/blue-marble",
   "license": "Original artwork using public domain NASA imagery",
   "caption": "Your news, in your language"
+ },
+ "img/uk-cigarette-ban-wnp-photo-web.jpg": {
+  "credit": "European Commission",
+  "source": "https://commons.wikimedia.org/wiki/File:A_stack_of_5_cigarettes.jpg",
+  "license": "CC BY 4.0",
+  "caption": "Cigarettes, July 1, 2019 (file photo)"
+ },
+ "img/uk-cigarette-ban-wnp-photo-card.jpg": {
+  "credit": "European Commission",
+  "source": "https://commons.wikimedia.org/wiki/File:A_stack_of_5_cigarettes.jpg",
+  "license": "CC BY 4.0",
+  "caption": "Cigarettes, July 1, 2019 (file photo)"
+ },
+ "img/newsom-death-row-wnp-photo-web.jpg": {
+  "credit": "UK Government",
+  "source": "https://commons.wikimedia.org/wiki/File:Governor_Gavin_Newsom_in_2025.jpg",
+  "license": "CC BY 4.0",
+  "caption": "California Governor Gavin Newsom in New York, September 23, 2025 (file photo)"
+ },
+ "img/newsom-death-row-wnp-photo-card.jpg": {
+  "credit": "UK Government",
+  "source": "https://commons.wikimedia.org/wiki/File:Governor_Gavin_Newsom_in_2025.jpg",
+  "license": "CC BY 4.0",
+  "caption": "California Governor Gavin Newsom in New York, September 23, 2025 (file photo)"
  }
 }
