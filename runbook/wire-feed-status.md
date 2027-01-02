@@ -2,9 +2,9 @@
 
 Rewritten by wire.py on every run. Plain English: which feeds answered on the latest run, which were dropped and why, and which of our stories are being held.
 
-Latest run: 2027-01-02 13:55 UTC. Feeds answering: 39 of 40. Wire items on the site: 2048.
+Latest run: 2027-01-02 14:30 UTC. Feeds answering: 38 of 40. Wire items on the site: 2051.
 
-Story pages (trial, STORY_PAGES = True): 190 live in docs/s/ (190 written or updated this run, 1 removed because their headline left the wire).
+Story pages (trial, STORY_PAGES = True): 187 live in docs/s/ (135 written or updated this run, 28 removed because their headline left the wire).
 
 | Feed | Section | Result | Items | With photo |
 |---|---|---|---|---|
@@ -28,7 +28,7 @@ Story pages (trial, STORY_PAGES = True): 190 live in docs/s/ (190 written or upd
 | DW: Business | business | ok | 20 | 0 |
 | France 24: World | world | ok | 24 | 22 |
 | France 24: Africa | africa | ok | 30 | 29 |
-| France 24: Middle East | middle-east | ok | 30 | 30 |
+| France 24: Middle East | middle-east | dropped (HTTP 403) | 0 | 0 |
 | CBC News: World | world | dropped (TimeoutError) | 0 | 0 |
 | Euronews | europe | ok | 50 | 0 |
 | Africanews | africa | ok | 50 | 50 |
