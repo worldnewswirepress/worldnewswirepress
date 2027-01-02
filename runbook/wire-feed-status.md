@@ -2,9 +2,9 @@
 
 Rewritten by wire.py on every run. Plain English: which feeds answered on the latest run, which were dropped and why, and which of our stories are being held.
 
-Latest run: 2027-01-02 03:43 UTC. Feeds answering: 39 of 40. Wire items on the site: 2181.
+Latest run: 2027-01-02 04:02 UTC. Feeds answering: 39 of 40. Wire items on the site: 2187.
 
-Story pages (trial, STORY_PAGES = True): 195 live in docs/s/ (149 written or updated this run, 74 removed because their headline left the wire).
+Story pages (trial, STORY_PAGES = True): 200 live in docs/s/ (200 written or updated this run, 11 removed because their headline left the wire).
 
 | Feed | Section | Result | Items | With photo |
 |---|---|---|---|---|
@@ -35,7 +35,7 @@ Story pages (trial, STORY_PAGES = True): 195 live in docs/s/ (149 written or upd
 | ABC News (Australia) | asia-pacific | ok | 25 | 25 |
 | South China Morning Post: World | world | ok | 50 | 50 |
 | South China Morning Post: Asia | asia-pacific | ok | 50 | 50 |
-| The Times of India: World | world | ok | 20 | 20 |
+| The Times of India: World | world | ok | 20 | 19 |
 | The Times of India: Top Stories | asia-pacific | ok | 46 | 0 |
 | The Japan Times | asia-pacific | ok | 30 | 30 |
 | CNBC: World Markets | business | ok | 30 | 0 |
