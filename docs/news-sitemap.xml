@@ -2,6 +2,22 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://worldnewswirepress.com/iran-bans-oil-tankers-gulf-terminals-qatar-ras-laffan-ports-suspended-undersea-cables-january-2-2027.html</loc>
+    <news:news>
+      <news:publication><news:name>World Newswire Press</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2027-01-02T13:54:00+00:00</news:publication_date>
+      <news:title>Iran Bans Oil Tankers From Gulf Terminals and Threatens Any Port That Lets Them In. Qatar Tells Every Ship to Leave</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://worldnewswirepress.com/colombia-air-strike-31-killed-la-guajira-pamplona-army-base-bombing-eln-january-1-2027.html</loc>
+    <news:news>
+      <news:publication><news:name>World Newswire Press</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2027-01-02T13:54:00+00:00</news:publication_date>
+      <news:title>Colombia’s New Year Began With 33 Dead: an Air Strike on a Drug Gang, and a Bombing That Killed Two Civilians</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://worldnewswirepress.com/is-mojtaba-khamenei-alive-trump-50-50-maybe-70-30-mashhad-bunker-strike-jalili-killed-january-2-2027.html</loc>
     <news:news>
       <news:publication><news:name>World Newswire Press</news:name><news:language>en</news:language></news:publication>
@@ -119,22 +135,6 @@
       <news:publication><news:name>World Newswire Press</news:name><news:language>en</news:language></news:publication>
       <news:publication_date>2026-12-31T19:53:00+00:00</news:publication_date>
       <news:title>The NSA Just Named the Internet Locks AI Could Help Break, and One Protects Many of the Websites You Use</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://worldnewswirepress.com/gurez-avalanche-gund-gul-sheikh-village-kashmir-31-bodies-dozens-missing-december-31-2026.html</loc>
-    <news:news>
-      <news:publication><news:name>World Newswire Press</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-31T13:52:00+00:00</news:publication_date>
-      <news:title>Avalanche Buries a Kashmir Village, and It Took Days for the World to Find Out</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://worldnewswirepress.com/trump-signs-connected-vehicle-security-act-chinese-cars-banned-until-2042.html</loc>
-    <news:news>
-      <news:publication><news:name>World Newswire Press</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-31T13:52:00+00:00</news:publication_date>
-      <news:title>Trump Signs a Law Keeping Chinese Cars Out of America Until at Least 2042</news:title>
     </news:news>
   </url>
 </urlset>
