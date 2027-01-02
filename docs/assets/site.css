@@ -346,3 +346,9 @@ img{display:block;max-width:100%;height:auto}
 
 /* Keep the full head visible in Woodland Hills story previews. */
 img[src$="assets/aaron-horton-woodland-hills-1-2026-12-12.jpg"]{object-position:50% 7%}
+
+/* Square "Make the Night Move" cover art: always show the whole cover, never cut
+   the face or the title. Wide and tall boxes get a soft blurred copy behind it. */
+.hero img[src$="make-the-night-move-cover.jpg"]{aspect-ratio:1/1;height:auto}
+:is(.shot,.thumb,.sp-ours a):has(> img[src$="make-the-night-move-cover.jpg"]){background:url(../img/dj-matari-2026/make-the-night-move-cover.jpg) center/cover}
+:is(.shot,.thumb,.sp-ours) img[src$="make-the-night-move-cover.jpg"]{object-fit:contain;-webkit-backdrop-filter:blur(16px) brightness(.5);backdrop-filter:blur(16px) brightness(.5)}
