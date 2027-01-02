@@ -638,7 +638,7 @@ def footer_block(now):
 <div class="foot-brand"><b>World Newswire Press</b>
 <p>{tag}. An independent global newsroom and wire service, part of the Newswire Hollywood media group.</p></div>
 <div><h4>Regions</h4><ul><li><a href="index.html">World</a></li>{regions}</ul></div>
-<div><h4>Coverage</h4><ul><li><a href="business.html">Business</a></li><li><a href="entertainment.html">Entertainment</a></li><li><a href="faith-culture.html">Faith &amp; Culture</a></li><li><a href="wire.html">The Wire</a></li><li><a href="feed.xml">RSS feed</a></li></ul></div>
+<div><h4>Coverage</h4><ul><li><a href="business.html">Business</a></li><li><a href="entertainment.html">Entertainment</a></li><li><a href="faith-culture.html">Faith &amp; Culture</a></li><li><a href="wire.html">The Wire</a></li><li><a href="feed.xml">RSS feed</a></li><li><a href="https://djmatari.com/newsroom.html">DJ Matari Newsroom</a></li></ul></div>
 <div><h4>Work with us</h4><ul><li><a href="pressroom.html">Press Room &amp; rates</a></li><li><a href="tips.html">Send us a tip</a></li><li><a href="partners.html">Correspondents &amp; partners</a></li><li><a href="advertise.html">Advertise</a></li></ul></div>
 <div><h4>About</h4><ul><li><a href="about.html">Our mission</a></li><li><a href="about.html#standards">Standards &amp; corrections</a></li><li><a href="privacy.html">Privacy &amp; ads</a></li><li><a href="mailto:{email}">{email}</a></li></ul></div>
 </div>
