@@ -794,5 +794,29 @@
   "source": "https://commons.wikimedia.org/wiki/File:Tehran_%26Milad_Tower_In_Night.jpg",
   "license": "CC BY-SA 3.0",
   "caption": "Tehran at night with the Milad Tower in the distance, October 20, 2008 (file photo, not from the strikes)"
+ },
+ "img/khamenei-fate-wnp-photo-web.jpg": {
+  "credit": "khamenei.ir",
+  "source": "https://commons.wikimedia.org/wiki/File:Ayatollah_Sayyid_Mojtaba_Khamenei,_10_April_2026_(cropped).jpg",
+  "license": "CC BY 4.0",
+  "caption": "Iran’s supreme leader, Mojtaba Khamenei, in a photo released by April 2026 (file photo)"
+ },
+ "img/khamenei-fate-wnp-photo-card.jpg": {
+  "credit": "khamenei.ir",
+  "source": "https://commons.wikimedia.org/wiki/File:Ayatollah_Sayyid_Mojtaba_Khamenei,_10_April_2026_(cropped).jpg",
+  "license": "CC BY 4.0",
+  "caption": "Iran’s supreme leader, Mojtaba Khamenei, in a photo released by April 2026 (file photo)"
+ },
+ "img/jetblue-fll-wnp-photo-web.jpg": {
+  "credit": "Andrewmarino (uploaded by Taxiarchos228)",
+  "source": "https://commons.wikimedia.org/wiki/File:JetBlue292Landing_Edit.jpg",
+  "license": "Free use with attribution",
+  "caption": "JetBlue Flight 292 landing in Los Angeles, September 21, 2005 (file photo, not the January 1, 2027, landing)"
+ },
+ "img/jetblue-fll-wnp-photo-card.jpg": {
+  "credit": "Andrewmarino (uploaded by Taxiarchos228)",
+  "source": "https://commons.wikimedia.org/wiki/File:JetBlue292Landing_Edit.jpg",
+  "license": "Free use with attribution",
+  "caption": "JetBlue Flight 292 landing in Los Angeles, September 21, 2005 (file photo, not the January 1, 2027, landing)"
  }
 }
