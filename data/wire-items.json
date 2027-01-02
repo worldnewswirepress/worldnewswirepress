@@ -2,10 +2,208 @@
  "_note": "Last good wire items, so a run where every feed fails does not blank the site. Rewritten by wire.py every run.",
  "items": [
   {
+   "title": "Middle East crisis live: Iran\u2019s supreme leader Mojtaba Khamenei reportedly targeted; US deploys \u2018mother of all bombs\u2019 in attacks",
+   "link": "https://www.theguardian.com/world/live/2027/jan/01/explosions-iran-tehran-cities-us-israel-military-operations",
+   "published": "2027-01-02T07:27:53+00:00",
+   "image": "https://i.guim.co.uk/img/media/a246a5c27deb475a595d1c3261ce52c010051ca3/285_0_2915_2333/master/2915.jpg?width=140&quality=85&auto=format&fit=max&s=c6c999f39be03278394e5cf2def48bd2",
+   "source": "The Guardian: Middle East",
+   "section": "middle-east",
+   "summary": "The US said it dropped the GBU-43 Massive Ordnance Air Blast munition - considered to be the military\u2019s most powerful non-nuclear bomb - on an island in the strait of Hormuz US and Israel launch airstrikes against Iran as Trump issues new threat What we know so far about the latest strikes Incoming US Senate majority\u2026"
+  },
+  {
+   "title": "What we know about US and Israel's latest strikes on Iran",
+   "link": "https://www.bbc.co.uk/news/articles/ck9ddqxx042do?at_medium=RSS&at_campaign=rss",
+   "published": "2027-01-02T07:20:17+00:00",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0698/live/19631f60-0655-11f2-83aa-1be806eb3ef7.jpg",
+   "source": "BBC News: World",
+   "section": "middle-east",
+   "summary": "US says it dropped the 'Mother of All Bombs' on Iran, reported to be their most powerful non-nuclear munition."
+  },
+  {
+   "title": "Burnham urged alternative to Iran strikes in Trump call, No 10 says",
+   "link": "https://www.bbc.co.uk/news/articles/cv4gg681zw37o?at_medium=RSS&at_campaign=rss",
+   "published": "2027-01-02T07:20:06+00:00",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e1ce/live/b1c52810-0638-11f2-b462-6bbda1ac84cb.jpg",
+   "source": "BBC News: Middle East",
+   "section": "middle-east",
+   "summary": "BBC News has been told British bases were not used in the US strikes on Friday evening."
+  },
+  {
+   "title": "Cummins fronts sandpaper forum as CEO says saga has taken a toll on players",
+   "link": "https://www.abc.net.au/news/2027-01-02/pat-cummins-part-of-sandpapergate-open-forum/107551636",
+   "published": "2027-01-02T07:16:32+00:00",
+   "image": "https://live-production.wcms.abc-cdn.net.au/1063791258000b414bbc8548fe6c17ff?impolicy=wcms_crop_resize&cropH=1905&cropW=3387&xPos=699&yPos=0&width=862&height=485",
+   "source": "ABC News (Australia)",
+   "section": "asia-pacific",
+   "summary": "Cricket Australia boss Todd Greenberg has conceded the renewed ball-tampering furore would have taken a toll on players, with Pat Cummins having now fronted the sport's truth forum."
+  },
+  {
+   "title": "The U.S. and Israel launch new joint strikes against Iran on Saturday",
+   "link": "http://www.africanews.com/2027/01/02/the-us-and-israel-launch-new-joint-strikes-against-iran-on-saturday/",
+   "published": "2027-01-02T07:13:50+00:00",
+   "image": "http://images.euronews.com/articles/stories/10/05/54/83/640x360_cmsv2_75feed59-c506-5d67-84b9-3789080df9a2-10055483.jpg?1798871054",
+   "source": "Africanews",
+   "section": "africa",
+   "summary": "The U.S. and Israel launched new joint strikes against Iran on Saturday, targeting the country's supreme leader and other senior officials, as well as military and nuclear sites, marking a return to major operations after a months-long lull in the 10-month-old war that has upended the global economy"
+  },
+  {
+   "title": "Trump says the U.S. has launched new airstrikes against Iran, as Tehran retaliates",
+   "link": "https://www.cnbc.com/2027/01/01/us-launches-airstrikes-against-iran.html",
+   "published": "2027-01-02T07:11:40+00:00",
+   "image": "",
+   "source": "CNBC: World Markets",
+   "section": "business",
+   "summary": "President Donald Trump warned Tehran the U.S. would obliterate its infrastructure if the regime retaliates by targeting regional energy assets."
+  },
+  {
+   "title": "31 killed in Colombian military strike on drug-trafficking group",
+   "link": "https://www.euronews.com/2027/01/02/31-killed-in-colombian-military-strike-on-drug-trafficking-group",
+   "published": "2027-01-02T07:02:46+00:00",
+   "image": "",
+   "source": "Euronews",
+   "section": "europe",
+   "summary": "Colombian President Abelardo De La Espriella has pledged to crack down on drug traffickers since taking office in August and has received the backing of US President Donald Trump."
+  },
+  {
+   "title": "8 tech firms who had their Green Card sponsorship suspended in 2026",
+   "link": "https://timesofindia.indiatimes.com/technology/tech-news/8-technology-companies-who-had-their-green-card-sponsorship-suspended-by-the-us-government-in-2026/articleshow/137241768.cms",
+   "published": "2027-01-02T07:00:24+00:00",
+   "image": "",
+   "source": "The Times of India: Top Stories",
+   "section": "asia-pacific",
+   "summary": "The US Department of Labor suspended PERM processing for eight technology companies in October 2026 amid investigations. Microsoft, Adobe, Cognizant, Infosys, TCS, Wipro, HCLTech and Capgemini were included in the suspension announced by authorities. \u2026"
+  },
+  {
+   "title": "Condemn loudly, act never: Why the US gets away with striking Cuba",
+   "link": "https://www.aljazeera.com/opinions/2027/1/2/condemn-loudly-act-never-why-the-us-gets-away-with-striking-cuba?traffic_source=rss",
+   "published": "2027-01-02T07:00:06+00:00",
+   "image": "",
+   "source": "Al Jazeera",
+   "section": "americas",
+   "summary": "China and Russia's reluctance to challenge Washington is giving Trump a free hand in Latin America."
+  },
+  {
+   "title": "Takaichi urges diplomacy as U.S.-Israeli strikes on Iran threaten global energy supplies",
+   "link": "https://www.japantimes.co.jp/news/2027/01/02/japan/politics/japan-takaichi-us-israel-iran-attacks/",
+   "published": "2027-01-02T06:57:00+00:00",
+   "image": "https://www.japantimes.co.jp/japantimes/uploads/images/2027/01/02/582049.JPG",
+   "source": "The Japan Times",
+   "section": "asia-pacific",
+   "summary": "The prime minister emphasized the importance of peace and stability in the Middle East for Japan's energy security."
+  },
+  {
+   "title": "Trump wants all of Latin America to do as he says",
+   "link": "https://www.aljazeera.com/opinions/2027/1/2/trump-wants-all-of-latin-america-to-do-as-he-says?traffic_source=rss",
+   "published": "2027-01-02T06:55:13+00:00",
+   "image": "",
+   "source": "Al Jazeera",
+   "section": "americas",
+   "summary": "The bombing of Cuba is the latest attempt to enforce a 200-year-old vision of US dominance over the Americas."
+  },
+  {
+   "title": "Watch: Moment strikes hit Iran, sending clouds of smoke into sky",
+   "link": "https://www.bbc.co.uk/news/videos/cw622nvrj0r2o?at_medium=RSS&at_campaign=rss",
+   "published": "2027-01-02T06:53:12+00:00",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/360a/live/de52d7c0-0678-11f2-ae2e-3b4238893bcf.jpg",
+   "source": "BBC News: World",
+   "section": "middle-east",
+   "summary": "The US and Israel launched missile and drone strikes on Friday night against Iran."
+  },
+  {
+   "title": "'Can develop 10 alternatives if Twitter pulls out of India': Vaishnaw warns tech giants",
+   "link": "https://timesofindia.indiatimes.com/india/india-can-roll-out-10-alternatives-if-twitter-shuts-down-says-ashwini-vaishnaw-says-govt-ready-to-support-companies/articleshow/137241391.cms",
+   "published": "2027-01-02T06:49:31+00:00",
+   "image": "",
+   "source": "The Times of India: Top Stories",
+   "section": "asia-pacific",
+   "summary": "Ashwini Vaishnaw said India could swiftly build at least ten homegrown alternatives if a major foreign social platform leaves. He pointed to possible Indian-made rivals to WhatsApp and Telegram in 2027, backed by sovereign digital infrastructure. \u2026"
+  },
+  {
+   "title": "Burnham urged Trump to consider \u2018alternatives\u2019 to Iran attacks in call",
+   "link": "https://www.theguardian.com/politics/2027/jan/02/burnham-urged-trump-to-consider-alternatives-to-iran-attacks-in-call",
+   "published": "2027-01-02T06:48:47+00:00",
+   "image": "https://i.guim.co.uk/img/media/94c2c64f8450bdd4d19bd704f1864a165b279cc4/401_0_4007_3205/master/4007.jpg?width=140&quality=85&auto=format&fit=max&s=d252852bfae1bd6848ce73a4e8fd56c5",
+   "source": "The Guardian: World",
+   "section": "middle-east",
+   "summary": "In a call with the US president, the prime minister reiterated the need for \u2018meaningful diplomacy\u2019, a Downing Street spokesperson said Middle East crisis live Full report: US and Israel launch airstrikes against Iran as Trump reignites conflict Andy Burnham urged Donald Trump to consider \u201call alternatives to military\u2026"
+  },
+  {
+   "title": "33 dead in Colombia as military air strike hits traffickers, rebels bomb base",
+   "link": "https://www.scmp.com/news/world/americas/article/3380115/33-dead-colombia-military-air-strike-hits-traffickers-rebels-bomb-base",
+   "published": "2027-01-02T06:45:36+00:00",
+   "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2027/01/02/75218165-c6bd-4549-af6b-0bdd4771cc5f_85c500ff.jpg?itok=xOr9mCSS&v=1798872328",
+   "source": "South China Morning Post: World",
+   "section": "americas",
+   "summary": "A military air strike on a drug trafficking group in northern Colombia on Friday killed at least 31 people, President Abelardo de la Espriella said, while an attack blamed on ELN guerrillas left two civilians dead. \u2026"
+  },
+  {
+   "title": "Police must talk to people labelled \u2018extremist\u2019, says West Midlands chief constable",
+   "link": "https://www.theguardian.com/uk-news/2027/jan/02/west-midlands-police-must-talk-to-extremists-scott-green",
+   "published": "2027-01-02T06:42:20+00:00",
+   "image": "https://i.guim.co.uk/img/media/18833b8f4ba46234f54c504d15aa9f75a52b1017/1271_0_6721_5377/master/6721.jpg?width=140&quality=85&auto=format&fit=max&s=31d6694470c40a0238f0b3bef2d0724f",
+   "source": "The Guardian: World",
+   "section": "europe",
+   "summary": "In increasingly polarised world, Scott Green argues \u2018policing without fear\u2019 involves deeper understanding of communities One of Britain\u2019s most senior chief constables has said officers must talk to people labelled \u201cextremists\u201d as they try to police an increasingly polarised society. \u2026"
+  },
+  {
+   "title": "U.S. and Israel reignite Iran conflict with wave of attacks",
+   "link": "https://www.japantimes.co.jp/news/2027/01/02/world/iran-us-israel-attacks/",
+   "published": "2027-01-02T06:38:00+00:00",
+   "image": "https://www.japantimes.co.jp/japantimes/uploads/images/2027/01/02/582048.jpg",
+   "source": "The Japan Times",
+   "section": "asia-pacific",
+   "summary": "Iran announced a \"ban\" on oil tankers docking at terminals in the Persian Gulf or Sea of Oman, effective from 5 p.m. Tehran time Saturday."
+  },
+  {
+   "title": "Gaza deaths under Israel\u2019s new government pass 100 after deadly strikes",
+   "link": "https://www.scmp.com/news/world/middle-east/article/3380114/gaza-deaths-under-israels-new-government-pass-100-after-deadly-strikes",
+   "published": "2027-01-02T06:33:19+00:00",
+   "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2027/01/02/252cf7f4-c048-4c6f-8deb-635d27570e13_c09912b6.jpg?itok=JxIrFz7e&v=1798871593",
+   "source": "South China Morning Post: World",
+   "section": "middle-east",
+   "summary": "Israeli strikes killed at least 18 people across Gaza on Friday, including seven members of the same family, health officials said. It was a stark beginning to the new year for Palestinians in the enclave and one of the deadliest days since Israel\u2019s new government was sworn in last month. \u2026"
+  },
+  {
+   "title": "Trump delivered a lethal message to Iran in defiance of new Congress",
+   "link": "https://www.abc.net.au/news/2027-01-02/the-message-behind-trump-s-strike-on-iran/107551248",
+   "published": "2027-01-02T06:28:04+00:00",
+   "image": "https://live-production.wcms.abc-cdn.net.au/3b4f86cc32aa82c802e90d6af31017c0?impolicy=wcms_crop_resize&cropH=1905&cropW=3387&xPos=0&yPos=176&width=862&height=485",
+   "source": "ABC News (Australia)",
+   "section": "asia-pacific",
+   "summary": "The global scepticism about what now drives Donald Trump's international actions \u2014 and therefore his renewed attack on Iran \u2014 is now profound."
+  },
+  {
+   "title": "The Princess of Wales's brother opposed a neighbour's plan for a 'cubist' house opposite his listed farmhouse; an inspector has now dismissed the appeal, but because of missing energy evidence rather ",
+   "link": "https://timesofindia.indiatimes.com/world/uk/the-princess-of-waless-brother-opposed-a-neighbours-plan-for-a-cubist-house-opposite-his-listed-farmhouse-an-inspector-has-now-dismissed-the-appeal-but-because-of-missing-energy-evidence-rather-than-its-looks/articleshow/137219857.cms",
+   "published": "2027-01-02T06:25:00+00:00",
+   "image": "https://timesofindia.indiatimes.com/photo/137219857.cms",
+   "source": "The Times of India: World",
+   "section": "asia-pacific",
+   "summary": ""
+  },
+  {
+   "title": "British single parent loses bid for more time to reverse \u00a320,000 home alterations",
+   "link": "https://timesofindia.indiatimes.com/world/uk/a-british-single-parent-replaced-a-slate-roof-with-concrete-tiles-and-white-window-frames-with-dark-grey-ones-the-council-wants-it-all-put-back-and-a-plea-for-more-time-over-the-20000-cost-has-now-been-refused/articleshow/137220007.cms",
+   "published": "2027-01-02T06:25:00+00:00",
+   "image": "https://timesofindia.indiatimes.com/photo/137220007.cms",
+   "source": "The Times of India: World",
+   "section": "asia-pacific",
+   "summary": ""
+  },
+  {
+   "title": "Ex-ISRO scientist Sanket Kumar clears UPSC on fourth attempt, becomes Vaishali SP",
+   "link": "https://timesofindia.indiatimes.com/life-style/people/he-worked-as-an-isro-scientist-in-sriharikota-and-failed-the-upsc-civil-services-exam-three-times-bihars-sanket-kumar-secured-rank-105-on-his-fourth-attempt-and-has-now-been-appointed-vaishali-sp/articleshow/137219832.cms",
+   "published": "2027-01-02T06:25:00+00:00",
+   "image": "",
+   "source": "The Times of India: Top Stories",
+   "section": "asia-pacific",
+   "summary": "After moving from ISRO\u2019s Sriharikota centre into policing, Sanket Kumar has been appointed Vaishali SP. The Bihar-born officer studied mechanical engineering at NIT Patna and prepared for the UPSC while working. \u2026"
+  },
+  {
    "title": "Escalation \u2018upended outlook\u2019: oil surges, bitcoin tumbles after fresh US strikes on Iran",
    "link": "https://www.scmp.com/economy/china-economy/article/3380113/escalation-upended-outlook-oil-surges-bitcoin-tumbles-after-fresh-us-strikes-iran",
    "published": "2027-01-02T06:17:02+00:00",
-   "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2027/01/02/f0e3584c-db31-4231-82f8-ccbc9dcd8dc9_0f4aaf2a.jpg?itok=4Big8Ssj&v=1798870616",
+   "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2027/01/02/94a77690-bcd9-4fc3-b016-835458793dbf_6fa48a6c.jpg?itok=B7gJte2l&v=1798872796",
    "source": "South China Morning Post: World",
    "section": "middle-east",
    "summary": "Global oil prices jumped and bitcoin tumbled after fresh US and Israeli strikes on Iran at the start of 2027, jolting energy and risk assets even as observers said the broader impact on China\u2019s economy would likely remain limited. \u2026"
@@ -38,15 +236,6 @@
    "summary": ""
   },
   {
-   "title": "Middle East crisis live: Iran\u2019s supreme leader Mojtaba Khamenei reportedly targeted; US deploys \u2018mother of all bombs\u2019 in attacks",
-   "link": "https://www.theguardian.com/world/live/2027/jan/01/explosions-iran-tehran-cities-us-israel-military-operations",
-   "published": "2027-01-02T06:07:13+00:00",
-   "image": "https://i.guim.co.uk/img/media/a246a5c27deb475a595d1c3261ce52c010051ca3/285_0_2915_2333/master/2915.jpg?width=140&quality=85&auto=format&fit=max&s=c6c999f39be03278394e5cf2def48bd2",
-   "source": "The Guardian: World",
-   "section": "middle-east",
-   "summary": "The US said it dropped the GBU-43 Massive Ordnance Air Blast munition - considered to be the military\u2019s most powerful non-nuclear bomb - on an island in the strait of Hormuz US and Israel launch airstrikes against Iran as Trump issues new threat What we know so far about the latest strikes Incoming US Senate majority\u2026"
-  },
-  {
    "title": "Union boss outraged at 'appalling' rush to condemn police over death in custody",
    "link": "https://www.abc.net.au/news/2027-01-02/sa-police-union-president-supports-members-after-custody-death/107551378",
    "published": "2027-01-02T06:03:55+00:00",
@@ -56,7 +245,7 @@
    "summary": "The president of the Police Association of SA has released a statement defending members after a man died during an arrest on Boxing Day."
   },
   {
-   "title": "Trump\u2019s fresh attempt to wipe our Iran\u2019s leadership appears to be a second stab at the same goal",
+   "title": "Trump\u2019s fresh attempt to wipe out Iran\u2019s leadership appears to be a second stab at the same goal",
    "link": "https://www.theguardian.com/world/2027/jan/02/trumps-fresh-attempt-to-wipe-our-irans-leadership-appears-to-be-a-second-stab-at-the-same-goal",
    "published": "2027-01-02T06:02:31+00:00",
    "image": "https://i.guim.co.uk/img/media/80df94aefffb5950103aaebd71bda858421235f6/331_0_3494_2795/master/3494.jpg?width=140&quality=85&auto=format&fit=max&s=f68e7b0d3b36f5e9c38d162175f60503",
@@ -72,6 +261,33 @@
    "source": "South China Morning Post: World",
    "section": "asia-pacific",
    "summary": "Three workers have been taken to hospital after an industrial accident involving suspected gas pipe maintenance work on a road in Hong Kong\u2019s Kwai Chung. Police said they received a report at 10.53am on Saturday of an accident at 55 Wing Kei Road. \u2026"
+  },
+  {
+   "title": "ITAT Ahmedabad gives NRI relief over Rs 4.35 lakh deposited in NRO account",
+   "link": "https://timesofindia.indiatimes.com/business/india-business/in-2010-an-nri-visited-india-for-26-days-and-had-rs-4-35-lakh-deposited-in-his-nro-account-tax-officials-treated-it-as-unexplained-cash-but-itat-ahmedabad-accepts-his-explanation-supported-by-bank-statements-currency-conversion-records/articleshow/137240017.cms",
+   "published": "2027-01-02T06:01:55+00:00",
+   "image": "",
+   "source": "The Times of India: Top Stories",
+   "section": "asia-pacific",
+   "summary": "An NRI visited India in 2010 and converted foreign currency into Indian rupees. He then deposited a total of Rs 4.35 lakh in cash into his non-resident ordinary (NRO) savings account with a bank. \u2026"
+  },
+  {
+   "title": "David Miliband says 2027 'shaping up to be year of living dangerously'",
+   "link": "https://www.bbc.co.uk/news/articles/cr8661pglw9go?at_medium=RSS&at_campaign=rss",
+   "published": "2027-01-02T06:01:22+00:00",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e3b6/live/8a893770-0677-11f2-bb9b-e7b0e20627d1.jpg",
+   "source": "BBC News: World",
+   "section": "europe",
+   "summary": "The former UK foreign secretary says \"no one is really in charge\", pointing to the US strike against Cuba and Russia's invasion of Ukraine."
+  },
+  {
+   "title": "Democrats pledge congressional push against new US-Israeli attacks on Iran",
+   "link": "https://www.aljazeera.com/news/2027/1/2/democrats-pledge-congressional-push-against-new-us-israeli-attacks-on-iran?traffic_source=rss",
+   "published": "2027-01-02T06:01:19+00:00",
+   "image": "",
+   "source": "Al Jazeera",
+   "section": "middle-east",
+   "summary": "Representatives Khanna and Gonzales-Torres to introduce impeachment articles as Congress eyes blocking war funding."
   },
   {
    "title": "Latest news bulletin | January 2nd, 2027 \u2013 Morning",
@@ -92,6 +308,15 @@
    "summary": "For years, China\u2019s robotics industry has wondered when its \u201cChatGPT moment\u201d would arrive \u2013 the point when the underlying technology reaches a level of maturity that it triggers widespread societal adoption and generates economic value, similar to what OpenAI\u2019s flagship AI chatbot did in late 2022. \u2026"
   },
   {
+   "title": "Mamelodi Sundowns\u2019 Arthur Sales dies aged 24 after training-ground injury",
+   "link": "https://www.aljazeera.com/sports/2027/1/2/mamelodi-sundowns-arthur-sales-brazil-dead-training-ground-injury?traffic_source=rss",
+   "published": "2027-01-02T05:59:33+00:00",
+   "image": "",
+   "source": "Al Jazeera",
+   "section": "middle-east",
+   "summary": "Sales made his last appearance for Sundowns in their 2-0 defeat by PSG last month at the Intercontinental Cup in Qatar."
+  },
+  {
    "title": "Ukraine-Russia New Year truce ends amid fears of renewed missile strikes",
    "link": "https://www.scmp.com/news/world/europe/article/3380111/ukraine-russia-new-year-truce-ends-amid-fears-renewed-missile-strikes",
    "published": "2027-01-02T05:53:52+00:00",
@@ -99,6 +324,15 @@
    "source": "South China Morning Post: World",
    "section": "europe",
    "summary": "Russia and Ukraine traded accusations of ceasefire violations after a New Year truce came to an end, with Kyiv saying on Saturday that Russian strikes killed 16 people, including a child. Moscow also said its enemy committed thousands of violations during the ceasefire. \u2026"
+  },
+  {
+   "title": "Fix it or pay Rs 1 lakh: B'luru consumer commission jolts Ola, awards rider Rs 20,000",
+   "link": "https://timesofindia.indiatimes.com/city/bengaluru/a-bengaluru-man-made-over-50-calls-to-ola-support-and-replaced-his-electric-scooters-cockpit-4-times-at-his-own-cost-consumer-commission-orders-ola-electric-to-repair-it-within-45-days-or-take-it-back-and-pay-rs-1-lakh-with-6-interest-besides-rs-20000-compensation/articleshow/137240388.cms",
+   "published": "2027-01-02T05:51:54+00:00",
+   "image": "",
+   "source": "The Times of India: Top Stories",
+   "section": "asia-pacific",
+   "summary": "Bengaluru's consumer commission directed Ola Electric to repair Siddegowda K's scooter within 45 days of receiving it. Siddegowda said his S1 Pro developed faults on its first day, including shock absorber failure, noise, wobbling and cockpit damage. \u2026"
   },
   {
    "title": "Why did Trump attack Iran now?",
@@ -191,6 +425,24 @@
    "summary": "Uthappa warned uncertainty could threaten India's 2027 ODI World Cup campaign, urging greater stability. He said repeated changes might push players into survival mode and distract them from team performance. He proposed naming 16 players soon, giving them opportunities and identifying injury replacements. \u2026"
   },
   {
+   "title": "Noto quake victims mourned three years on",
+   "link": "https://www.japantimes.co.jp/news/2027/01/02/japan/noto-quake-victims-mourned/",
+   "published": "2027-01-02T05:21:00+00:00",
+   "image": "https://www.japantimes.co.jp/japantimes/uploads/images/2027/01/02/582050.jpg",
+   "source": "The Japan Times",
+   "section": "asia-pacific",
+   "summary": "Residents and others remembered those who lost their lives and renewed their pledge to pass down memories of the disaster to future generations."
+  },
+  {
+   "title": "Shooter with corporate job, Indian shooting team dream, dies in Kinnaur gorge fall",
+   "link": "https://timesofindia.indiatimes.com/city/gurgaon/she-finished-office-work-on-laptop-at-shooting-range-trained-2-hours-4-5-days-a-week-reached-national-championships-within-a-year-gurgaons-sneha-yadav-dies-with-husband-as-suv-falls-into-kinnaur-gorge/articleshow/137239797.cms",
+   "published": "2027-01-02T05:19:43+00:00",
+   "image": "",
+   "source": "The Times of India: Top Stories",
+   "section": "asia-pacific",
+   "summary": "Sneha Yadav, 34, took up shooting in June 2024 while holding a demanding corporate job, and went on to compete at national championships in the 10m air rifle category. She trained around two hours, four to five days a week, and dreamed of the Indian team. \u2026"
+  },
+  {
    "title": "How Israel's David's Sling and Iron Dome work, and what India plans under Sudarshan Chakra",
    "link": "https://timesofindia.indiatimes.com/defence/news/how-israels-davids-sling-and-iron-dome-work-and-what-india-plans-under-mission-sudarshan-chakra/articleshow/137239898.cms",
    "published": "2027-01-02T05:19:14+00:00",
@@ -198,15 +450,6 @@
    "source": "The Times of India: Top Stories",
    "section": "asia-pacific",
    "summary": "Israel's network combines Iron Dome, David's Sling and Arrow systems to address threats across ranges. David's Sling uses Stunner interceptors to destroy ballistic missiles, rockets, cruise missiles, aircraft and drones. \u2026"
-  },
-  {
-   "title": "U.S. and Israel launch new strikes against Iran after monthslong lull",
-   "link": "https://www.japantimes.co.jp/news/2027/01/02/world/iran-us-israel-attacks/",
-   "published": "2027-01-02T05:19:00+00:00",
-   "image": "https://www.japantimes.co.jp/japantimes/uploads/images/2027/01/02/582046.JPG",
-   "source": "The Japan Times",
-   "section": "asia-pacific",
-   "summary": "Tehran said the attack targeted its Fordo atomic site, while U.S. Gulf allies and Israel said they were battling Iranian drone and missile strikes."
   },
   {
    "title": "Trump's fresh strikes on Iran bring oil back in focus: What it means for India",
@@ -225,6 +468,15 @@
    "source": "The Times of India: Top Stories",
    "section": "asia-pacific",
    "summary": ""
+  },
+  {
+   "title": "Domain experts: How industry experience can help you land your dream AI job",
+   "link": "https://www.cnbc.com/2027/01/02/ai-jobs-industry-experience-domain-experts.html",
+   "published": "2027-01-02T05:01:01+00:00",
+   "image": "",
+   "source": "CNBC: World Markets",
+   "section": "business",
+   "summary": "AI startups are hiring for industry know-how, not just engineering skills."
   },
   {
    "title": "\u2018I wanted to change myself\u2019: what\u2019s behind China\u2019s boom in weight-loss camps?",
@@ -380,10 +632,10 @@
    "summary": "Security officials in central Bangladesh opened fire on the supporters of deposed prime minister Sheikh Hasina, leaving at least six people dead and 20 others injured, officials and local media reports said on Saturday. \u2026"
   },
   {
-   "title": "Community in shock after woman killed in random roadside attack",
+   "title": "Police video shows dramatic arrest after woman killed in random roadside attack",
    "link": "https://www.abc.net.au/news/2027-01-02/wa-community-in-shock-after-wagin-dumbleyung-road-fatal-attack/107550538",
    "published": "2027-01-02T04:07:10+00:00",
-   "image": "https://live-production.wcms.abc-cdn.net.au/4a7e0ee1f0ab6d45644af34b98ee7dea?impolicy=wcms_crop_resize&cropH=1080&cropW=1920&xPos=0&yPos=0&width=862&height=485",
+   "image": "https://live-production.wcms.abc-cdn.net.au/1c4c6bb084704c530f3044415a37462e?impolicy=wcms_crop_resize&cropH=712&cropW=1266&xPos=0&yPos=0&width=862&height=485",
    "source": "ABC News (Australia)",
    "section": "asia-pacific",
    "summary": "A man remains in police custody suspected of attacking two women on an isolated road in country Western Australia, killing one woman aged in her 60s and leaving a 72-year-old in hospital."
@@ -524,15 +776,6 @@
    "summary": ""
   },
   {
-   "title": "What we know about US and Israel's latest strikes on Iran",
-   "link": "https://www.bbc.co.uk/news/articles/ck9ddqxx042do?at_medium=RSS&at_campaign=rss",
-   "published": "2027-01-02T03:30:48+00:00",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0698/live/19631f60-0655-11f2-83aa-1be806eb3ef7.jpg",
-   "source": "BBC News: US & Canada",
-   "section": "americas",
-   "summary": "US says it dropped the 'Mother of All Bombs' on Iran, reported to be their most powerful non-nuclear munition."
-  },
-  {
    "title": "Karnataka boy, 14, memorises multiplication tables up to 80,000",
    "link": "https://timesofindia.indiatimes.com/life-style/people/meet-shahid-chand-lokapuri-a-class-8-student-who-can-memorise-multiplication-tables-up-to-80000-how-a-masons-son-from-karnataka-inspired-by-shakuntala-devi-is-making-maths-look-effortless-at-just-14/articleshow/137219459.cms",
    "published": "2027-01-02T03:30:46+00:00",
@@ -555,7 +798,7 @@
    "link": "https://www.bbc.co.uk/news/articles/cmkggry0lkxgo?at_medium=RSS&at_campaign=rss",
    "published": "2027-01-02T03:28:53+00:00",
    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f81d/live/ce8722a0-065b-11f2-b462-6bbda1ac84cb.jpg",
-   "source": "BBC News: US & Canada",
+   "source": "BBC News: World",
    "section": "americas",
    "summary": "The president has launched major military actions in Cuba and Iran just days before Democrats take control of Congress, writes Anthony Zurcher."
   },
@@ -592,8 +835,8 @@
    "published": "2027-01-02T03:06:05+00:00",
    "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2027/01/02/67559ac9-6c08-4399-bd95-e91672e24d32_bbbe3f31.jpg?itok=COzofpfR&v=1798859163",
    "source": "South China Morning Post: World",
-   "section": "asia-pacific",
-   "summary": "A cyclist has died after being run over by a heavy crane truck in an industrial area in Hong Kong\u2019s New Territories. Police said they received a report at around 8.15am on Saturday about a traffic accident at Sai Tso Wan Road, a heavy industrial area in Tsing Yi with logistics warehouses, an asphalt plant and an oil\u2026"
+   "section": "americas",
+   "summary": "A 57-year-old employee riding on a bicycle has died after being run over by a heavy crane truck in a steel storage warehouse in Hong Kong\u2019s New Territories. The 48-year-old driver of the truck, surnamed Ng, has been arrested and detained on suspicion of dangerous driving causing death in relation to the fatal accident. \u2026"
   },
   {
    "title": "RBI launches 4 initiatives to simplify banking: What changes for banks and customers",
@@ -663,7 +906,7 @@
    "link": "https://www.bbc.co.uk/news/articles/ck9ddqyqg8gwo?at_medium=RSS&at_campaign=rss",
    "published": "2027-01-02T02:33:52+00:00",
    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0362/live/e5cdcf30-05d5-11f2-8284-810c579fb08b.jpg",
-   "source": "BBC News: Asia",
+   "source": "BBC News: World",
    "section": "asia-pacific",
    "summary": "The performance has stirred controversy because Myanmar's government has been largely shunned for years."
   },
@@ -830,13 +1073,13 @@
    "summary": "Jason Gillespie believes the controversy surrounding Usman Khawaja's book Sabr affected the players and support staff during the ongoing summer. He described the timing of its release as \"deeply sinister\" and said Khawaja should have waited until after Australia's series against India."
   },
   {
-   "title": "Trump says the U.S. has launched airstrikes against Iran",
-   "link": "https://www.cnbc.com/2027/01/01/us-launches-airstrikes-against-iran.html",
-   "published": "2027-01-02T01:47:44+00:00",
-   "image": "",
-   "source": "CNBC: World Markets",
-   "section": "business",
-   "summary": "President Donald Trump warned Tehran the U.S. would obliterate its infrastructure if the regime retaliates by targeting regional energy assets."
+   "title": "'Elbows up': How Carney's Canada is pushing back against Trump",
+   "link": "https://www.bbc.co.uk/news/articles/crq8ljw2wx9xo?at_medium=RSS&at_campaign=rss",
+   "published": "2027-01-02T01:47:25+00:00",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9e1c/live/9d8f9b70-f7bd-11f1-a11e-7d1d67700488.jpg",
+   "source": "BBC News: World",
+   "section": "americas",
+   "summary": "Can Canada resist the pressure from its next-door neighbour, asks Lyse Doucet."
   },
   {
    "title": "Israel tried to assassinate Iran's Mojtaba Khamenei during fresh strikes: Report",
@@ -1073,13 +1316,13 @@
    "summary": "The tax-exemption system for small-lot investments is expected to help prepare funds for children's education and future planning."
   },
   {
-   "title": "Summer showcases the extremes of life in Western Australia",
+   "title": "Perth hits 44C as summer showcases extremes of life in Western Australia",
    "link": "https://www.abc.net.au/news/2027-01-02/december-weather-western-australia-picture-wrap/107543902",
    "published": "2027-01-02T00:03:42+00:00",
-   "image": "https://live-production.wcms.abc-cdn.net.au/7ea1203614b7bb133295f366acd32aa4?impolicy=wcms_crop_resize&cropH=886&cropW=1575&xPos=124&yPos=0&width=862&height=485",
+   "image": "https://live-production.wcms.abc-cdn.net.au/1ff2ad499ebb0a0bfde38af17384ef6c?impolicy=wcms_crop_resize&cropH=2813&cropW=5000&xPos=0&yPos=260&width=862&height=485",
    "source": "ABC News (Australia)",
    "section": "asia-pacific",
-   "summary": "After a hot end to spring, December wasted little time reminding Western Australians just how intense summer can be \u2014 and our readers' photographs tell the story."
+   "summary": "The city swelters through its hottest day of summer so far after December wasted little time reminding Western Australians just how intense summer can be \u2014 with our readers' photographs telling the story."
   },
   {
    "title": "New year, old problems: debt-laden Thais fear collectors knocking on doors",
@@ -1163,15 +1406,6 @@
    "summary": "Iran reports explosions across the country as US and Israel launch Operation True Alliance, also targeting senior Iranian leadership. Iran fires missiles at Israel, while Saudi Arabia, Kuwait, Jordan and Iraq report Iranian attacks. Air raid alerts issued in Dubai, UAE, as booms heard above city."
   },
   {
-   "title": "Burnham urged alternative to Iran strikes in Trump call, No 10 says",
-   "link": "https://www.bbc.co.uk/news/articles/cv4gg681zw37o?at_medium=RSS&at_campaign=rss",
-   "published": "2027-01-01T23:42:46+00:00",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e1ce/live/b1c52810-0638-11f2-b462-6bbda1ac84cb.jpg",
-   "source": "BBC News: World",
-   "section": "americas",
-   "summary": "BBC News has been told British bases were not used in the US strikes on Friday evening."
-  },
-  {
    "title": "Trump says US and Israel have resumed strikes on Iran",
    "link": "https://www.aljazeera.com/video/newsfeed/2027/1/1/trump-says-us-and-israel-have-resumed-strikes-on-iran?traffic_source=rss",
    "published": "2027-01-01T23:42:40+00:00",
@@ -1208,15 +1442,6 @@
    "summary": "Cubans mark the anniversary of the 1959 revolution amid economic hardship, US sanctions and fears of further attacks."
   },
   {
-   "title": "Alabama man files for bankruptcy 105 minutes after foreclosure auction, fails to get sale reversed",
-   "link": "https://timesofindia.indiatimes.com/world/us/an-alabama-mans-property-was-sold-at-a-foreclosure-auction-for-131500-at-110-pm-he-filed-for-bankruptcy-1-hour-45-minutes-later-and-a-judge-has-now-refused-to-undo-the-sale-because-it-was-already-over/articleshow/137190407.cms",
-   "published": "2027-01-01T23:32:00+00:00",
-   "image": "https://timesofindia.indiatimes.com/photo/137190407.cms",
-   "source": "The Times of India: World",
-   "section": "asia-pacific",
-   "summary": ""
-  },
-  {
    "title": "Travis Kelce's $5.35 million Ohio mansion adds to his $90 million fortune",
    "link": "https://timesofindia.indiatimes.com/sports/nfl/news/travis-kelces-5-35-million-historic-ohio-mansion-adds-another-layer-to-his-90-million-fortune-as-long-term-wealth-preservation-comes-into-focus/articleshow/137223860.cms",
    "published": "2027-01-01T23:32:00+00:00",
@@ -1224,6 +1449,15 @@
    "source": "The Times of India: Top Stories",
    "section": "asia-pacific",
    "summary": "Travis Kelce's $5.35 million historic Ohio mansion adds another significant asset to his estimated $90 million fortune as questions about long-term wealth preservation come into focus. Beyond its luxury appeal, the estate highlights how professional athletes can turn career earnings into lasting assets. \u2026"
+  },
+  {
+   "title": "Alabama man files for bankruptcy 105 minutes after foreclosure auction, fails to get sale reversed",
+   "link": "https://timesofindia.indiatimes.com/world/us/an-alabama-mans-property-was-sold-at-a-foreclosure-auction-for-131500-at-110-pm-he-filed-for-bankruptcy-1-hour-45-minutes-later-and-a-judge-has-now-refused-to-undo-the-sale-because-it-was-already-over/articleshow/137190407.cms",
+   "published": "2027-01-01T23:32:00+00:00",
+   "image": "https://timesofindia.indiatimes.com/photo/137190407.cms",
+   "source": "The Times of India: World",
+   "section": "asia-pacific",
+   "summary": ""
   },
   {
    "title": "Retired UK Builder Spends \u00a3250,000 on Barn Conversion and Appeals, Only to See It Demolished",
@@ -1244,13 +1478,13 @@
    "summary": "The United States and Israel launched a new round of strikes on Iran on Saturday, targeting the Fordow nuclear facility, the country\u2019s supreme leader and other top officials as explosions rocked Tehran and other cities. \u2026"
   },
   {
-   "title": "Iran fires missiles after new joint US-Israeli attack",
+   "title": "Iran fires missiles in response to new joint US-Israeli attack",
    "link": "https://www.aljazeera.com/news/2027/1/1/explosions-heard-in-tehran-mashhad-and-other-iranian-cities?traffic_source=rss",
    "published": "2027-01-01T23:14:56+00:00",
    "image": "",
    "source": "Al Jazeera",
    "section": "middle-east",
-   "summary": "US President Donald Trump says 'the long wait is over' as explosions are heard in Iran, Jerusalem and Tel Aviv."
+   "summary": "Tehran has vowed 'crushing' response as it attacks Israel as well as US defence sites in the Gulf countries."
   },
   {
    "title": "Avalanches kill dozens in the Indian Himalayas",
@@ -1329,7 +1563,7 @@
    "link": "https://www.theguardian.com/world/2027/jan/01/iran-diplomacy-us-israel",
    "published": "2027-01-01T22:48:52+00:00",
    "image": "https://i.guim.co.uk/img/media/75fa25631f66a357b3977345ea74113f0bc7a7ce/683_0_6827_5464/master/6827.jpg?width=140&quality=85&auto=format&fit=max&s=070f2da284d1c6ec16d2ffdcaaca133f",
-   "source": "The Guardian: World",
+   "source": "The Guardian: Middle East",
    "section": "middle-east",
    "summary": "Britain withdraws staff from Tehran and Israeli military on high alert amid flurry of diplomatic activity Donald Trump reportedly met with top national security advisers on Friday to discuss options for new military strikes on Iran, the Wall Street Journal reported , as a flurry of diplomatic moves unfurled amid\u2026"
   },
@@ -1779,7 +2013,7 @@
    "link": "https://www.bbc.co.uk/news/articles/ck3008qlzrg3o?at_medium=RSS&at_campaign=rss",
    "published": "2027-01-01T20:38:39+00:00",
    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6bc9/live/7a0720b0-0604-11f2-9482-1fe8b740ebf2.jpg",
-   "source": "BBC News: World",
+   "source": "BBC News: US & Canada",
    "section": "americas",
    "summary": "The blast, which appears to be accidental according to authorities, happened in the East Village neighbourhood at midday."
   },
@@ -2387,7 +2621,7 @@
    "summary": "It's cheap, customisable, and made thousands of kilometres away. Are there any drawbacks for Australians turning to China to furnish their homes?"
   },
   {
-   "title": "Cuba and Nicaragua depending on China for drone systems, US intelligence says",
+   "title": "Cuba and Nicaragua depend on China for drone systems, US intelligence says",
    "link": "https://www.scmp.com/news/world/americas/article/3380098/cuba-and-nicaragua-depending-china-drone-systems-us-intelligence-says",
    "published": "2027-01-01T17:57:19+00:00",
    "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2027/01/02/a6c3a7ad-a73a-4d1f-b11a-0f9d6b564d89_964d0d81.jpg?itok=xQIs5ZC3&v=1798826232",
@@ -2898,6 +3132,15 @@
    "source": "The Guardian: Middle East",
    "section": "middle-east",
    "summary": "Seven members of one family killed in strikes in Gaza City, while settlers clash with soldiers in West Bank Israeli strikes in Gaza have killed at least 20 Palestinians, officials in the devastated territory have said, in the bloodiest single day since the government of Gadi Eisenkot took power in Israel early last\u2026"
+  },
+  {
+   "title": "Kolkata man found hanging, wife dead with charger wire around neck",
+   "link": "https://timesofindia.indiatimes.com/city/kolkata/man-found-hanging-wife-found-with-charger-wire-around-neck/articleshow/137228645.cms",
+   "published": "2027-01-01T15:55:39+00:00",
+   "image": "",
+   "source": "The Times of India: Top Stories",
+   "section": "asia-pacific",
+   "summary": "Pinaki Mishra and Rimi Chakraborty were found dead inside their locked Haridevpur apartment Thursday evening. Rimi\u2019s mother returned at 7 pm, and neighbours broke open the door locked from inside. Police found Pinaki hanging; Rimi lay in bed with a charger wire around her neck. \u2026"
   },
   {
    "title": "Mandy Coates fell in love with basket-making in her 20s; 40 years later, she still makes them by hand",
@@ -6027,8 +6270,8 @@
    "link": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss",
    "published": "2027-01-01T04:10:27+00:00",
    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f9a0/live/ce48cbe0-0570-11f2-ae76-e99a99eb498d.jpg",
-   "source": "BBC News: World",
-   "section": "americas",
+   "source": "BBC News: Business",
+   "section": "business",
    "summary": "Experts say the levies could disrupt North America's automotive sector - the second-largest in the world behind China."
   },
   {
@@ -6351,7 +6594,7 @@
    "link": "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo?at_medium=RSS&at_campaign=rss",
    "published": "2027-01-01T02:43:08+00:00",
    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1434/live/41ffaa00-046c-11f2-bf77-69cfcc2b6d8b.jpg",
-   "source": "BBC News: World",
+   "source": "BBC News: US & Canada",
    "section": "americas",
    "summary": "More than 35,000 customers statewide were without electricity and dozens of flights were delayed Thursday morning."
   },
@@ -15072,7 +15315,7 @@
    "link": "https://www.bbc.co.uk/news/articles/c9gkkg7pr32no?at_medium=RSS&at_campaign=rss",
    "published": "2026-12-30T18:49:24+00:00",
    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b6da/live/06b49130-046d-11f2-bf77-69cfcc2b6d8b.jpg",
-   "source": "BBC News: World",
+   "source": "BBC News: US & Canada",
    "section": "americas",
    "summary": "The two potential presidential contenders have to balance Trump\u2019s legacy-defining ambitions with a frustrated Republican base."
   },
@@ -19116,357 +19359,6 @@
    "source": "The Times of India: Top Stories",
    "section": "asia-pacific",
    "summary": ""
-  },
-  {
-   "title": "China\u2019s \u2018super X-ray machine\u2019; experts combine 10,000 laser beams: 7 science highlights",
-   "link": "https://www.scmp.com/news/china/science/article/3379793/chinas-super-x-ray-machine-experts-combine-10000-laser-beams-7-science-highlights",
-   "published": "2026-12-30T07:30:08+00:00",
-   "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/30/5b4dc162-4c88-4eda-97cc-1a8d4ba7abf2_0255db51.jpg?itok=vHFTlK48&v=1798614704",
-   "source": "South China Morning Post: World",
-   "section": "asia-pacific",
-   "summary": "We have put together stories from our coverage on science from the past two weeks to help you stay informed. If you would like to see more of our reporting, please consider subscribing. 1. \u2026"
-  },
-  {
-   "title": "As a crypto millionaire eyes its coast, Nevis debates its future",
-   "link": "https://www.aljazeera.com/features/longform/2026/12/30/as-a-crypto-millionaire-eyes-its-coast-nevis-debates-its-future?traffic_source=rss",
-   "published": "2026-12-30T07:29:05+00:00",
-   "image": "",
-   "source": "Al Jazeera",
-   "section": "world",
-   "summary": "Plans for a tax-free luxury enclave with its own civil code have prompted fierce opposition from some islanders."
-  },
-  {
-   "title": "China making strides in options for invading Taiwan, Pentagon report says",
-   "link": "https://www.japantimes.co.jp/news/2026/12/30/asia-pacific/pentagon-china-military-power-2026-taiwan/",
-   "published": "2026-12-30T07:29:00+00:00",
-   "image": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/30/581865.jpg",
-   "source": "The Japan Times",
-   "section": "asia-pacific",
-   "summary": "The U.S. Defense Department also hinted that its earlier estimate of China possessing 1,000 nuclear warheads by 2030 was now in question."
-  },
-  {
-   "title": "Between blueberries and a \u2018ceasefire\u2019: A year of fighting for life in Gaza",
-   "link": "https://www.aljazeera.com/features/2026/12/30/between-blueberries-and-a-ceasefire-in-gaza-a-year-of-fighting-for-life?traffic_source=rss",
-   "published": "2026-12-30T07:24:08+00:00",
-   "image": "",
-   "source": "Al Jazeera",
-   "section": "middle-east",
-   "summary": "Gaza correspondent Maram Humaid writes on trying to return to normal in Gaza, even when the reality is anything but that"
-  },
-  {
-   "title": "Ivory Coast sending hundreds of troops to join Haiti anti-gang force",
-   "link": "http://www.africanews.com/2026/12/30/ivory-coast-sending-hundreds-of-troops-to-join-haiti-anti-gang-force/",
-   "published": "2026-12-30T07:23:37+00:00",
-   "image": "http://images.euronews.com/articles/stories/10/05/22/88/640x360_cmsv2_d46ff0ef-5f4b-57b8-a855-4c4794903dd1-10052288.jpg?1798609630",
-   "source": "Africanews",
-   "section": "africa",
-   "summary": "Ivory Coast is sending hundreds of soldiers to Haiti as part of a UN-backed multinational force against gang violence, the United Nations has confirmed."
-  },
-  {
-   "title": "23 dead, flights cancelled, lakes freezing: Winter puts Kashmir on ice",
-   "link": "https://timesofindia.indiatimes.com/city/srinagar/23-dead-flights-cancelled-lakes-freezing-winter-puts-kashmir-on-ice/articleshow/137161892.cms",
-   "published": "2026-12-30T07:22:17+00:00",
-   "image": "",
-   "source": "The Times of India: Top Stories",
-   "section": "asia-pacific",
-   "summary": "Kashmir faced a cold wave, with Srinagar and Kupwara recording record-low December temperatures overnight Tuesday. Parts of Dal Lake and Wular Lake froze, while icy roads and pipes disrupted daily life. Srinagar Airport cancelled several flights and suspended night operations because snow obscured runway edge lights. \u2026"
-  },
-  {
-   "title": "Peru deploys helicopters to rescue people amid record El Nino rains",
-   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/30/peru-deploys-helicopters-to-rescue-people-amid-record-el-nino-rains?traffic_source=rss",
-   "published": "2026-12-30T07:20:31+00:00",
-   "image": "",
-   "source": "Al Jazeera",
-   "section": "americas",
-   "summary": "Peru has deployed helicopters to rescue people stranded by weeks of heavy rain and flooding linked to El Nino."
-  },
-  {
-   "title": "'Remove flaws & untouchability': Kharge defends Hinduism remarks after uproar RS",
-   "link": "https://timesofindia.indiatimes.com/india/remove-flaws-untouchability-kharge-defends-remarks-on-hinduism-after-uproar-in-rajya-sabha/articleshow/137162095.cms",
-   "published": "2026-12-30T07:20:12+00:00",
-   "image": "",
-   "source": "The Times of India: Top Stories",
-   "section": "asia-pacific",
-   "summary": ""
-  },
-  {
-   "title": "Vikings lead traditional torchlight procession in Scotland",
-   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/30/vikings-lead-traditional-torchlight-procession-in-scotland?traffic_source=rss",
-   "published": "2026-12-30T07:19:56+00:00",
-   "image": "",
-   "source": "Al Jazeera",
-   "section": "europe",
-   "summary": "Thousands gathered in Edinburgh to watch some 15,000 torchbearers march through the city\u2019s streets."
-  },
-  {
-   "title": "Man charged with murder over Leverkusen building collapse",
-   "link": "https://www.dw.com/en/man-charged-with-murder-over-leverkusen-building-collapse/a-79708217?maca=en-rss-en-top-1022-rdf",
-   "published": "2026-12-30T07:18:00+00:00",
-   "image": "",
-   "source": "DW: Top Stories",
-   "section": "world",
-   "summary": "Eight people were killed when an apartment building in Leverkusen, north of Cologne, collapsed this week. One of the tenants now faces multiple charges of murder and attempted murder."
-  },
-  {
-   "title": "Leverkusen collapse kills eight as police investigate blast",
-   "link": "https://www.dw.com/en/leverkusen-collapse-kills-eight-as-police-investigate-blast/a-79708217?maca=en-rss-en-top-1022-rdf",
-   "published": "2026-12-30T07:18:00+00:00",
-   "image": "",
-   "source": "DW: Top Stories",
-   "section": "world",
-   "summary": "The death toll following the collapse of a house in Leverkusen has risen to eight. Police said a resident may have deliberately caused an explosion at the site."
-  },
-  {
-   "title": "Google warned AI model, now raided by hackers, could cause 'harm at severe scale'",
-   "link": "https://www.abc.net.au/news/2026-12-30/stolen-google-gemini-ai-hydrogen-carbon-codes-warning/107545856",
-   "published": "2026-12-30T07:10:05+00:00",
-   "image": "https://live-production.wcms.abc-cdn.net.au/19f6494f7b18cb2719f5ef43a3fe3c8b?impolicy=wcms_crop_resize&cropH=1969&cropW=3500&xPos=0&yPos=144&width=862&height=485",
-   "source": "ABC News (Australia)",
-   "section": "asia-pacific",
-   "summary": "Google warned last month one of its AI models, which hackers have now stolen the code for, could help build a biological weapon or stage a major cyber attack if its safeguards were removed."
-  },
-  {
-   "title": "AI allegations against award-winning Australian writer prompt magazine to remove stories",
-   "link": "https://www.bbc.co.uk/news/articles/cjy55nv46xzpo?at_medium=RSS&at_campaign=rss",
-   "published": "2026-12-30T07:09:20+00:00",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a6de/live/e8ffb220-03fc-11f2-925e-c78da7ff20aa.png",
-   "source": "BBC News: Asia",
-   "section": "asia-pacific",
-   "summary": "The journal says it pulled stories by Kailum Graves due to \"troubling\" claims they were AI-generated."
-  },
-  {
-   "title": "Delhi Police uncovers Rs 8,000 cr crypto trail, arrests 23 in pan-India crackdown",
-   "link": "https://timesofindia.indiatimes.com/india/delhi-police-uncovers-rs-8000-crore-crypto-trail-arrests-23-in-pan-india-cyber-fraud-crackdown/articleshow/137161533.cms",
-   "published": "2026-12-30T07:01:43+00:00",
-   "image": "",
-   "source": "The Times of India: Top Stories",
-   "section": "asia-pacific",
-   "summary": "Delhi Police arrested 23 people across ten states and Union Territories in Operation Crypto Crackdown. Police suspect a USDT cryptocurrency trail worth Rs 8,000 crore links to cyber fraud networks. The IFSO unit conducted raids, and officials announced arrests Wednesday before a headquarters press conference. \u2026"
-  },
-  {
-   "title": "Father and son brave live wires to rescue driver; dad wins Carnegie Medal",
-   "link": "https://timesofindia.indiatimes.com/world/us/north-carolina-businessman-and-his-son-stepped-over-live-power-lines-to-pull-a-semiconscious-driver-from-a-burning-suv-larry-pickett-sr-has-now-been-recognised-with-the-carnegie-medal/articleshow/137161168.cms",
-   "published": "2026-12-30T07:01:03+00:00",
-   "image": "https://timesofindia.indiatimes.com/photo/137161168.cms",
-   "source": "The Times of India: World",
-   "section": "asia-pacific",
-   "summary": ""
-  },
-  {
-   "title": "Oxford museum to revamp exhibits to end racist portrayal of cultures",
-   "link": "https://www.theguardian.com/education/2026/dec/30/oxford-pitt-rivers-museum-exhibits-colonialism-cultures",
-   "published": "2026-12-30T07:00:15+00:00",
-   "image": "https://i.guim.co.uk/img/media/3e22fc0e0f86c9d11880f7554098060d2b0cf0cd/852_0_4800_3840/master/4800.jpg?width=140&quality=85&auto=format&fit=max&s=9c57f5a73e5a56920439f8928538f9d6",
-   "source": "The Guardian: World",
-   "section": "world",
-   "summary": "Pitt Rivers Museum will revise displays to reject colonial framing of specific groups as either \u2018savage\u2019 or \u2018civilised\u2019 The University of Oxford\u2019s Pitt Rivers Museum is to overhaul its displays next year to end the racist presentation of world cultures as \u201csavage\u201d or \u201ccivilised\u201d. \u2026"
-  },
-  {
-   "title": "Chinese MI6 informant jailed in UK for murder could be freed after 18 years",
-   "link": "https://www.theguardian.com/law/2026/dec/30/chinese-mi6-informant-wang-yam-jailed-uk-murder-could-be-freed",
-   "published": "2026-12-30T07:00:13+00:00",
-   "image": "https://i.guim.co.uk/img/media/8f1114898fa1983a8480ec186c2105887ea9dbd3/0_697_3510_2809/master/3510.jpg?width=140&quality=85&auto=format&fit=max&s=4aeeb9a51ff1611a1f3d92a970bf46ae",
-   "source": "The Guardian: World",
-   "section": "europe",
-   "summary": "Wang Yam, who maintains he had nothing to do with 2006 murder of Allan Chappelow, will face parole hearing in January In a few weeks, a once valued informant for the UK\u2019s foreign intelligence service may finally be released from a British jail. \u2026"
-  },
-  {
-   "title": "\u2018AI vs AI\u2019: Hong Kong plans cyber defence trials as financial security threats grow",
-   "link": "https://www.scmp.com/business/banking-finance/article/3379776/ai-vs-ai-hong-kong-plans-cyber-defence-trials-financial-security-threats-grow",
-   "published": "2026-12-30T07:00:08+00:00",
-   "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/30/44c106d8-bc78-416d-8fd3-0fce268eadd9_ebce2ef1.jpg?itok=BONNgaWH&v=1798608688",
-   "source": "South China Morning Post: World",
-   "section": "asia-pacific",
-   "summary": "The Hong Kong Monetary Authority (HKMA) plans to test the use of artificial intelligence tools to counter increasingly sophisticated AI-powered online threats next year as it seeks to bolster the financial sector\u2019s defences amid a series of cybersecurity incidents. \u2026"
-  },
-  {
-   "title": "China races to contain widening AI cyberattacks as businesses struggle to keep pace",
-   "link": "https://www.scmp.com/tech/policy/article/3379785/china-races-contain-widening-ai-cyberattacks-businesses-struggle-keep-pace",
-   "published": "2026-12-30T07:00:07+00:00",
-   "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/30/34a44e4d-af82-4d8b-973e-7d1c55c52671_494f648d.jpg?itok=Bc2BZ14K&v=1798612647",
-   "source": "South China Morning Post: World",
-   "section": "asia-pacific",
-   "summary": "China is rushing to contain a surging wave of artificial intelligence-assisted cyberattacks spreading beyond financial systems, prompting Beijing to urge businesses to pull the plug on breached networks. \u2026"
-  },
-  {
-   "title": "Behind the lights: Moscow's lavish New Year displays try to mask fifth year of war with Ukraine",
-   "link": "https://www.euronews.com/2026/12/30/behind-the-lights-moscows-lavish-new-year-displays-try-to-mask-fifth-year-of-war-with-ukra",
-   "published": "2026-12-30T06:59:58+00:00",
-   "image": "",
-   "source": "Euronews",
-   "section": "europe",
-   "summary": "Before New Year, Russian authorities try to create an illusion of normal peaceful life. In year five of the full-scale war on Ukraine, over 3 billion roubles (\u20ac34 million) go on festive decorations in Russian cities."
-  },
-  {
-   "title": "PSG ready to make a move for Juventus' Turkish prodigy Kenan Yildiz",
-   "link": "https://www.france24.com/en/tv-shows/sports/20261230-psg-ready-to-make-a-move-for-juventus-turkish-prodigy-kenan-yildiz",
-   "published": "2026-12-30T06:59:55+00:00",
-   "image": "https://s.france24.com/media/display/f836d17e-03ed-11f2-acb6-c96e65c7c051/w:1024/p:16x9/AFP-20251129-86KM8GL-v1-MidRes-FblItaSerieAJuventusCagliari.jpg",
-   "source": "France 24: World",
-   "section": "europe",
-   "summary": "With the end of the year comes the start of the transfer window. As the January transfer window opens on Friday, Paris Saint-Germain are ready to make their move. \u2026"
-  },
-  {
-   "title": "Yen\u2019s sudden spike puts traders on alert for intervention",
-   "link": "https://www.japantimes.co.jp/business/2026/12/30/markets/yen-sudden-spike/",
-   "published": "2026-12-30T06:59:00+00:00",
-   "image": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/30/581817.jpg",
-   "source": "The Japan Times",
-   "section": "asia-pacific",
-   "summary": "The Japanese currency jumped to \u00a5162.05 per dollar after touching a session low of \u00a5162.79, before paring some of its gains."
-  },
-  {
-   "title": "New Zealand denied historic Test series win over Australia by rain",
-   "link": "https://www.aljazeera.com/sports/2026/12/30/new-zealand-australia-third-test-drawn-rain-melbourne-cricket?traffic_source=rss",
-   "published": "2026-12-30T06:56:51+00:00",
-   "image": "",
-   "source": "Al Jazeera",
-   "section": "asia-pacific",
-   "summary": "The Kiwis, leading the four-Test clash 1-0 after a win in Adelaide, have not won a series in Australia since 1985-86."
-  },
-  {
-   "title": "Land boundaries shift in quake-induced liquefaction in Ishikawa, delaying reconstruction",
-   "link": "https://www.japantimes.co.jp/news/2026/12/30/japan/society/noto-quake-liquefaction-reconstruction/",
-   "published": "2026-12-30T06:56:00+00:00",
-   "image": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/30/581763.jpg",
-   "source": "The Japan Times",
-   "section": "asia-pacific",
-   "summary": "Soil liquefaction triggered by the Jan. 1, 2024, Noto Peninsula earthquake caused land to shift horizontally in the town by as much as 3 meters."
-  },
-  {
-   "title": "Trump\u2019s Cuba strike tests tariff-wary Southeast Asia after Venezuela and Iran",
-   "link": "https://www.scmp.com/week-asia/politics/article/3379788/trumps-cuba-strike-tests-tariff-wary-southeast-asia-after-venezuela-and-iran",
-   "published": "2026-12-30T06:51:39+00:00",
-   "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/30/b75cf391-f677-4307-8781-cf658679792a_1e8579a1.jpg?itok=jo_GB-be&v=1798613496",
-   "source": "South China Morning Post: Asia",
-   "section": "asia-pacific",
-   "summary": "Condemnation of the US strikes on Cuba is rippling across Southeast Asia, with a rally planned outside the US embassy in Bangkok on Wednesday evening and foreign ministries from Malaysia to Vietnam denouncing the attack. \u2026"
-  },
-  {
-   "title": "China\u2019s cooling price wars",
-   "link": "https://www.scmp.com/plus/economy/china-economy/article/3379787/chinas-cooling-price-wars",
-   "published": "2026-12-30T06:50:28+00:00",
-   "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/30/c1dc72c0-12b9-46a2-a2d5-e319cb9f7ecc_ec676936.jpg?itok=dMo118Ib&v=1798613240",
-   "source": "South China Morning Post: World",
-   "section": "asia-pacific",
-   "summary": ""
-  },
-  {
-   "title": "The climate news that made a bad year worse",
-   "link": "https://www.japantimes.co.jp/commentary/2026/12/30/world/bad-2026-climate-news/",
-   "published": "2026-12-30T06:50:00+00:00",
-   "image": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/30/581665.jpg",
-   "source": "The Japan Times",
-   "section": "asia-pacific",
-   "summary": "Even with Middle Eastern conflict shutting down Gulf oil and gas fields, weak regulations in the U.S. and Europe allow wasteful gas flaring to thrive."
-  },
-  {
-   "title": "Can Onosato reach a number few rikishi ever have?",
-   "link": "https://www.japantimes.co.jp/sports/2026/12/30/sumo/onosato-80-wins/",
-   "published": "2026-12-30T06:47:00+00:00",
-   "image": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/30/581819.jpg",
-   "source": "The Japan Times",
-   "section": "asia-pacific",
-   "summary": "The yokuzuna has set himself a lofty target for 2027."
-  },
-  {
-   "title": "Andrew Forrest-backed $400m shopping centre refurb continues to lag",
-   "link": "https://www.abc.net.au/news/2026-12-30/bruce-reynolds-optimistic-about-perth-cbd-future-david-jones/107545646",
-   "published": "2026-12-30T06:46:46+00:00",
-   "image": "https://live-production.wcms.abc-cdn.net.au/392108b3e1560dcb95b274211d48e640?impolicy=wcms_crop_resize&cropH=687&cropW=1221&xPos=0&yPos=80&width=862&height=485",
-   "source": "ABC News (Australia)",
-   "section": "asia-pacific",
-   "summary": "The Lord Mayor says he is optimistic about the business outlook for Perth's CBD amid a wave of retailer closures, as he insists his council is functioning."
-  },
-  {
-   "title": "The boldest bitcoin predictions for 2027 are in \u2014 from $25,000 to $150,000",
-   "link": "https://www.cnbc.com/2026/12/30/bitcoin-price-predictions-2027.html",
-   "published": "2026-12-30T06:44:35+00:00",
-   "image": "",
-   "source": "CNBC: World Markets",
-   "section": "business",
-   "summary": "Many commentators saw bitcoin hitting new highs in 2026, but that did not materialize due to security concerns and macro factors weighing on the market."
-  },
-  {
-   "title": "WTC Final Scenarios: What are India's chances after rain washes out AUS vs NZ Test?",
-   "link": "https://timesofindia.indiatimes.com/sports/cricket/news/wtc-final-scenarios-what-are-indias-chances-after-rain-washes-out-australia-vs-new-zealand-3rd-test/articleshow/137159850.cms",
-   "published": "2026-12-30T06:42:29+00:00",
-   "image": "",
-   "source": "The Times of India: Top Stories",
-   "section": "asia-pacific",
-   "summary": "India\u2019s WTC 2027 final hopes remain alive but face a tough challenge after South Africa strengthened their lead with a win over England. India sit fourth at 48.72%, while New Zealand and Australia occupy second and third. \u2026"
-  },
-  {
-   "title": "Young people have 'important part' in politics",
-   "link": "https://www.bbc.co.uk/news/articles/cw077zpv8kyko?at_medium=RSS&at_campaign=rss",
-   "published": "2026-12-30T06:38:21+00:00",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3367/live/bdcc5ac0-039a-11f2-961e-b970dd85c568.jpg",
-   "source": "BBC News: Business",
-   "section": "business",
-   "summary": "Young politicians across the Channel Islands say they want to bring a younger voice into politics."
-  },
-  {
-   "title": "Alcaraz and Rybakina eye more success as tennis season begins in Australia",
-   "link": "https://www.japantimes.co.jp/sports/2026/12/30/tennis/australian-tennis-season/",
-   "published": "2026-12-30T06:37:00+00:00",
-   "image": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/30/581818.JPG",
-   "source": "The Japan Times",
-   "section": "asia-pacific",
-   "summary": "The new tennis campaign gets underway on Friday with the mixed-team United Cup in Perth and Sydney."
-  },
-  {
-   "title": "From Infosys intern to AI entrepreneur: Hugging Face co-founder's B'luru connection",
-   "link": "https://timesofindia.indiatimes.com/city/bengaluru/french-entrepreneur-julien-chaumond-started-as-an-infosys-intern-in-bengaluru-in-2006-nearly-20-years-later-his-ai-startup-hugging-face-is-valued-at-nearly-13-billion-his-co-founders-social-media-post-has-now-brought-his-little-known-india-connection-to-light/articleshow/137160856.cms",
-   "published": "2026-12-30T06:36:22+00:00",
-   "image": "",
-   "source": "The Times of India: Top Stories",
-   "section": "asia-pacific",
-   "summary": "A social media exchange renewed attention to the Bengaluru links between Hugging Face co-founders Julien Chaumond and Cl\u00e9ment Delangue. Chaumond completed a five-month Infosys internship there in 2006; Delangue interned in the city and attended IIM Bangalore as an MBA exchange student in 2010\u201311. \u2026"
-  },
-  {
-   "title": "Indian-origin nurse stabbed to death on duty at Canada mental health centre; suspect held",
-   "link": "https://timesofindia.indiatimes.com/world/rest-of-world/indian-origin-nurse-stabbed-to-death-on-duty-at-canada-mental-health-centre-suspect-held/articleshow/137160430.cms",
-   "published": "2026-12-30T06:31:44+00:00",
-   "image": "https://timesofindia.indiatimes.com/photo/137160430.cms",
-   "source": "The Times of India: World",
-   "section": "asia-pacific",
-   "summary": ""
-  },
-  {
-   "title": "Bryson DeChambeau forfeits bankruptcy claims against troubled LIV Golf",
-   "link": "https://www.aljazeera.com/sports/2026/12/30/bryson-dechambeau-forfeiting-bankruptcy-claims-liv-golf-saudi-arabia?traffic_source=rss",
-   "published": "2026-12-30T06:28:42+00:00",
-   "image": "",
-   "source": "Al Jazeera",
-   "section": "world",
-   "summary": "LIV Golf, launched with the financial muscle of PIF, filed for bankruptcy protection in New Jersey in September."
-  },
-  {
-   "title": "Psychology: Why unannounced visits by in-laws can strain family relationships",
-   "link": "https://timesofindia.indiatimes.com/life-style/relationships/psychology-says-parents-in-law-who-repeatedly-visit-without-informing-their-married-children-may-have-difficulty-recognising-personal-boundaries-why-closeness-can-sometimes-turn-into-unwanted-interference/articleshow/137130496.cms",
-   "published": "2026-12-30T06:27:55+00:00",
-   "image": "",
-   "source": "The Times of India: Top Stories",
-   "section": "asia-pacific",
-   "summary": "Couples may disagree over unannounced visits from in-laws, as one partner values family access while another seeks privacy. A 2021 study followed 355 married couples for 16 years and linked differing perceptions of wives' families with divorce risk. \u2026"
-  },
-  {
-   "title": "Matrimonial site ordered to pay Rs 65k for failing to provide promised matches to customer",
-   "link": "https://timesofindia.indiatimes.com/legal/news/paid-rs-40000-for-sons-marriage-proposals-hyderabad-consumer-court-finds-matrimonial-site-guilty-of-unfair-trade-practice-orders-rs-50000-compensation-and-rs-15000-costs-for-customer/articleshow/137160705.cms",
-   "published": "2026-12-30T06:27:28+00:00",
-   "image": "",
-   "source": "The Times of India: Top Stories",
-   "section": "asia-pacific",
-   "summary": "Hyderabad commission held Sahi Saathi Matrimony liable after it failed to provide promised services for Rs 40,000. The customer said suitable profiles were not sent for his son, and his payment was not refunded. \u2026"
-  },
-  {
-   "title": "After Cuba, North Korea\u2019s nuclear \u2018renewal\u2019 raises US deterrence doubts",
-   "link": "https://www.scmp.com/week-asia/politics/article/3379784/after-cuba-north-koreas-nuclear-renewal-raises-us-deterrence-doubts",
-   "published": "2026-12-30T06:22:37+00:00",
-   "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/30/1c97fd9e-cf34-4b92-8fae-960701728c13_8c5d7f89.jpg?itok=YAwdsqsS&v=1798611365",
-   "source": "South China Morning Post: Asia",
-   "section": "asia-pacific",
-   "summary": "Kim Jong-un has told the world that North Korea can strike first and retaliate, using the recent US attack on Cuba to argue that countries without the power to resist aggression lose their sovereignty. \u2026"
   }
  ]
 }
