@@ -2,6 +2,26 @@
  "_note": "Our own stories. wire.py reads this list. A story appears on the site ONLY if signed_off_by is filled in and its embargo time (UTC, or null) has passed. kind: story | release. sponsored: true puts a SPONSORED label on every card and in the RSS title. lead: true makes it the homepage lead. Every image needs photo_credit, and its license is recorded in data/image-credits.json.",
  "articles": [
   {
+   "url": "brandon-mccullum-jesus-hes-what-we-need-new-gospel-single-press-release.html",
+   "kind": "release",
+   "section": "faith-culture",
+   "tag": "Gospel music",
+   "lead": false,
+   "title": "Brandon McCullum Releases New Gospel Single “Jesus He’s What We Need”",
+   "dek": "The director of the award-winning musical short film “I’m Coming Home” answers troubled times with a funk-driven song of faith, streaming now on all major platforms.",
+   "image": "img/brandon-mccullum/cover-wide.jpg",
+   "image_alt": "Cover art for Jesus He’s What We Need: Brandon McCullum seated in a black vest and gold striped tie, with the song title across the front",
+   "photo_credit": "Cover art courtesy of Brandon McCullum / B MAC Productions LLC",
+   "social_image": "img/brandon-mccullum/single-card.jpg",
+   "date": "2027-01-02",
+   "published": "2027-01-02T07:29:33+00:00",
+   "byline": "B MAC Productions LLC (press release)",
+   "byline_short": "Press release",
+   "signed_off_by": "Terry Bryant (directed in chat, Jan 1, 2027)",
+   "embargo": null,
+   "sponsored": true
+  },
+  {
    "url": "is-mojtaba-khamenei-alive-trump-50-50-maybe-70-30-mashhad-bunker-strike-jalili-killed-january-2-2027.html",
    "kind": "story",
    "section": "middle-east",
