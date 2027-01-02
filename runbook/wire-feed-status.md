@@ -2,13 +2,13 @@
 
 Rewritten by wire.py on every run. Plain English: which feeds answered on the latest run, which were dropped and why, and which of our stories are being held.
 
-Latest run: 2027-01-02 14:30 UTC. Feeds answering: 38 of 40. Wire items on the site: 2051.
+Latest run: 2027-01-02 15:44 UTC. Feeds answering: 38 of 40. Wire items on the site: 2043.
 
-Story pages (trial, STORY_PAGES = True): 187 live in docs/s/ (135 written or updated this run, 28 removed because their headline left the wire).
+Story pages (trial, STORY_PAGES = True): 190 live in docs/s/ (144 written or updated this run, 48 removed because their headline left the wire).
 
 | Feed | Section | Result | Items | With photo |
 |---|---|---|---|---|
-| BBC News: World | world | ok | 42 | 42 |
+| BBC News: World | world | ok | 43 | 43 |
 | BBC News: US & Canada | americas | ok | 24 | 24 |
 | BBC News: Latin America | americas | ok | 19 | 19 |
 | BBC News: Europe | europe | ok | 25 | 25 |
@@ -23,12 +23,12 @@ Story pages (trial, STORY_PAGES = True): 187 live in docs/s/ (135 written or upd
 | The Guardian: Africa | africa | ok | 20 | 20 |
 | The Guardian: Middle East | middle-east | ok | 20 | 20 |
 | The Guardian: Asia-Pacific | asia-pacific | ok | 20 | 20 |
-| NPR: World | world | ok | 10 | 6 |
+| NPR: World | world | ok | 10 | 7 |
 | DW: Top Stories | world | ok | 21 | 0 |
 | DW: Business | business | ok | 20 | 0 |
-| France 24: World | world | ok | 24 | 22 |
+| France 24: World | world | ok | 24 | 21 |
 | France 24: Africa | africa | ok | 30 | 29 |
-| France 24: Middle East | middle-east | dropped (HTTP 403) | 0 | 0 |
+| France 24: Middle East | middle-east | ok | 30 | 30 |
 | CBC News: World | world | dropped (TimeoutError) | 0 | 0 |
 | Euronews | europe | ok | 50 | 0 |
 | Africanews | africa | ok | 50 | 50 |
@@ -46,7 +46,7 @@ Story pages (trial, STORY_PAGES = True): 187 live in docs/s/ (135 written or upd
 | Vatican News | faith-culture | ok | 50 | 49 |
 | BBC News: Technology | tech | ok | 21 | 21 |
 | Ars Technica | tech | ok | 20 | 20 |
-| The Register | tech | ok | 50 | 50 |
+| The Register | tech | dropped (HTTP 403) | 0 | 0 |
 | TechCrunch | tech | ok | 20 | 0 |
 
 ## Held stories (not on any page, feed or sitemap)

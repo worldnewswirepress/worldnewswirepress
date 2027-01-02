@@ -2,13 +2,418 @@
  "_note": "Last good wire items, so a run where every feed fails does not blank the site. Rewritten by wire.py every run.",
  "items": [
   {
-   "title": "Trump gives update after US-Israel strikes on Iran prompt retaliation across the Middle East \u2013 live",
+   "title": "Trump says US will \u2018continue until we have destroyed Iran\u2019s war machine\u2019 as he rails against Democrats and his predecessors \u2013 live",
    "link": "https://www.theguardian.com/world/live/2027/jan/01/explosions-iran-tehran-cities-us-israel-military-operations",
-   "published": "2027-01-02T14:29:27+00:00",
+   "published": "2027-01-02T15:43:31+00:00",
    "image": "https://i.guim.co.uk/img/media/824c2c936fa1cac16f24f60a8ec82380f156d239/1598_1787_3964_3171/master/3964.jpg?width=140&quality=85&auto=format&fit=max&s=f6d6273fa8be7bd8d1ea2cc2afa0d0a3",
    "source": "The Guardian: Middle East",
    "section": "middle-east",
-   "summary": "Iran claims Mojtaba Khamenei not dead after Donald Trump says 50-70% chance assassination attempt was successful Full report: US-Israeli airstrikes provoke retaliation by Iran Analysis: Trump lashes out with madness and fire What we know so far about the latest strikes Incoming US Senate majority leader Chuck Schumer\u2026"
+   "summary": "US president says \u2018we\u2019re not leaving\u2019 Iran and attacks previous presidents and domestic critics after US-Israel strikes on Iran lead to retaliation across the Middle East Full report: US-Israeli airstrikes provoke retaliation by Iran Analysis: Trump lashes out with madness and fire What we know so far about the latest\u2026"
+  },
+  {
+   "title": "Republicans rally around Trump after fresh military strikes in Iran",
+   "link": "https://www.theguardian.com/world/2027/jan/02/republicans-trump-iran-attacks",
+   "published": "2027-01-02T15:36:33+00:00",
+   "image": "https://i.guim.co.uk/img/media/b5f88f9a314220bf69f3104ce0c3f6b85a054d96/458_0_4583_3667/master/4583.jpg?width=140&quality=85&auto=format&fit=max&s=096ec806244da8d9cf7f1b9d36735327",
+   "source": "The Guardian: Middle East",
+   "section": "middle-east",
+   "summary": "Support for military action in Iran overwhelmed dissent in Republican ranks following midterm election wipeout Middle East crisis \u2013 latest updates What next for Cuba\u2019s government and could Trump\u2019s attack backfire? \u2026"
+  },
+  {
+   "title": "World leaders urge US, Israel and Iran to return to diplomacy as conflict spirals",
+   "link": "https://www.theguardian.com/world/2027/jan/02/world-leaders-urge-us-israel-and-iran-to-return-to-diplomacy-as-conflict-spirals",
+   "published": "2027-01-02T15:36:10+00:00",
+   "image": "https://i.guim.co.uk/img/media/b4592cf1fd6d00b0919536e4ac7f6b5f3fc0f210/355_0_2536_2029/master/2536.jpg?width=140&quality=85&auto=format&fit=max&s=0dd58f76f2c8c88597d94c14b7ee75d4",
+   "source": "The Guardian: Middle East",
+   "section": "middle-east",
+   "summary": "Moscow accuses US and Israel of aggression as leaders around globe appeal for end to major escalation US and Israel attack Iran \u2013 latest updates World leaders have reacted to the US-Israeli strikes on Iran by urging all parties to exercise restraint and return to diplomacy, while China and Russia have condemned the\u2026"
+  },
+  {
+   "title": "UK PM Andy Burnham distances Britain from US-Israel strikes on Iran",
+   "link": "https://timesofindia.indiatimes.com/world/uk/we-dont-support-them-uk-pm-andy-burnham-distances-britain-from-us-israel-strikes-on-iran/articleshow/137252780.cms",
+   "published": "2027-01-02T15:35:15+00:00",
+   "image": "",
+   "source": "The Times of India: Top Stories",
+   "section": "asia-pacific",
+   "summary": ""
+  },
+  {
+   "title": "CIA director says Iran leadership authorized use of chemical agents to attack the US",
+   "link": "https://www.france24.com/en/cia-director-says-iran-leadership-authorized-use-of-chemical-agents-to-attack-the-us",
+   "published": "2027-01-02T15:34:33+00:00",
+   "image": "https://s.france24.com/media/display/33c63d30-06c1-11f2-b5a8-c96e65c7c051/w:1024/p:16x9/EN-20270102-161431-162134-CS.jpg",
+   "source": "France 24: World",
+   "section": "americas",
+   "summary": "CIA director says Iran leadership authorized use of chemical, biological agents to attack US military assets in Mideast."
+  },
+  {
+   "title": "A mountain lion walked over 50 miles into San Francisco, was caught and released back in the hills; he has since crossed a deadly freeway at least six times and survived",
+   "link": "https://timesofindia.indiatimes.com/world/us/a-mountain-lion-walked-over-50-miles-into-san-francisco-was-caught-and-released-back-in-the-hills-he-has-since-crossed-a-deadly-freeway-at-least-six-times-and-survived/articleshow/137219858.cms",
+   "published": "2027-01-02T15:30:00+00:00",
+   "image": "https://timesofindia.indiatimes.com/photo/137219858.cms",
+   "source": "The Times of India: World",
+   "section": "asia-pacific",
+   "summary": ""
+  },
+  {
+   "title": "Brighton beat Manchester United 4-2 to move second in Premier League",
+   "link": "https://www.aljazeera.com/sports/2027/1/2/brighton-beat-manchester-united-4-2-to-move-second-in-premier-league?traffic_source=rss",
+   "published": "2027-01-02T15:29:46+00:00",
+   "image": "",
+   "source": "Al Jazeera",
+   "section": "world",
+   "summary": "Brighton overcome an improved United, but defensive woes haunt relegation-threatened giants once again."
+  },
+  {
+   "title": "Hegseth says US will \u2018negotiate with bombs\u2019 as it seeks to end Iran war",
+   "link": "https://www.france24.com/en/hegseth-says-us-will-negotiate-with-bombs-as-it-seeks-to-end-iran-war",
+   "published": "2027-01-02T15:26:03+00:00",
+   "image": "https://s.france24.com/media/display/476e8406-06c0-11f2-8403-595a5dbdf734/w:1024/p:16x9/EN-20270102-155703-160728-CS.jpg",
+   "source": "France 24: World",
+   "section": "americas",
+   "summary": "Pentagon chief Pete Hegseth said the U.S. military will now \"negotiate with bombs\" as the Trump administration looks to bring finality to the 10-month war with Iran."
+  },
+  {
+   "title": "Iran war reignited with major Israeli-US strikes across the country",
+   "link": "https://www.france24.com/en/iran-war-reignited-with-major-israeli-us-strikes-across-the-country",
+   "published": "2027-01-02T15:23:45+00:00",
+   "image": "https://s.france24.com/media/display/29860458-06bd-11f2-af3e-595a5dbdf734/w:1024/p:16x9/EN-20270102-151015-151328-CS.jpg",
+   "source": "France 24: World",
+   "section": "middle-east",
+   "summary": "Kethevane Gorjestani gives us her analysis."
+  },
+  {
+   "title": "A Maine man spent decades building an 80-ton steel schooner in his backyard from scrap; he says it is ready to launch, but voters rejected the ramp that would get it to sea",
+   "link": "https://timesofindia.indiatimes.com/world/us/a-maine-man-spent-decades-building-an-80-ton-steel-schooner-in-his-backyard-from-scrap-he-says-it-is-ready-to-launch-but-voters-rejected-the-ramp-that-would-get-it-to-sea/articleshow/137219860.cms",
+   "published": "2027-01-02T15:22:20+00:00",
+   "image": "https://timesofindia.indiatimes.com/photo/137219860.cms",
+   "source": "The Times of India: World",
+   "section": "asia-pacific",
+   "summary": ""
+  },
+  {
+   "title": "Flights across the Middle East disrupted after U.S. and Israel resume Iran strikes",
+   "link": "https://www.cnbc.com/2027/01/02/middle-east-flights-disrupted-as-us-and-israel-resume-iran-strikes-.html",
+   "published": "2027-01-02T15:22:08+00:00",
+   "image": "",
+   "source": "CNBC: World Markets",
+   "section": "business",
+   "summary": "Emirates airline temporarily suspended check-in for flights departing from Dubai, with several UAE-bound flights landing in neighboring Muscat in Oman."
+  },
+  {
+   "title": "What is the 'Mother of All Bombs' and how powerful is this US weapon?",
+   "link": "https://www.bbc.co.uk/news/articles/cx7vv79ge32yo?at_medium=RSS&at_campaign=rss",
+   "published": "2027-01-02T15:20:32+00:00",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/bd67/live/0b9d4bf0-06b2-11f2-b295-c93e3a4dcb90.jpg",
+   "source": "BBC News: World",
+   "section": "americas",
+   "summary": "The US says it has struck Iran's Farsi island using a bomb thought to be one of the most powerful non-nuclear weapons in its arsenal."
+  },
+  {
+   "title": "EU\u2019s Kallas calls emergency foreign ministers\u2019 meeting over Middle East escalation",
+   "link": "https://www.scmp.com/news/world/europe/article/3380135/eus-kallas-calls-emergency-foreign-ministers-meeting-over-middle-east-escalation",
+   "published": "2027-01-02T15:19:54+00:00",
+   "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2027/01/02/7322bfa0-a627-4322-9232-c7befafafdbb_2622f64c.jpg?itok=JGpQPWf6&v=1798903188",
+   "source": "South China Morning Post: World",
+   "section": "middle-east",
+   "summary": "European Union foreign policy chief Kaja Kallas said on Saturday she would convene \u200can extraordinary meeting of the bloc\u2019s foreign ministers by videoconference on Sunday to coordinate the EU\u2019s response to the situation in Iran. \u2026"
+  },
+  {
+   "title": "Trump says US will fight Iran until 'total victory' despite Democratic opposition",
+   "link": "https://www.euronews.com/2027/01/02/trump-says-us-will-fight-iran-until-total-victory-despite-democratic-opposition",
+   "published": "2027-01-02T15:17:49+00:00",
+   "image": "",
+   "source": "Euronews",
+   "section": "europe",
+   "summary": "Trump used his first news conference since the latest attacks to defend the military campaign, attack Democratic opponents and repeat unsubstantiated claims about Iranian threats."
+  },
+  {
+   "title": "Rubio says Iran has been 'hyper-fueling' its weapons programs",
+   "link": "https://www.france24.com/en/rubio-says-iran-has-been-hyper-fueling-its-weapons-programs",
+   "published": "2027-01-02T15:16:03+00:00",
+   "image": "https://s.france24.com/media/display/7b9ab496-06bd-11f2-9c81-c96e65c7c051/w:1024/p:16x9/EN-20270102-154858-155701-CS.jpg",
+   "source": "France 24: World",
+   "section": "middle-east",
+   "summary": "Secretary of State Marco Rubio said the new U.S. and Israeli strikes against Iran were needed because Iran is \u201chyper-fueling\u201d its advanced weapons program and attacking shipping."
+  },
+  {
+   "title": "Qatar condemns Iranian drone attack on learning disabilities school in Doha",
+   "link": "https://www.aljazeera.com/news/2027/1/2/qatar-condemns-iranian-drone-attack-on-learning-disabilities-school-in-doha?traffic_source=rss",
+   "published": "2027-01-02T15:14:25+00:00",
+   "image": "",
+   "source": "Al Jazeera",
+   "section": "middle-east",
+   "summary": "Qatar\u2019s foreign ministry says attack on school for students with learning difficulties 'violation of international law'."
+  },
+  {
+   "title": "Trump says war only ends when US has 'destroyed Iran's war machine'",
+   "link": "https://www.france24.com/en/trump-says-war-only-ends-when-us-has-destroyed-iran-s-war-machine",
+   "published": "2027-01-02T15:09:47+00:00",
+   "image": "https://s.france24.com/media/display/a5989c32-06bc-11f2-a566-59ec80bf33d0/w:1024/p:16x9/EN-20270102-152238-154857-CS.jpg",
+   "source": "France 24: World",
+   "section": "americas",
+   "summary": "The US war on Tehran will persist until Washington has \"destroyed Iran's war machine,\" President Donald Trump vowed Saturday at a press conference, a day after fresh strikes on the country."
+  },
+  {
+   "title": "India's trade with West Asia faces fresh uncertainty after US-Israel strikes on Iran",
+   "link": "https://timesofindia.indiatimes.com/business/india-business/iran-conflict-fresh-us-israel-strikes-may-disrupt-indias-exports-to-west-asia-raise-shipping-costs/articleshow/137252102.cms",
+   "published": "2027-01-02T15:08:55+00:00",
+   "image": "",
+   "source": "The Times of India: Top Stories",
+   "section": "asia-pacific",
+   "summary": "India's exporters warn strikes by the United States and Israel on Iran could disrupt trade. Rice, pharmaceuticals, textiles and engineering goods may face delays, rising freight charges and insurance costs. The Strait of Hormuz carries shipments and disruptions could alter routes, deliveries and payment schedules. \u2026"
+  },
+  {
+   "title": "Falling Iranian missile debris kills several across the Middle East",
+   "link": "https://www.aljazeera.com/video/newsfeed/2027/1/2/falling-iranian-missile-debris-kills-several-across-the-middle-east?traffic_source=rss",
+   "published": "2027-01-02T15:08:54+00:00",
+   "image": "",
+   "source": "Al Jazeera",
+   "section": "middle-east",
+   "summary": "Missile wreckage has been found from Syria to the occupied West Bank as Iran retaliates against US-Israeli strikes."
+  },
+  {
+   "title": "Photos: See the aftermath of U.S.-Israel strikes",
+   "link": "https://www.npr.org/sections/the-picture-show/2027/01/02/nx-s1-6099738/photos-see-the-aftermath-of-u-s-israel-strikes",
+   "published": "2027-01-02T15:07:59+00:00",
+   "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/6720x4480+0+0/resize/6720x4480!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F31%2Fbe%2Fc7303d914bd28f236868007cd7c5%2F2027-01-02t103027z-530046989-rc23kpab6k1l-rtrmadp-3-iran-crisis.JPG",
+   "source": "NPR: World",
+   "section": "middle-east",
+   "summary": "The Israeli military says it targeted Iranian Supreme Leader Mojtaba Khamenei in a strike in his home city of Mashhad."
+  },
+  {
+   "title": "UK does not support Iran strikes, says Burnham after urging Trump to consider \u2018alternatives\u2019",
+   "link": "https://www.theguardian.com/politics/2027/jan/02/burnham-urged-trump-to-consider-alternatives-to-iran-attacks-in-call",
+   "published": "2027-01-02T15:06:31+00:00",
+   "image": "https://i.guim.co.uk/img/media/94c2c64f8450bdd4d19bd704f1864a165b279cc4/401_0_4007_3205/master/4007.jpg?width=140&quality=85&auto=format&fit=max&s=d252852bfae1bd6848ce73a4e8fd56c5",
+   "source": "The Guardian: World",
+   "section": "middle-east",
+   "summary": "British PM shares \u2018deep frustration\u2019 with regime but argues that more conflict does not serve anyone\u2019s interests US and Israel attack Iran \u2013 latest updates Full report Andy Burnham has said the UK does not support the strikes on Iran by the US and Israel, and that he had urged Donald Trump to avoid military action. \u2026"
+  },
+  {
+   "title": "Listen: Tehran retaliates after new US-Israeli strikes on Iran",
+   "link": "https://www.bbc.co.uk/sounds/play/p0px27bn?at_medium=RSS&at_campaign=rss",
+   "published": "2027-01-02T15:06:00+00:00",
+   "image": "https://ichef.bbci.co.uk/images/ic/240x135/p0px27ng.jpg",
+   "source": "BBC News: World",
+   "section": "middle-east",
+   "summary": "Iran says more than 90 people have been killed as the US and Israel hit nuclear sites"
+  },
+  {
+   "title": "Rapsody finds Her freedom, embracing singing and a new sound",
+   "link": "http://www.africanews.com/2027/01/02/rapsody-finds-her-freedom-embracing-singing-and-a-new-sound/",
+   "published": "2027-01-02T15:02:10+00:00",
+   "image": "http://images.euronews.com/articles/stories/10/05/57/61/640x360_cmsv2_81eb7275-0ec6-5651-8dcb-b989a8894739-10055761.jpg?1798892612",
+   "source": "Africanews",
+   "section": "africa",
+   "summary": "Rapsody often hummed around the studio, and one day, a comment caught her off guard. Her producer, Denaun Porter, told her she had a nice voice and should try singing."
+  },
+  {
+   "title": "Jeff Bezos corrects claim that Amazon lost money for years: \u2018That\u2019s called investing\u2019",
+   "link": "https://timesofindia.indiatimes.com/technology/tech-news/jeff-bezos-corrects-the-statement-that-amazon-lost-money-for-years-says-thats-called-investing-just-for-/articleshow/137252116.cms",
+   "published": "2027-01-02T14:59:19+00:00",
+   "image": "",
+   "source": "The Times of India: Top Stories",
+   "section": "asia-pacific",
+   "summary": "At Semafor\u2019s conference, Jeff Bezos corrected a reporter\u2019s characterization of Amazon\u2019s early losses, calling them investments in future growth. Discussing AI firms nearing possible public listings, he said new technology waves attract funding for both promising and flawed experiments because results are uncertain. \u2026"
+  },
+  {
+   "title": "Watch: Iran's strikes hit US targets across Middle East as tensions escalate",
+   "link": "https://timesofindia.indiatimes.com/world/middle-east/watch-irans-strikes-hit-us-targets-across-middle-east-as-tensions-escalate-videos-capture-aftermath/articleshow/137251379.cms",
+   "published": "2027-01-02T14:58:54+00:00",
+   "image": "https://timesofindia.indiatimes.com/photo/137251379.cms",
+   "source": "The Times of India: World",
+   "section": "middle-east",
+   "summary": ""
+  },
+  {
+   "title": "Tehran retaliates: which countries have been targeted by Iran after US-Israel strikes?",
+   "link": "https://www.theguardian.com/world/2027/jan/02/eight-countries-hit-after-us-israel-strikes-on-iran",
+   "published": "2027-01-02T14:56:23+00:00",
+   "image": "https://i.guim.co.uk/img/media/4489f8e9fc0ed675d40b0bfcaa7f394b8658754e/716_0_6035_4827/master/6035.jpg?width=140&quality=85&auto=format&fit=max&s=2915aaa6e520cd452f9e6fc0bb0f0820",
+   "source": "The Guardian: World",
+   "section": "middle-east",
+   "summary": "US embassies and military bases among targets in countries including Saudi Arabia, Oman and Bahrain US-Israel attacks on Iran \u2013 latest updates A huge wave of US-Israeli strikes on Iran has prompted a fierce backlash from Iran, with at least eight countries in the Middle East targeted in retaliatory drone and missile\u2026"
+  },
+  {
+   "title": "Israel: Israelis take shelter as Iranian missiles fly overhead",
+   "link": "https://www.france24.com/en/video/20270102-israel-israelis-take-shelter-as-iranian-missiles-fly-overhead",
+   "published": "2027-01-02T14:54:35+00:00",
+   "image": "https://s.france24.com/media/display/f83e053c-06bf-11f2-9a11-dda51d11c6f2/w:1024/p:16x9/EN-Israeli-take-shelter-00-00-00-23-Immagine002.jpg",
+   "source": "France 24: World",
+   "section": "middle-east",
+   "summary": "Israelis take shelter in an underground car park in Tel Aviv as air defences intercept missiles launched as the United States and Israel resumed war on Iran."
+  },
+  {
+   "title": "Trump defends Iran strikes, cites alleged plots to assassinate him",
+   "link": "https://www.scmp.com/news/china/diplomacy/article/3380134/trump-defends-iran-strikes-boasts-about-greenland-venezuela",
+   "published": "2027-01-02T14:51:11+00:00",
+   "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2027/01/02/fc241bf5-b15a-4f20-994d-a618c8a0c603_7145c885.jpg?itok=YIs8kytE&v=1798903742",
+   "source": "South China Morning Post: World",
+   "section": "middle-east",
+   "summary": "US President Donald Trump defended the latest US-Israel attack on Iran, saying Tehran pursued \u201csophisticated plots\u201d to assassinate him and other American officials, as the joint assault pushed the Middle East conflict into a new phase of escalation. \u2026"
+  },
+  {
+   "title": "UK homeowner wins extension appeal after council cites \u2018typing error\u2019; ordered to pay costs",
+   "link": "https://timesofindia.indiatimes.com/world/uk/an-english-homeowner-was-told-by-email-that-his-extension-would-most-likely-be-approved-then-the-council-refused-it-and-blamed-a-typing-and-drafting-error-he-has-won-permission-and-the-council-must-pay-his-costs/articleshow/137251946.cms",
+   "published": "2027-01-02T14:50:10+00:00",
+   "image": "https://timesofindia.indiatimes.com/photo/137251946.cms",
+   "source": "The Times of India: World",
+   "section": "asia-pacific",
+   "summary": ""
+  },
+  {
+   "title": "The curious case of India\u2019s lost property detective",
+   "link": "https://www.aljazeera.com/features/longform/2027/1/2/the-curious-case-of-indias-lost-property-detective?traffic_source=rss",
+   "published": "2027-01-02T14:49:25+00:00",
+   "image": "",
+   "source": "Al Jazeera",
+   "section": "americas",
+   "summary": "For Rakesh Sharma, retirement has done little to curb an obsession that has seen him return 2,000 forgotten belongings."
+  },
+  {
+   "title": "Eisenkot says joint US-Israel campaign against Iran was long planned",
+   "link": "https://www.aljazeera.com/video/newsfeed/2027/1/2/2-1-clip-eisenkot-us-israel-joint-campaign-iran-planned?traffic_source=rss",
+   "published": "2027-01-02T14:48:19+00:00",
+   "image": "",
+   "source": "Al Jazeera",
+   "section": "middle-east",
+   "summary": "Israeli Prime Minister Gadi Eisenkot says the joint US-Israeli military campaign against Iran was planned."
+  },
+  {
+   "title": "Israeli strike on vehicle in Gaza City kills two Palestinian",
+   "link": "https://www.aljazeera.com/video/newsfeed/2027/1/2/2-01-clip-palestinians-killed-in-gazacity?traffic_source=rss",
+   "published": "2027-01-02T14:48:11+00:00",
+   "image": "",
+   "source": "Al Jazeera",
+   "section": "middle-east",
+   "summary": "An Israeli strike targeted a vehicle at the al-Sina'a intersection in western Gaza City. Palestinian media reported."
+  },
+  {
+   "title": "\ud83d\udd34 Live: Trump claims that if Iran had nuclear weapons, it would use them within 24 hours",
+   "link": "https://www.france24.com/en/middle-east/20270102-live-the-us-and-israel-strike-iran-with-mother-of-all-bombs-tehran-responds",
+   "published": "2027-01-02T14:47:24+00:00",
+   "image": "",
+   "source": "France 24: World",
+   "section": "americas",
+   "summary": ""
+  },
+  {
+   "title": "Tesla reports deliveries of 511,000 for fourth quarter and 1.84 million for 2026",
+   "link": "https://www.cnbc.com/2027/01/02/tesla-tsla-q4-2026-vehicle-deliveries.html",
+   "published": "2027-01-02T14:44:45+00:00",
+   "image": "",
+   "source": "CNBC: World Markets",
+   "section": "business",
+   "summary": "Tesla's stock is coming off its first annual drop since 2022 as EV competition continues to intensify, particularly in China."
+  },
+  {
+   "title": "Trump says military strikes on Iran will continue until \u2018total victory\u2019",
+   "link": "https://www.aljazeera.com/news/2027/1/2/trump-touts-scale-of-iran-strikes-during-mar-a-lago-press-conference?traffic_source=rss",
+   "published": "2027-01-02T14:43:40+00:00",
+   "image": "",
+   "source": "Al Jazeera",
+   "section": "americas",
+   "summary": "Trump said the renewed strikes \"dwarfed\" the strikes on Iran that began the conflict in February."
+  },
+  {
+   "title": "Surge in heating oil prices after strikes on Iran",
+   "link": "https://www.bbc.co.uk/news/articles/cmqll2xvedgno?at_medium=RSS&at_campaign=rss",
+   "published": "2027-01-02T14:39:18+00:00",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ec6a/live/f9d59610-b02c-11f1-a8a9-13be82d23441.jpg",
+   "source": "BBC News: Business",
+   "section": "business",
+   "summary": "Some suppliers have been quoting around \u00a3330 for 300 litres, which had an average price of \u00a3275 on New Year's Eve."
+  },
+  {
+   "title": "Scores of Middle East flights cancelled after renewal of attacks on Iran by US and Israel",
+   "link": "https://www.theguardian.com/world/2027/jan/02/middle-east-flights-cancelled-attacks-iran-us-israel",
+   "published": "2027-01-02T14:38:38+00:00",
+   "image": "https://i.guim.co.uk/img/media/3f3b69431f7ace05589940b0a5480cd493bd7b39/190_0_3169_2535/master/3169.jpg?width=140&quality=85&auto=format&fit=max&s=f073402ab4008618e203c9cff126adc1",
+   "source": "The Guardian: World",
+   "section": "middle-east",
+   "summary": "Travel to and within region hit by resumption of hostilities with airports facing significant levels of disruption US and Israel attack Iran \u2013 latest updates The fresh wave of US and Israeli attacks on Iran has caused significant transport disruption in the Middle East at one of the busiest times of year for the\u2026"
+  },
+  {
+   "title": "Arizona crash victims lose jury trial and must pay driver $6,566 after rejecting $4,500 award",
+   "link": "https://timesofindia.indiatimes.com/world/us/two-people-in-a-truck-were-hit-from-behind-in-arizona-and-were-awarded-4500-in-damages-they-wanted-more-and-took-the-case-to-a-jury-lost-and-judges-have-now-upheld-an-order-for-them-to-pay-the-other-driver-6566-79/articleshow/137251552.cms",
+   "published": "2027-01-02T14:37:30+00:00",
+   "image": "https://timesofindia.indiatimes.com/photo/137251552.cms",
+   "source": "The Times of India: World",
+   "section": "asia-pacific",
+   "summary": ""
+  },
+  {
+   "title": "Iraq\u2019s US embassy targeted in Iranian drone attacks",
+   "link": "https://www.aljazeera.com/video/newsfeed/2027/1/2/iraqs-us-embassy-targeted-in-iranian-drone-attacks?traffic_source=rss",
+   "published": "2027-01-02T14:35:18+00:00",
+   "image": "",
+   "source": "Al Jazeera",
+   "section": "middle-east",
+   "summary": "Smoke and flames rose from the US embassy in Baghdad after it was targeted in five Iranian drone attacks."
+  },
+  {
+   "title": "Iran attacks school for students with disabilities, other civilian sites and US embassy in Doha",
+   "link": "https://www.euronews.com/2027/01/02/iran-attacks-school-for-students-with-disabilities-in-doha",
+   "published": "2027-01-02T14:34:51+00:00",
+   "image": "",
+   "source": "Euronews",
+   "section": "europe",
+   "summary": "Qatar condemned \u201cin strongest terms\u201d an Iranian drone attack on a school in Doha, calling the targeting of civilian infrastructure as \u201ca dangerous pattern.\u201d Iran also attacked a logistics facility and the US embassy in Doha on Saturday, after Qatar acted as the main mediator of US-Iran peace talks."
+  },
+  {
+   "title": "\u2018If you don't like it, go back to your country\u2019: International student says Chinese university did not allow New Year celebrations; teachers were put outside dormitory so that no one could go out",
+   "link": "https://timesofindia.indiatimes.com/world/china/if-you-dont-like-it-go-back-to-your-country-international-student-says-chinese-university-did-not-allow-new-year-celebrations-teachers-were-put-outside-dormitory-so-that-no-one-could-go-out/articleshow/137251378.cms",
+   "published": "2027-01-02T14:30:09+00:00",
+   "image": "https://timesofindia.indiatimes.com/photo/137251378.cms",
+   "source": "The Times of India: World",
+   "section": "asia-pacific",
+   "summary": ""
+  },
+  {
+   "title": "Jerusalem Daily: Israel kills people in Gaza and Iran",
+   "link": "https://www.aljazeera.com/video/newsfeed/2027/1/2/jerusalem-daily-israel-kills-people-in-gaza-and-iran?traffic_source=rss",
+   "published": "2027-01-02T14:29:26+00:00",
+   "image": "",
+   "source": "Al Jazeera",
+   "section": "middle-east",
+   "summary": "Israelis partied in a car park as sirens sounded. Earlier in the day, Israel killed at least 20 people in Gaza."
+  },
+  {
+   "title": "Utah couple lose appeal after spending $312,000 on six homes planned for nightly rentals",
+   "link": "https://timesofindia.indiatimes.com/world/us/a-utah-couple-asked-county-officials-whether-six-new-houses-could-be-rented-out-by-the-night-and-were-told-yes-they-say-they-spent-over-312000-before-permits-were-put-on-hold-and-judges-have-now-ruled-against-them/articleshow/137248583.cms",
+   "published": "2027-01-02T14:25:49+00:00",
+   "image": "https://timesofindia.indiatimes.com/photo/137248583.cms",
+   "source": "The Times of India: World",
+   "section": "asia-pacific",
+   "summary": ""
+  },
+  {
+   "title": "US-Israeli strikes hit Karbala religious site, killing 11 worshippers",
+   "link": "https://www.aljazeera.com/video/newsfeed/2027/1/2/us-israeli-strikes-hit-karbala-religious-site-killing-11-worshippers?traffic_source=rss",
+   "published": "2027-01-02T14:25:09+00:00",
+   "image": "",
+   "source": "Al Jazeera",
+   "section": "middle-east",
+   "summary": "A reported US-Israeli strike hit a religious site in the Iraqi city of Karbala killing 11"
+  },
+  {
+   "title": "Turkiye tells Iran ready to help restart diplomacy after US-Israeli strikes",
+   "link": "https://www.aljazeera.com/news/2027/1/2/turkiye-tells-iran-ready-to-help-restart-diplomacy-after-us-israeli-strikes?traffic_source=rss",
+   "published": "2027-01-02T14:25:03+00:00",
+   "image": "",
+   "source": "Al Jazeera",
+   "section": "middle-east",
+   "summary": "Turkish foreign minister expresses concern about attacks by all sides, pushes for dialogue to prevent escalation."
+  },
+  {
+   "title": "Uber CEO Dara Khosrowshahi says that he does not talk about work-life balance",
+   "link": "https://timesofindia.indiatimes.com/technology/tech-news/uber-ceo-dara-khosrowshahi-says-that-he-does-not-talk-about-work-life-balance-as-one-thing-non-negotiable-at-the-company-is-/articleshow/137251278.cms",
+   "published": "2027-01-02T14:20:16+00:00",
+   "image": "",
+   "source": "The Times of India: Top Stories",
+   "section": "asia-pacific",
+   "summary": "Uber CEO Dara Khosrowshahi says employees are expected to deliver results and stay responsive, even on weekends. In a podcast, he described effort as a learnable skill built through focus and persistence. Workers who do not improve after feedback may be let go, while others earn autonomy. \u2026"
   },
   {
    "title": "Survivors report at least 25 dead after boats hit rig off the coast of Tunisia",
@@ -38,6 +443,15 @@
    "summary": "#Iran\u2019s airspace emptied early Saturday as the #US and #Israel resumed strikes on the country.Flight tracker Flightradar24 showed aircraft clearing Iranian skies.Dubai airports also reported delays and cancellations following a partial closure of #UAE airspace."
   },
   {
+   "title": "Man sets himself ablaze at SP office over police inaction in theft case; 3 cops suspended",
+   "link": "https://timesofindia.indiatimes.com/city/kanpur/up-man-sets-himself-ablaze-at-hamirpur-sp-office-over-alleged-police-inaction-on-house-theft-suffers-90-burns-3-policemen-suspended/articleshow/137251091.cms",
+   "published": "2027-01-02T14:10:39+00:00",
+   "image": "",
+   "source": "The Times of India: Top Stories",
+   "section": "asia-pacific",
+   "summary": "A Hamirpur man allegedly set himself on fire at the superintendent of police\u2019s office over a reported theft. Lalit Kushwaha, 38, suffered about 90% burns after pouring kerosene on himself and igniting it around 11am Saturday. \u2026"
+  },
+  {
    "title": "What we know about US and Israel's latest strikes on Iran",
    "link": "https://www.bbc.co.uk/news/articles/ck9ddqxx042do?at_medium=RSS&at_campaign=rss",
    "published": "2027-01-02T14:05:09+00:00",
@@ -45,6 +459,15 @@
    "source": "BBC News: World",
    "section": "middle-east",
    "summary": "US says it dropped the 'Mother of All Bombs' on Iran, reported to be their most powerful non-nuclear munition."
+  },
+  {
+   "title": "Peter Schrager slams NFL fans for turning Mahomes and Josh Allen praise into rivalry",
+   "link": "https://timesofindia.indiatimes.com/sports/nfl/news/its-become-this-weird-thing-online-peter-schrager-pushes-back-against-nfl-fans-for-turning-patrick-mahomes-and-josh-allen-praise-into-a-quarterback-rivalry/articleshow/137247288.cms",
+   "published": "2027-01-02T14:05:00+00:00",
+   "image": "",
+   "source": "The Times of India: Top Stories",
+   "section": "asia-pacific",
+   "summary": "Schrager says praising Mahomes doesn't require commentators to oppose Allen or choose sides. On Jimmy Traina\u2019s podcast, he linked quarterback praise with the backlash analysts sometimes face. Viewers may treat a compliment as proof of preference for one player. \u2026"
   },
   {
    "title": "US-Israeli strikes provoke Iranian missile attack on Israel - video",
@@ -62,7 +485,7 @@
    "image": "",
    "source": "The Times of India: Top Stories",
    "section": "asia-pacific",
-   "summary": "A three-year-old girl was found dead at Chaudhary Charan Singh University after an alleged assault on Saturday. The accused, Chandrashekhar, reportedly lured her with snacks as she played outside her nearby home and took her to an examination hall. CCTV footage reportedly captured the incident. \u2026"
+   "summary": "A three-year-old girl was allegedly assaulted and killed in an examination room at CCSU in Meerut. Police said the accused lured her with snacks, took her upstairs and fled after she became unresponsive. Her family found her, and doctors declared her dead at a hospital. \u2026"
   },
   {
    "title": "US embassies in Saudi Arabia, Qatar, Iraq targeted in Iranian attacks",
@@ -90,6 +513,15 @@
    "source": "The Times of India: Top Stories",
    "section": "asia-pacific",
    "summary": "Actor Vishal Malhotra and his family remain in Dubai as escalating US-Iran hostilities disrupt regional air travel. He shared missile alerts, interceptions and uncertainty over his scheduled flight amid airspace restrictions. \u2026"
+  },
+  {
+   "title": "Big bills, bitter battles: How Parliament's stormy 2026 sets up an explosive 2027",
+   "link": "https://timesofindia.indiatimes.com/india/big-bills-bitter-battles-how-parliaments-stormy-2026-sets-up-an-explosive-2027/articleshow/137249917.cms",
+   "published": "2027-01-02T14:02:03+00:00",
+   "image": "",
+   "source": "The Times of India: Top Stories",
+   "section": "asia-pacific",
+   "summary": ""
   },
   {
    "title": "An old enemy and new war: Israel returns to its decades old fight with Iran",
@@ -161,7 +593,7 @@
    "image": "https://www.vaticannews.va/content/dam/vaticannews/agenzie/images/ansa/2026/12/24/23/1798151225193.jpg/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
    "source": "Vatican News",
    "section": "faith-culture",
-   "summary": "From Brazil to Mexico, to Argentina, to the Antilles, expressions of solidarity with the Cuban people are multiplying following the US strike on facilities in Havana on December 28. Read all"
+   "summary": "From the Church in Brazil to Mexico, to Argentina, to the Antilles, expressions of solidarity with the Cuban people are multiplying following the US strike on facilities in Havana on December 28. Read all"
   },
   {
    "title": "Dak Prescott's $2m charity pledges support police, cancer research and mental health",
@@ -180,15 +612,6 @@
    "source": "The Times of India: Top Stories",
    "section": "asia-pacific",
    "summary": ""
-  },
-  {
-   "title": "What is the 'Mother of All Bombs' and how powerful is this US weapon?",
-   "link": "https://www.bbc.co.uk/news/articles/cx7vv79ge32yo?at_medium=RSS&at_campaign=rss",
-   "published": "2027-01-02T13:42:07+00:00",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/bd67/live/0b9d4bf0-06b2-11f2-b295-c93e3a4dcb90.jpg",
-   "source": "BBC News: World",
-   "section": "americas",
-   "summary": "The US says it has struck Iran's Farsi island using a bomb thought to be one of the most powerful non-nuclear weapons in its arsenal."
   },
   {
    "title": "Florida Uber driver charged 90-year-old woman $26,522 for a $17.97 ride",
@@ -290,10 +713,10 @@
    "summary": "Trump enters 'lame duck' era of his presidency - bringing an anticlimactic end to his last two years in the White House."
   },
   {
-   "title": "Trump to hold news conference on renewed attacks on Iran",
+   "title": "Trump holds news conference on renewed attacks on Iran",
    "link": "https://www.npr.org/2027/01/02/nx-s1-6099132/trump-iran-attacks-news-conference",
    "published": "2027-01-02T13:06:16+00:00",
-   "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/1024x683+0+0/resize/1024x683!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F82%2F98%2F6fb1a32e4362b659b595e5d0cd3d%2Fgettyimages-2311918865.jpg",
+   "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/1024x683+0+0/resize/1024x683!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F21%2F31%2Fc4ab75ca4079a3160e18985dc231%2Fgettyimages-2311959165.jpg",
    "source": "NPR: World",
    "section": "americas",
    "summary": "President Trump says he had a \"duty to act\" after the U.S. and Israel launched a wave of strikes that put the region on high alert and drew criticism from incoming Democratic leadership in Congress."
@@ -335,7 +758,7 @@
    "summary": "Four ex-policymakers voice concerns over UK\u2019s record on tackling inflation amid forecasts it could reach 5% next year Steady growth or rough landing? What City and Wall Street analysts are predicting for 2027 The Bank of England is facing the biggest challenge to its credibility among the world\u2019s leading central\u2026"
   },
   {
-   "title": "Santiago de Compostela begins Jubilee with papal message: \u2018There\u2019s always hope\u2019",
+   "title": "Compostela begins Jubilee with papal message: \u2018There\u2019s always hope\u2019",
    "link": "https://www.vaticannews.va/en/pope/news/2027-01/spain-basilica-santiago-de-compostela-holy-year-pope-leo-message.html",
    "published": "2027-01-02T13:00:00+00:00",
    "image": "https://www.vaticannews.va/content/dam/vaticannews/multimedia/2027/gennaio/02/990200572-122219693066909637-3824477203073986495-n.jpg/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
@@ -369,15 +792,6 @@
    "source": "The Times of India: Top Stories",
    "section": "asia-pacific",
    "summary": "Jensen Huang and his wife donated 933,000 Nvidia shares worth $126 million through their trust. Their foundation received $84 million, while an unnamed donor-advised fund received the remaining $42 million. Donor-advised funds provide donors tax benefits upfront and face no federal annual charity payout requirement. \u2026"
-  },
-  {
-   "title": "Burnham urged Trump to consider \u2018alternatives\u2019 to Iran attacks in call",
-   "link": "https://www.theguardian.com/politics/2027/jan/02/burnham-urged-trump-to-consider-alternatives-to-iran-attacks-in-call",
-   "published": "2027-01-02T12:46:06+00:00",
-   "image": "https://i.guim.co.uk/img/media/94c2c64f8450bdd4d19bd704f1864a165b279cc4/401_0_4007_3205/master/4007.jpg?width=140&quality=85&auto=format&fit=max&s=d252852bfae1bd6848ce73a4e8fd56c5",
-   "source": "The Guardian: World",
-   "section": "middle-east",
-   "summary": "British leader reiterated need for \u2018meaningful diplomacy\u2019 and \u2018restraint\u2019 in call with US president, No 10 says US and Israel attack Iran \u2013 latest updates Full report Andy Burnham attempted to persuade Donald Trump to consider \u201calternatives\u201d to attacking Iran during a telephone call before renewed US military action\u2026"
   },
   {
    "title": "Burnham urged alternative to Iran strikes in Trump call, No 10 says",
@@ -533,7 +947,7 @@
    "summary": "Explosions in Tehran, Mashhad and Isfahan provoke fears of escalation as Iran vows retaliation for new attacks."
   },
   {
-   "title": "Tehran vows 'crushing response' as US and Israel relaunch war, now engulfing the region",
+   "title": "Trump says US will keep fighting Iran until \u201ctotal victory,\u201d as Iran war widens",
    "link": "https://www.euronews.com/2027/01/02/tehran-vows-crushing-response-as-us-and-israel-relaunch-war-now-engulfing-the-region",
    "published": "2027-01-02T12:07:58+00:00",
    "image": "",
@@ -564,7 +978,7 @@
    "link": "https://www.theguardian.com/world/2027/jan/02/trump-renewed-attack-iran-top-brass-huge-gamble",
    "published": "2027-01-02T12:00:49+00:00",
    "image": "https://i.guim.co.uk/img/media/3d5cad9ef67ce0abd5959fdf3a0f06d90fa637c0/455_0_4291_3433/master/4291.jpg?width=140&quality=85&auto=format&fit=max&s=ddcdef2c5d8dc391cab9407609ccda17",
-   "source": "The Guardian: World",
+   "source": "The Guardian: Middle East",
    "section": "middle-east",
    "summary": "The US leader has targeted an Iranian military only strengthened by previous attacks, and put Gulf states at risk again US-Israel attacks on Iran \u2013 latest updates Full report: US and Israel launch airstrikes against Iran As Donald Trump launched his third attempt in 19 months to wipe out Iran\u2019s leadership, he likened\u2026"
   },
@@ -573,7 +987,7 @@
    "link": "https://www.theguardian.com/us-news/2027/jan/02/adam-hamawy-democrat-congress",
    "published": "2027-01-02T12:00:48+00:00",
    "image": "https://i.guim.co.uk/img/media/32caa3624e92ab5d08de58c1ed116cc2dbada642/499_0_5001_4000/master/5001.jpg?width=140&quality=85&auto=format&fit=max&s=88a2481312f5bb8cc5191fb0ebf3a4dc",
-   "source": "The Guardian: World",
+   "source": "The Guardian: Middle East",
    "section": "middle-east",
    "summary": "Adam Hamawy, who hopes to lead delegation to Gaza, to use oversight powers to test whether US transfers are legal Adam Hamawy, the army combat surgeon who treated wounded children in Gaza before winning a House seat in New Jersey , says he intends to use Congress\u2019s oversight powers to test whether US weapons transfers\u2026"
   },
@@ -596,7 +1010,7 @@
    "summary": "Beijing is likely to face continued US pressure in the South China Sea even in the wake of the American attack on Cuba, according to a prominent Chinese maritime scholar. \u2026"
   },
   {
-   "title": "Middle East airspace closures and flight cancellations: What travellers need to know",
+   "title": "Middle East flight cancellations and airspace closures: What travellers need to know",
    "link": "https://www.euronews.com/2027/01/02/middle-east-airspace-closures-and-flight-cancellations-what-travellers-need-to-know",
    "published": "2027-01-02T11:58:21+00:00",
    "image": "",
@@ -630,15 +1044,6 @@
    "source": "Euronews",
    "section": "europe",
    "summary": "Thick black smoke rose above buildings in the north-eastern city of Mashhad following renewed US-Israeli strikes. Rescue teams searched damaged buildings as uncertainty surrounded the fate of Supreme Leader Mojtaba Khamenei."
-  },
-  {
-   "title": "\ud83d\udd34 Live: 97 people killed, 389 wounded in US and Israeli strikes, Iran\u2019s health ministry says",
-   "link": "https://www.france24.com/en/middle-east/20270102-live-the-us-and-israel-strike-iran-with-mother-of-all-bombs-tehran-responds",
-   "published": "2027-01-02T11:38:47+00:00",
-   "image": "",
-   "source": "France 24: World",
-   "section": "middle-east",
-   "summary": ""
   },
   {
    "title": "Iran\u2019s top security official vows retaliation",
@@ -728,7 +1133,7 @@
    "image": "",
    "source": "Al Jazeera",
    "section": "middle-east",
-   "summary": "Countries from around the world are calling for restraint as new US-Israeli attacks have triggered an Iranian response."
+   "summary": "Countries around the world are calling for restraint as new US-Israeli attacks have triggered an Iranian response."
   },
   {
    "title": "9 killed after gunfire in Hasina's home district; Awami League calls for shutdown",
@@ -900,15 +1305,6 @@
    "source": "France 24: World",
    "section": "middle-east",
    "summary": "Yaroslav Trofimov, chief foreign-affairs correspondent at The Wall Street Journal, is live from Dubai."
-  },
-  {
-   "title": "Flights across the Middle East disrupted after U.S. and Israel resume Iran strikes",
-   "link": "https://www.cnbc.com/2027/01/02/middle-east-flights-disrupted-as-us-and-israel-resume-iran-strikes-.html",
-   "published": "2027-01-02T10:42:00+00:00",
-   "image": "",
-   "source": "CNBC: World Markets",
-   "section": "business",
-   "summary": "Emirates airline temporarily suspended check-in for flights departing from Dubai, with several UAE-bound flights landing in neighboring Muscat in Oman."
   },
   {
    "title": "UAE condemns 'unprovoked Iranian agression' after missile debris kills one",
@@ -1424,7 +1820,7 @@
    "summary": ""
   },
   {
-   "title": "Storm Eric: 13 French departments on orange alert, 290,000 households still without power",
+   "title": "Storm Eric: Orange alert across 13 French departments, 290,000 households without power",
    "link": "https://www.france24.com/en/france/20270102-storm-eric-france-lifts-red-flood-alerts-as-heavy-rain-and-snow-persist",
    "published": "2027-01-02T08:33:13+00:00",
    "image": "https://s.france24.com/media/display/f8f3ebb6-0685-11f2-a4aa-dda51d11c6f2/w:1024/p:16x9/AP27001443019158.jpg",
@@ -1698,7 +2094,7 @@
    "link": "https://www.france24.com/en/air-raid-sirens-sound-amid-sense-of-massive-attack-across-israel",
    "published": "2027-01-02T07:01:22+00:00",
    "image": "https://s.france24.com/media/display/0d4ea6dc-0690-11f2-b0fd-59ec80bf33d0/w:1024/p:16x9/2027-01-02T084243Z-990554046-RC28KPAXJIVR-RTRMADP-3-IRAN-CRISIS-USA-ISRAEL.jpg",
-   "source": "France 24: World",
+   "source": "France 24: Middle East",
    "section": "middle-east",
    "summary": "As Iran responded to joint Israeli-US strikes on Saturday, air raid sirens sounded across Israel giving the sense that a \"massive attack\" was underway said FRANCE 24's Jerusalem correspondent Noga Tarnopolsky."
   },
@@ -2252,13 +2648,13 @@
    "summary": ""
   },
   {
-   "title": "6 killed in Bangladesh clashes after Hasina\u2019s failed bid to return",
+   "title": "9 killed in Bangladesh clashes after Hasina\u2019s failed bid to return",
    "link": "https://www.scmp.com/news/asia/south-asia/article/3380105/6-killed-bangladesh-clashes-after-hasinas-failed-bid-return",
    "published": "2027-01-02T04:19:59+00:00",
    "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2027/01/02/0773ca51-106f-4b65-b59c-188d9fcbce7e_b71e2a60.jpg?itok=qPOagrFY&v=1798863593",
    "source": "South China Morning Post: World",
    "section": "asia-pacific",
-   "summary": "Security officials in central Bangladesh opened fire on the supporters of deposed prime minister Sheikh Hasina, leaving at least six people dead and 20 others injured, officials and local media reports said on Saturday. \u2026"
+   "summary": "Security officials in central Bangladesh opened fire on the supporters of deposed prime minister Sheikh Hasina, leaving at least nine people dead and 25 others injured, the country\u2019s police chief said on Saturday. \u2026"
   },
   {
    "title": "Community in shock, arrest video released after woman killed in random attack",
@@ -2598,7 +2994,7 @@
    "link": "https://www.france24.com/en/video/20270102-us-and-israel-launch-strikes-on-iran",
    "published": "2027-01-02T02:29:23+00:00",
    "image": "https://s.france24.com/media/display/04df928e-0692-11f2-b0bd-b345180e84f4/w:1024/p:16x9/2027-01-02T001911Z-60503973-RC20KPA8Y02C-RTRMADP-3-IRAN-CRISIS-USA.jpg",
-   "source": "France 24: World",
+   "source": "France 24: Middle East",
    "section": "middle-east",
    "summary": "The United States and Israel have launched major new strikes against Iran, and Tehran says it has responded."
   },
@@ -2634,7 +3030,7 @@
    "link": "https://www.theguardian.com/world/2027/jan/01/iran-explosions-trump",
    "published": "2027-01-02T02:14:50+00:00",
    "image": "https://i.guim.co.uk/img/media/0483e14cd4f2530a6516add2c002fee262311124/908_0_6248_4998/master/6248.jpg?width=140&quality=85&auto=format&fit=max&s=01965517b0e1908dcdd66256767b1362",
-   "source": "The Guardian: Middle East",
+   "source": "The Guardian: World",
    "section": "middle-east",
    "summary": "US president announces \u2018missile, aerial, and drone attack\u2019, with Iran responding. by targeting Israel and America\u2019s gulf allies US and Israel attack Iran \u2013 latest updates The US and Israel launched a new campaign of airstrikes on Iran early on Saturday morning, resuming major military operations in the 10-month-old\u2026"
   },
@@ -2652,7 +3048,7 @@
    "link": "https://www.france24.com/en/middle-east/20270102-us-and-israel-launch-strikes-on-iran-tehran-responds-with-missiles",
    "published": "2027-01-02T02:04:40+00:00",
    "image": "https://s.france24.com/media/display/ccca6762-0645-11f2-83e7-b345180e84f4/w:1024/p:16x9/AP27002024196837.jpg",
-   "source": "France 24: World",
+   "source": "France 24: Middle East",
    "section": "middle-east",
    "summary": "The US and Israel launched a major new wave of joint strikes on Iran on Friday, reigniting a conflict that threatens to spiral across the Middle East. Tehran has vowed to retaliate, as explosions are reported across the region and fears mount of a wider escalation."
   },
@@ -2796,7 +3192,7 @@
    "link": "https://www.france24.com/en/middle-east/20270102-middle-east-war-reignites-with-major-us-israeli-strikes-iran-retaliation",
    "published": "2027-01-02T01:12:03+00:00",
    "image": "https://s.france24.com/media/display/8419d7c4-0649-11f2-997f-b345180e84f4/w:1024/p:16x9/3c8caf92eb90c38fd738ac03bcbc7de67a44ccae.jpg",
-   "source": "France 24: World",
+   "source": "France 24: Middle East",
    "section": "middle-east",
    "summary": "The Middle East war roared back to life on Saturday as the US and Israel launched a wave of strikes across Iran that targeted top leaders and drew retaliatory barrages aimed at Gulf states and Israel."
   },
@@ -2877,7 +3273,7 @@
    "link": "https://www.theguardian.com/world/2027/jan/01/iran-attack-democrats-reaction",
    "published": "2027-01-02T00:30:16+00:00",
    "image": "https://i.guim.co.uk/img/media/a4b36cc3e421e30c09f71d6aa0fa5ca3097a3717/326_0_3233_2587/master/3233.jpg?width=140&quality=85&auto=format&fit=max&s=477d2d603d573281c5d2d9cf4011d13d",
-   "source": "The Guardian: Middle East",
+   "source": "The Guardian: World",
    "section": "middle-east",
    "summary": "Former Trump ally Marjorie Taylor Greene joins criticism: \u2018Americans voted to end war\u2019 US and Israel attack Iran \u2013 latest updates Reaction to a new round of US-Israel joint strikes on Iran poured in from US lawmakers on both sides of the aisle on Friday night, as Donald Trump confirmed a return to major operations\u2026"
   },
@@ -3219,7 +3615,7 @@
    "link": "https://www.theguardian.com/world/2027/jan/01/iran-diplomacy-us-israel",
    "published": "2027-01-01T22:48:52+00:00",
    "image": "https://i.guim.co.uk/img/media/75fa25631f66a357b3977345ea74113f0bc7a7ce/683_0_6827_5464/master/6827.jpg?width=140&quality=85&auto=format&fit=max&s=070f2da284d1c6ec16d2ffdcaaca133f",
-   "source": "The Guardian: World",
+   "source": "The Guardian: Middle East",
    "section": "middle-east",
    "summary": "Britain withdraws staff from Tehran and Israeli military on high alert amid flurry of diplomatic activity Donald Trump reportedly met with top national security advisers on Friday to discuss options for new military strikes on Iran, the Wall Street Journal reported , as a flurry of diplomatic moves unfurled amid\u2026"
   },
@@ -3440,7 +3836,7 @@
    "summary": "At least eight people have been injured, two seriously, after a box truck exploded in Manhattan on New Year\u2019s Day."
   },
   {
-   "title": "Rose Bowl halted for first time ever as tornado and heavy rain slam Los Angeles",
+   "title": "Rose Bowl halted for first time as tornado and heavy rain slam LA",
    "link": "https://www.bbc.co.uk/news/articles/cw622g1xkmn2o?at_medium=RSS&at_campaign=rss",
    "published": "2027-01-01T21:48:47+00:00",
    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8c4a/live/a7952830-062a-11f2-9eb8-877b30e7c4ae.jpg",
@@ -3836,7 +4232,7 @@
    "summary": "Granma site in Havana is used to maintain and store weaponry but has another role repairing kitchen stoves and manufacturing metal goods Eager to show Cuba is no threat to the US, flotilla captain Lazaro Hernandez Gomez of the Revolutionary Navy led a group of journalists through the shattered buildings of the Granma\u2026"
   },
   {
-   "title": "Celebratory gunfire during Texas new year celebrations leaves one dead and eight hurt",
+   "title": "Celebratory gunfire during Texas New Year celebrations leaves one dead and eight hurt",
    "link": "https://www.bbc.co.uk/news/articles/cre339210x1ko?at_medium=RSS&at_campaign=rss",
    "published": "2027-01-01T19:52:32+00:00",
    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d297/live/04098230-05dd-11f2-8a05-a59d269f810f.jpg",
@@ -17991,474 +18387,6 @@
    "source": "The Times of India: Top Stories",
    "section": "asia-pacific",
    "summary": "After retiring from Test cricket, Mohammed Shami joined the Rashtriya Lok Dal as its national general secretary. His estranged wife, Hasin Jahan, questioned his record of helping vulnerable people, alleging he entered politics to avoid controversy and make money rather than serve the country. \u2026"
-  },
-  {
-   "title": "Firing outside Chandigarh club ahead of Prem Dhillon's performance",
-   "link": "https://timesofindia.indiatimes.com/city/chandigarh/8-rounds-fired-outside-chandigarh-nightclub-ahead-of-singer-prem-dhillons-performance-assailants-escape-despite-police-naka-100-metres-away-lawrence-bishnoi-gang-associate-ritik-boxer-claims-responsibility-police-probe-possible-gangster-links/articleshow/137175670.cms",
-   "published": "2026-12-30T15:43:50+00:00",
-   "image": "",
-   "source": "The Times of India: Top Stories",
-   "section": "asia-pacific",
-   "summary": "Two assailants fired eight rounds outside Chandigarh\u2019s KOMO House nightclub before Prem Dhillon performed Wednesday. They arrived on foot and fled towards Sector 26, despite police naka 100 metres away. Police reported no injuries and investigated links between shooting and threats received by the singer. \u2026"
-  },
-  {
-   "title": "Meet Bilkis Naz Mirza, one of 3 women chosen to drive India's first bullet trains",
-   "link": "https://timesofindia.indiatimes.com/city/ahmedabad/meet-bilkis-naz-mirza-one-of-three-women-selected-to-drive-indias-first-bullet-trains-from-operating-ahmedabad-metro-trains-to-undergoing-specialised-training-for-the-mumbai-ahmedabad-corridor/articleshow/137175638.cms",
-   "published": "2026-12-30T15:43:27+00:00",
-   "image": "",
-   "source": "The Times of India: Top Stories",
-   "section": "asia-pacific",
-   "summary": "Khambhat\u2019s Bilkis Naz Mirza is among 20 pilots selected for India\u2019s Mumbai\u2013Ahmedabad bullet train. She entered rail service in 2021 as an Ahmedabad Metro station controller and train operator. After clearing a national exam and interview, she is training in Surat. \u2026"
-  },
-  {
-   "title": "Treating yourself after the holidays? How Oura Ring 5 and RingConn Gen 3 compare",
-   "link": "https://techcrunch.com/2026/12/30/treating-yourself-after-the-holidays-how-oura-ring-5-and-ringconn-gen-3-compare/",
-   "published": "2026-12-30T15:43:18+00:00",
-   "image": "",
-   "source": "TechCrunch",
-   "section": "tech",
-   "summary": "While both have plenty to offer, there are differences that could make one a better fit than the other for you."
-  },
-  {
-   "title": "Luxury group Kering CEO \u2018truly sorry\u2019 after saying top Gucci customers are milked like cows \u2013 business live",
-   "link": "https://www.theguardian.com/business/live/2026/dec/30/uk-house-price-growth-interest-rates-stock-markets-latest-news-updates",
-   "published": "2026-12-30T15:42:55+00:00",
-   "image": "https://i.guim.co.uk/img/media/b6413c58a7eebac07ada6d5c0e094766d9840dfd/519_435_6025_4823/master/6025.jpg?width=140&quality=85&auto=format&fit=max&s=1b68dcdc9490198bc62600629806a16b",
-   "source": "The Guardian: World",
-   "section": "europe",
-   "summary": "Kering\u2019s shares hit 10-year low after CEO says highest-spending customers are \u2018crazies\u2019 Boss of Gucci owner says top customers are \u2018milked like cows\u2019 in leaked video In London, the stock market is ending the year on the front foot. \u2026"
-  },
-  {
-   "title": "\u2018Harry Potter\u2019 Series Is Prioritizing \u2018Kindness and Anti-Bullying\u2019 Messages for \u2018Obvious Reasons,\u2019 Producer Says Amid J.K. Rowling Controversy",
-   "link": "https://variety.com/2026/tv/news/harry-potter-anti-bullying-j-k-rowling-series-1236986002/",
-   "published": "2026-12-30T15:41:42+00:00",
-   "image": "https://variety.com/wp-content/uploads/2026/12/HarryPotter-DominicMcLaughin-wand.jpg",
-   "source": "Variety",
-   "section": "entertainment",
-   "summary": "In a telling new discussion, a producer of the new \u201cHarry Potter\u201d series said the creative team hoped to bring two key values back to the franchise. Andy Greenwald, who is a consulting producer on the first two seasons of the series and co-wrote an episode, was speaking on the Dec. 28 episode of his"
-  },
-  {
-   "title": "Massive El Ni\u00f1o-fuelled storm hits California, floods San Francisco airport tarmac",
-   "link": "https://www.france24.com/en/video/20261230-massive-el-ni%C3%B1o-fuelled-storm-hits-california-floods-san-francisco-airport-tarmac",
-   "published": "2026-12-30T15:40:00+00:00",
-   "image": "https://s.france24.com/media/display/c9b2752e-0465-11f2-a172-b345180e84f4/w:1024/p:16x9/mini2-9.jpg",
-   "source": "France 24: World",
-   "section": "americas",
-   "summary": "A massive winter storm that began moving through California late Tuesday threatens to disrupt New Year's plans with several days of soaking rains, powerful winds and high surf along the coast."
-  },
-  {
-   "title": "Millions risk too-high energy bills if they miss meter reading deadline this week",
-   "link": "https://www.theguardian.com/money/2026/dec/30/millions-risk-too-high-energy-bills-price-cap-rise",
-   "published": "2026-12-30T15:38:45+00:00",
-   "image": "https://i.guim.co.uk/img/media/883e76fa7c7b4705b8c48750b35ae48b9f6de0ce/360_0_6449_5163/master/6449.jpg?width=140&quality=85&auto=format&fit=max&s=c82f9d23910621e6b908f58a0f54be1e",
-   "source": "The Guardian: World",
-   "section": "europe",
-   "summary": "The 4m-plus households in Great Britain on standard tariffs who do not have smart meters are urged to take action Millions of Britons risk paying higher energy bills than they need to in the new year if they do not submit a meter reading before the price cap jumps 26% on Friday. \u2026"
-  },
-  {
-   "title": "DSA praise of Cuba\u2019s \u2018alternative to US capitalism\u2019 draws criticism from some Democrats",
-   "link": "https://www.theguardian.com/us-news/2026/dec/30/dsa-statement-cuba-democrats-criticism",
-   "published": "2026-12-30T15:37:27+00:00",
-   "image": "https://i.guim.co.uk/img/media/0aa0e53a4fe707f79f1d726a4cdceb736508fe28/961_341_4574_3659/master/4574.jpg?width=140&quality=85&auto=format&fit=max&s=77fe2315c696bb6d061220e1ddd3bf5d",
-   "source": "The Guardian: Americas",
-   "section": "americas",
-   "summary": "Democratic socialist group extolled the Cuban government while condemning the US\u2019s illegal military strike A statement by the Democratic Socialists of America (DSA) extolling the virtues of Cuba\u2019s communist government as an alternative to \u201cUS capitalism and imperialism\u201d is drawing criticism from centrist Democrats\u2026"
-  },
-  {
-   "title": "Nitin Gadkari: Barrier-free FASTag tolls on all national highways in 6 months",
-   "link": "https://timesofindia.indiatimes.com/business/india-business/nitin-gadkari-sets-six-month-deadline-for-barrier-less-tolls-big-ambitious-project-on-all-national-highways-in-india-toll-from-your-fastag-will-be-deducted-automatically-without-stopping-at-toll-plazas-saving-time-and-fuel/articleshow/137160999.cms",
-   "published": "2026-12-30T15:35:00+00:00",
-   "image": "",
-   "source": "The Times of India: Top Stories",
-   "section": "asia-pacific",
-   "summary": "The government plans to introduce barrier-less toll collection using multi-lane free flow technology across all national highways within the next six months, a move expected to generate an additional Rs 15,000 crore in annual revenue for the National Highways Authority of India (NHAI), Gadkari. \u2026"
-  },
-  {
-   "title": "Fides: 21 missionaries killed in 2026",
-   "link": "https://www.vaticannews.va/en/church/news/2026-12/fides-21-missionaries-killed-in-2026.html",
-   "published": "2026-12-30T15:34:00+00:00",
-   "image": "https://www.vaticannews.va/content/dam/vaticannews/multimedia/2025/ottobre/22/La-chiesa-della-missione-a-WauAEM.jpg/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
-   "source": "Vatican News",
-   "section": "faith-culture",
-   "summary": "In its annual report, Fides News Agency reveals that 21 Catholic missionaries and pastoral workers were killed in 2026, including a bishop, nine priests, a religious sister and ten laypeople. Africa and the Americas remain the worst-affected continents. Read all"
-  },
-  {
-   "title": "\u2018Bloodhounds\u2019 Star Rain Under Pressure to Scrap Myanmar New Year\u2019s Eve Concert Over Organizer\u2019s Alleged Military Ties",
-   "link": "https://variety.com/2026/music/news/bloodhounds-star-rain-under-pressure-scrap-myanmar-concert-1236986016/",
-   "published": "2026-12-30T15:33:32+00:00",
-   "image": "https://variety.com/wp-content/uploads/2026/12/Rain.jpg",
-   "source": "Variety",
-   "section": "entertainment",
-   "summary": "K-pop star Rain is facing pressure from a United Nations human rights expert and Myanmar pro-democracy campaigners to pull out of a New Year\u2019s Eve concert in Yangon, the largest city in a country where civil war has raged since the military seized power in 2021. Kelley Currie, the U.N. \u2026"
-  },
-  {
-   "title": "\u2018Insecure\u2019 Alum Jean Elie Sets Vertical Mockumentary Series \u2018Living Practical\u2019",
-   "link": "https://deadline.com/2026/12/jean-elie-living-practical-mockumentary-1237260103/",
-   "published": "2026-12-30T15:33:12+00:00",
-   "image": "https://deadline.com/wp-content/uploads/2026/12/LP_PosterDesign-1-e1798644720321.jpg",
-   "source": "Deadline",
-   "section": "entertainment",
-   "summary": "EXCLUSIVE: Jean Elie (Insecure) has created a vertical mockumentary series titled Living Practical. Elie produced the series through his Bassett House Pictures production outfit. He also leads the project alongside CJ Obilom (Grand Crew). \u2026"
-  },
-  {
-   "title": "New York buyer faced losing $18,000 apartment deposit after mortgage lender pulled out; appeals court reverses ruling",
-   "link": "https://timesofindia.indiatimes.com/world/us/a-new-york-buyer-put-down-18000-on-a-360000-apartment-and-was-approved-for-a-mortgage-but-the-lender-then-pulled-out-a-judge-ruled-the-deposit-was-lost-and-appeals-judges-have-now-ordered-it-back-into-escrow/articleshow/137167831.cms",
-   "published": "2026-12-30T15:33:00+00:00",
-   "image": "https://timesofindia.indiatimes.com/photo/137167831.cms",
-   "source": "The Times of India: World",
-   "section": "asia-pacific",
-   "summary": ""
-  },
-  {
-   "title": "Meta AI boss apologises for using slur and calling humans 'stupid' in leaked audio",
-   "link": "https://www.bbc.co.uk/news/articles/c6877pgrel7jo?at_medium=RSS&at_campaign=rss",
-   "published": "2026-12-30T15:32:19+00:00",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9963/live/629e6a60-045f-11f2-bf77-69cfcc2b6d8b.jpg",
-   "source": "BBC News: Business",
-   "section": "business",
-   "summary": "Alexandr Wang apologised for his language and said his comments had been taken \"out of context\"."
-  },
-  {
-   "title": "Russia strikes Kyiv, damaging kindergarten ahead of New Year ceasefire",
-   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/30/30-12-clip-russia-strikes-kyiv-kindergarten-ceasefire?traffic_source=rss",
-   "published": "2026-12-30T15:31:35+00:00",
-   "image": "",
-   "source": "Al Jazeera",
-   "section": "europe",
-   "summary": "Russian strikes damaged at least three high-rise buildings and a kindergarten in Kyiv."
-  },
-  {
-   "title": "Super Dad Competition: Orrin Hudson wins $25,000; chess mentoring reaches 120,000 young people",
-   "link": "https://timesofindia.indiatimes.com/world/us/in-dekalb-county-georgia-a-father-of-seven-who-teaches-young-people-to-use-chess-to-resolve-conflict-won-the-first-national-super-dad-competition-orrin-hudson-has-mentored-120000-young-people-through-his-nonprofit-and-will-receive-a-25000-prize/articleshow/137158577.cms",
-   "published": "2026-12-30T15:31:25+00:00",
-   "image": "https://timesofindia.indiatimes.com/photo/137158577.cms",
-   "source": "The Times of India: World",
-   "section": "asia-pacific",
-   "summary": ""
-  },
-  {
-   "title": "How to get the AI pop-ups in your Google Docs to go away",
-   "link": "https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/",
-   "published": "2026-12-30T15:27:00+00:00",
-   "image": "",
-   "source": "TechCrunch",
-   "section": "tech",
-   "summary": "Here's what you need to do to get those pesky \"write with Gemini\" pop-ups to go away."
-  },
-  {
-   "title": "SpaceX unveils plans to sling satellites at the Moon",
-   "link": "https://www.theregister.com/science/2026/12/30/spacex-unveils-plans-to-sling-satellites-at-the-moon/5318627",
-   "published": "2026-12-30T15:26:56+00:00",
-   "image": "https://image.theregister.com/?imageId=234630&width=800",
-   "source": "The Register",
-   "section": "tech",
-   "summary": "Not content with filling Earth orbit with Starlinks, Musk's rocketeers want to have a go at the Moon"
-  },
-  {
-   "title": "SpaceX unveils plans to sling satellites at the the Moon",
-   "link": "https://www.theregister.com/science/2026/12/30/spacex-unveils-plans-to-sling-satellites-at-the-the-moon/5318627",
-   "published": "2026-12-30T15:26:56+00:00",
-   "image": "https://image.theregister.com/?imageId=234630&width=800",
-   "source": "The Register",
-   "section": "tech",
-   "summary": "Not content with filling Earth orbit with Starlinks, Musk's rocketeers want to have a go at the Moon"
-  },
-  {
-   "title": "Female Amazon driver in Idaho 'sneaked into 16-year-old boy's home for sex 10 times', then threatened to report his mother to ICE if they complained to police",
-   "link": "https://timesofindia.indiatimes.com/world/us/female-amazon-driver-in-idaho-sneaked-into-16-year-old-boys-home-for-sex-10-times-then-threatened-to-report-his-mother-to-ice-if-they-complained-to-police/articleshow/137175516.cms",
-   "published": "2026-12-30T15:26:32+00:00",
-   "image": "https://timesofindia.indiatimes.com/photo/137175516.cms",
-   "source": "The Times of India: World",
-   "section": "asia-pacific",
-   "summary": ""
-  },
-  {
-   "title": "Sudan\u2019s FM: Ethiopia has allowed its territory to be used by rebel groups",
-   "link": "https://www.aljazeera.com/news/2026/12/30/sudans-fm-ethiopia-has-allowed-its-territory-to-be-used-by-rebel-groups?traffic_source=rss",
-   "published": "2026-12-30T15:25:56+00:00",
-   "image": "",
-   "source": "Al Jazeera",
-   "section": "africa",
-   "summary": "Sudan's foreign minister told Al Jazeera that they have 'neutralised' the group that attacked its border with Ethiopia."
-  },
-  {
-   "title": "Most runs in 2026: Ishan Kishan tops India's charts as Harry Brook breaches 2K mark",
-   "link": "https://timesofindia.indiatimes.com/sports/cricket/news/most-runs-in-2026-ishan-kishan-leads-indias-run-charts-as-harry-brook-becomes-the-only-batter-to-breach-2000-runs/articleshow/137175254.cms",
-   "published": "2026-12-30T15:21:49+00:00",
-   "image": "",
-   "source": "The Times of India: Top Stories",
-   "section": "asia-pacific",
-   "summary": "Harry Brook topped the 2026 run charts with 2,025 runs in 48 matches across formats. He became England\u2019s first ODI double-centurion, also recording four centuries and 12 half-centuries. Ishan Kishan placed second with 1,695 runs, including 317 in nine T20 World Cup innings. \u2026"
-  },
-  {
-   "title": "RTI reply reveals appointment of Tamil Nadu CM Vijay\u2019s two special advisers, sparks a controversy",
-   "link": "https://timesofindia.indiatimes.com/city/chennai/rti-reply-reveals-appointment-of-tamil-nadu-cm-vijays-two-special-advisers/articleshow/137175392.cms",
-   "published": "2026-12-30T15:18:27+00:00",
-   "image": "",
-   "source": "The Times of India: Top Stories",
-   "section": "asia-pacific",
-   "summary": "According to the RTI reply, Arokiasamy was appointed special adviser (political) to the CM, while Vishnu Reddy was appointed special adviser (general). The govt orders (Nos 339 and 340) were issued by the public (special-A) department on May 21, 10 days after Vijay assumed office as chief minister."
-  },
-  {
-   "title": "Cameroon: 12 soldiers killed in jihadist attack in Lake Chad region, ministry says",
-   "link": "http://www.africanews.com/2026/12/30/cameroon-12-soldiers-killed-in-jihadist-attack-in-lake-chad-region-ministry-says/",
-   "published": "2026-12-30T15:17:54+00:00",
-   "image": "http://images.euronews.com/articles/stories/10/05/22/49/640x360_cmsv2_0c4b605e-1d31-5e8e-8252-07a58812d8ca-10052249.jpg?1798608124",
-   "source": "Africanews",
-   "section": "africa",
-   "summary": "Twelve soldiers were killed over the weekend near Cameroon\u2019s Lake Chad, the country\u2019s defence ministry said in a statement on Tuesday."
-  },
-  {
-   "title": "India's astrologers losing customers to AI apps",
-   "link": "https://www.dw.com/en/india-s-astrologers-losing-customers-to-ai-apps/a-80321191?maca=en-rss-en-top-1022-rdf",
-   "published": "2026-12-30T15:14:00+00:00",
-   "image": "",
-   "source": "DW: Top Stories",
-   "section": "asia-pacific",
-   "summary": "ChatGPT and AI-powered astrology apps are challenging India's traditional astrologers. But can technology replace the human trust at the heart of a centuries-old practice?"
-  },
-  {
-   "title": "Can AI replace India's traditional astrologers?",
-   "link": "https://www.dw.com/en/can-ai-replace-india-s-traditional-astrologers/a-80321191?maca=en-rss-en-top-1022-rdf",
-   "published": "2026-12-30T15:14:00+00:00",
-   "image": "",
-   "source": "DW: Top Stories",
-   "section": "asia-pacific",
-   "summary": "ChatGPT and AI-powered astrology apps are challenging India's traditional astrologers. But can technology replace the human trust at the heart of a centuries-old practice?"
-  },
-  {
-   "title": "Cuban Americans in Miami optimistic after US attack: \u2018A free Cuba will start new businesses\u2019",
-   "link": "https://www.theguardian.com/us-news/2026/dec/30/cuban-americans-miami-military-strike-economy",
-   "published": "2026-12-30T15:13:56+00:00",
-   "image": "https://i.guim.co.uk/img/media/0b6d682fa915c86286e4c34435e8d0f6d83f86c9/17_401_2795_2234/master/2795.jpg?width=140&quality=85&auto=format&fit=max&s=c3731303040027d2f84a580fad429064",
-   "source": "The Guardian: Americas",
-   "section": "americas",
-   "summary": "Some celebrated the Trump administration\u2019s military strike as they looked forward to potential economic openings Why has the US attacked Cuba, and what might happen next? \u2026"
-  },
-  {
-   "title": "Yorkshire family sentenced for keeping 84 dogs in \u2018filth and squalor\u2019",
-   "link": "https://www.theguardian.com/world/2026/dec/30/yorkshire-family-sentenced-for-keeping-84-dogs-in-filth-and-squalor",
-   "published": "2026-12-30T15:13:39+00:00",
-   "image": "https://i.guim.co.uk/img/media/2c967780ffc3dfc56371690ace31663513030eef/55_821_2872_2297/master/2872.jpg?width=140&quality=85&auto=format&fit=max&s=d4049b04bec7435dcf2aaca52a50c313",
-   "source": "The Guardian: World",
-   "section": "world",
-   "summary": "One officer who attended house of David and Delphine Parkes last year vomited as the smell was so bad A family that kept 84 dogs in \u201chorrific\u201d conditions in a house near Doncaster have been banned from keeping animals for life. \u2026"
-  },
-  {
-   "title": "Sikkim to roll out unified online permit system for tourist from January 1",
-   "link": "https://timesofindia.indiatimes.com/india/sikkim-to-launch-unified-online-permit-system-from-january-1-what-tourists-need-to-know/articleshow/137172372.cms",
-   "published": "2026-12-30T15:09:40+00:00",
-   "image": "",
-   "source": "The Times of India: Top Stories",
-   "section": "asia-pacific",
-   "summary": ""
-  },
-  {
-   "title": "Indian airline SpiceJet extends flight suspensions as financial woes deepen",
-   "link": "https://www.aljazeera.com/news/2026/12/30/indian-airline-spicejet-extends-flight-suspensions-as-financial-woes-deepen?traffic_source=rss",
-   "published": "2026-12-30T15:08:04+00:00",
-   "image": "",
-   "source": "Al Jazeera",
-   "section": "asia-pacific",
-   "summary": "SpiceJet has cancelled all flights from December 5 until January 21, but cofounder says talks are ongoing to save it."
-  },
-  {
-   "title": "Kazakhstan in 2026: New Constitution, billions in investment and a growing economy",
-   "link": "https://www.euronews.com/2026/12/30/kazakhstan-in-2026-new-constitution-billions-in-investment-and-a-growing-economy",
-   "published": "2026-12-30T15:04:31+00:00",
-   "image": "",
-   "source": "Euronews",
-   "section": "europe",
-   "summary": "From a major constitutional overhaul and billions in investment agreements with international partners to new transport links and AI development, Kazakhstan's 2026 was marked by efforts to strengthen its international standing and diversify its economy."
-  },
-  {
-   "title": "Punjab polls 2027: AAP drops 37 sitting MLAs; who survived the ticket reshuffle",
-   "link": "https://timesofindia.indiatimes.com/india/punjab-polls-2027-aap-drops-37-sitting-mlas-who-survived-the-ticket-reshuffle/articleshow/137174335.cms",
-   "published": "2026-12-30T15:03:03+00:00",
-   "image": "",
-   "source": "The Times of India: Top Stories",
-   "section": "asia-pacific",
-   "summary": "AAP has announced candidates for all 117 constituencies through four lists, while Congress has named 51 candidates in its first list, including 12 sitting legislators."
-  },
-  {
-   "title": "Germany questions legality of US strikes on Cuba",
-   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/30/germany-questions-legality-of-us-strikes-on-cuba?traffic_source=rss",
-   "published": "2026-12-30T15:02:12+00:00",
-   "image": "",
-   "source": "Al Jazeera",
-   "section": "americas",
-   "summary": "Germany has said the US strikes on Cuba have no basis in international law."
-  },
-  {
-   "title": "Clint Eastwood\u2019s Oldest Daughter, Who Was Adopted at Birth, Shares Photos After His Death: \u2018Lucky to Be Loved by a Wonderful Father\u2019",
-   "link": "https://variety.com/2026/film/news/clint-eastwood-daughter-adopted-photos-death-1236986007/",
-   "published": "2026-12-30T15:00:42+00:00",
-   "image": "https://variety.com/wp-content/uploads/2026/12/laurie-eastwood.jpg",
-   "source": "Variety",
-   "section": "entertainment",
-   "summary": "Clint Eastwood\u2019s oldest child Laurie Murray, who was adopted at birth and later reconnected with her movie star father, has shared photos of the two of them a week after his death at age 96. Murray was born February 11, 1954, and put up for adoption by her mother without Eastwood\u2019s knowledge after they separated,"
-  },
-  {
-   "title": "\u2018If they proscribe us, we get a different vehicle\u2019: Palestine Action ban spawns new protest groups",
-   "link": "https://www.theguardian.com/world/2026/dec/30/palestine-action-ban-spawns-new-protest-groups",
-   "published": "2026-12-30T15:00:23+00:00",
-   "image": "https://i.guim.co.uk/img/media/619d6e52bebd42e920882bbeea1b3350564119d8/9_60_4620_3695/master/4620.jpg?width=140&quality=85&auto=format&fit=max&s=1705a8d41a3dd7b68b5ff761cf81fb16",
-   "source": "The Guardian: World",
-   "section": "middle-east",
-   "summary": "Silence Elbit Drones and People Against Genocide use similar tactics to PA and say they are making similar impact When an Israeli arms manufacturer sold a UK drone engine factory that had repeatedly been targeted by Palestine Action, it was not just the banned group claiming victory. \u2026"
-  },
-  {
-   "title": "The 21 top fintech, proptech, smart cities startups from Disrupt Startup Battlefield",
-   "link": "https://techcrunch.com/2026/12/30/the-21-top-fintech-proptech-smart-cities-startups-from-disrupt-startup-battlefield/",
-   "published": "2026-12-30T15:00:00+00:00",
-   "image": "",
-   "source": "TechCrunch",
-   "section": "tech",
-   "summary": "Every year, TechCrunch\u2019s Startup Battlefield pitch contest draws thousands of applicants. Here is the full list of the 21 fintech, proptech, smart cities Startup Battlefield 200 selectees, along with a note on what makes them special."
-  },
-  {
-   "title": "Expedition to Chernobyl: A Cultural Journey into the Exclusion Zone",
-   "link": "https://www.aljazeera.com/video/witness/2026/12/30/expedition-to-chernobyl-a-cultural-journey-into-the-exclusion-zone-2?traffic_source=rss",
-   "published": "2026-12-30T15:00:00+00:00",
-   "image": "",
-   "source": "Al Jazeera",
-   "section": "world",
-   "summary": "Forty years after nuclear disaster, a man returns to the exclusion zone to preserve a disappearing culture amid war."
-  },
-  {
-   "title": "Brazilian man's US detention overturned; judge flags possible AI citation",
-   "link": "https://timesofindia.indiatimes.com/world/rest-of-world/brazilian-man-held-by-us-immigration-authorities-after-23-years-in-the-country-gets-detention-overturned-judge-raises-concerns-over-possible-ai-generated-citation-in-court-filing/articleshow/137164905.cms",
-   "published": "2026-12-30T15:00:00+00:00",
-   "image": "https://timesofindia.indiatimes.com/photo/137164905.cms",
-   "source": "The Times of India: World",
-   "section": "americas",
-   "summary": ""
-  },
-  {
-   "title": "Pix of the Day: 30 December, 2026 - Hooded vultures poisoned and beheaded in The Gambia",
-   "link": "http://www.africanews.com/2026/12/30/pix-of-the-day-30-december-2026-hooded-vultures-poisoned-and-beheaded-in-the-gambia/",
-   "published": "2026-12-30T14:57:07+00:00",
-   "image": "http://images.euronews.com/articles/stories/10/05/24/79/640x360_cmsv2_8f85cf2b-5060-535e-95c7-9dcdecbf12c1-10052479.jpg?1798615556",
-   "source": "Africanews",
-   "section": "africa",
-   "summary": ""
-  },
-  {
-   "title": "Snap to Pay up to $500 Million to Settle States\u2019 Claims Regarding Children\u2019s Use of Snapchat, Will Update App to Automatically Blur Out Nude Photos for Teen Users",
-   "link": "https://variety.com/2026/digital/news/snapchat-settlement-500-million-states-claims-child-safety-1236986003/",
-   "published": "2026-12-30T14:46:52+00:00",
-   "image": "https://variety.com/wp-content/uploads/2023/10/Snapchat-app.jpg",
-   "source": "Variety",
-   "section": "entertainment",
-   "summary": "Snap, parent company of Snapchat, will pay up to $500 million under an agreement with more than three dozen state attorneys general to settle claims relating to U.S. child and teen use of the social app. It has also agreed to make certain changes to Snapchat with regard to teenage users. The settlement agreement, which"
-  },
-  {
-   "title": "10 International TV Reboots & Remakes To Look Out For In 2027",
-   "link": "https://deadline.com/2026/12/international-tv-reboots-remakes-2027-1237255716/",
-   "published": "2026-12-30T14:45:00+00:00",
-   "image": "https://deadline.com/wp-content/uploads/2026/12/Play-School-Camera-Cafe-and-Monarch-of-the-Glen.jpg",
-   "source": "Deadline",
-   "section": "entertainment",
-   "summary": "What\u2019s old is about to be new again. As Harry Potter and the Philosopher\u2019s Stone hits TV screens, the likes of Wallander and All Creatures Great and Small have also set the tone for redos and reboots. From classic detective shows and comedy formats to iconic kids series, here are 10 upcoming reboots and remakes"
-  },
-  {
-   "title": "Airport departure board has lost the GPS plot",
-   "link": "https://www.theregister.com/offbeat/2026/12/30/airport-departure-board-has-lost-the-gps-plot/5318595",
-   "published": "2026-12-30T14:40:59+00:00",
-   "image": "https://image.theregister.com/?imageId=5318598&width=800",
-   "source": "The Register",
-   "section": "tech",
-   "summary": "Chrome wants Windows services while passengers just want to get away"
-  },
-  {
-   "title": "Blinkit's 6-minute Coca-Cola delivery leaves American man impressed by India",
-   "link": "https://timesofindia.indiatimes.com/city/delhi/blinkits-6-minute-coca-cola-delivery-leaves-an-american-man-impressed-as-he-marvels-at-indias-quick-commerce-revolution-saying-he-has-never-experienced-such-convenience-anywhere-else-in-the-world-and-is-amazed-by-how-quickly-everyday-essentials-reach-customers/articleshow/137173919.cms",
-   "published": "2026-12-30T14:40:23+00:00",
-   "image": "",
-   "source": "The Times of India: Top Stories",
-   "section": "asia-pacific",
-   "summary": "An American man received Coca-Cola through Blinkit in six minutes and shared his reaction online. He said he had never experienced such delivery and found its speed difficult to match. His video drew attention online, prompting discussion about India's quick-commerce ecosystem and everyday shopping services. \u2026"
-  },
-  {
-   "title": "Chicago issued 22,000 uncashed checks worth over $11 million in 20 years; court rejects bid to recover money for state",
-   "link": "https://timesofindia.indiatimes.com/world/us/chicago-issued-more-than-22000-checks-worth-over-11-million-that-went-uncashed-between-1998-and-2018-two-recipients-sued-to-make-the-city-hand-the-money-to-the-state-but-appeal-judges-have-rejected-their-case/articleshow/137127697.cms",
-   "published": "2026-12-30T14:40:00+00:00",
-   "image": "https://timesofindia.indiatimes.com/photo/137127697.cms",
-   "source": "The Times of India: World",
-   "section": "asia-pacific",
-   "summary": ""
-  },
-  {
-   "title": "Couple Face Eviction: Oxford couple face eviction by Jan 6; seek \u00a3650,000 loan",
-   "link": "https://timesofindia.indiatimes.com/world/uk/an-oxford-couple-aged-82-and-71-borrowed-about-2-million-to-build-six-homes-for-their-retirement-the-houses-came-out-42cm-too-tall-and-they-now-face-bankruptcy-after-being-told-to-demolish-property-worth-3-million/articleshow/137127010.cms",
-   "published": "2026-12-30T14:37:00+00:00",
-   "image": "https://timesofindia.indiatimes.com/photo/137127010.cms",
-   "source": "The Times of India: World",
-   "section": "asia-pacific",
-   "summary": ""
-  },
-  {
-   "title": "International Space Station chills out during the holidays",
-   "link": "https://www.theregister.com/science/2026/12/30/international-space-station-chills-out-during-the-holidays/5318603",
-   "published": "2026-12-30T14:36:40+00:00",
-   "image": "https://image.theregister.com/?imageId=1589584&width=800",
-   "source": "The Register",
-   "section": "tech",
-   "summary": "Three spacewalks = one restored cooling loop"
-  },
-  {
-   "title": "Israeli Arab lawmakers complain to Fifa over racist chants at Beitar Jerusalem match",
-   "link": "https://www.theguardian.com/world/2026/dec/30/israel-beitar-jerusalem-chants-fifa-complaint",
-   "published": "2026-12-30T14:36:14+00:00",
-   "image": "https://i.guim.co.uk/img/media/092af469d50f31af22fa3c2a49e848ba186c6306/859_0_6830_5464/master/6830.jpg?width=140&quality=85&auto=format&fit=max&s=d06c5e0e158d7149dffa2c6f684dec0b",
-   "source": "The Guardian: Middle East",
-   "section": "middle-east",
-   "summary": "Joint List calls for investigation into events at match against Bnei Sakhnin and Israeli FA\u2019s failure to act against anti-Arab incitement Israeli Arab lawmakers have formally complained to football\u2019s international governing body, Fifa, after a match in Jerusalem was marred by racist chanting and the display of a fake\u2026"
-  },
-  {
-   "title": "A Massachusetts woman spent eight years caring for injured wildlife at home and raised $145,000 to expand; she abandoned a 13-acre site over neighbours' objections but has now announced plans to move ",
-   "link": "https://timesofindia.indiatimes.com/world/us/a-massachusetts-woman-spent-eight-years-caring-for-injured-wildlife-at-home-and-raised-145000-to-expand-she-abandoned-a-13-acre-site-over-neighbours-objections-but-has-now-announced-plans-to-move-there/articleshow/137138837.cms",
-   "published": "2026-12-30T14:35:00+00:00",
-   "image": "https://timesofindia.indiatimes.com/photo/137138837.cms",
-   "source": "The Times of India: World",
-   "section": "asia-pacific",
-   "summary": ""
-  },
-  {
-   "title": "'Meri jaroorat ho, mujhe bulao': Rahul offers to join student protests anywhere in country",
-   "link": "https://timesofindia.indiatimes.com/india/meri-jaroorat-ho-mujhe-bulao-rahul-gandhi-offers-to-join-student-protests-anywhere-in-country/articleshow/137173524.cms",
-   "published": "2026-12-30T14:33:09+00:00",
-   "image": "",
-   "source": "The Times of India: Top Stories",
-   "section": "asia-pacific",
-   "summary": ""
-  },
-  {
-   "title": "Ukraine war: New Year ceasefire begins after POW swap",
-   "link": "https://www.dw.com/en/ukraine-war-new-year-ceasefire-begins-after-pow-swap/live-80321708?maca=en-rss-en-top-1022-rdf",
-   "published": "2026-12-30T14:33:00+00:00",
-   "image": "",
-   "source": "DW: Top Stories",
-   "section": "europe",
-   "summary": "The US-brokered truce, the second of three holiday ceasefires, will last until January 1. Ukraine and Russia traded heavy strikes ahead of the break in fighting, but also exchanged prisoners. DW has more."
-  },
-  {
-   "title": "Trump has 'strong feeling' Putin wants to end war in Ukraine",
-   "link": "https://www.dw.com/en/trump-has-strong-feeling-putin-wants-to-end-war-in-ukraine/live-80321708?maca=en-rss-en-top-1022-rdf",
-   "published": "2026-12-30T14:33:00+00:00",
-   "image": "",
-   "source": "DW: Top Stories",
-   "section": "europe",
-   "summary": "Ahead of a planned two-day holiday truce, Ukraine and Russia have exchanged heavy strikes \u2014 and hundreds of prisoners. And US President Trump says he has spoken to his Russian counterpart about the war."
-  },
-  {
-   "title": "Winter storms deepen humanitarian crisis in Gaza",
-   "link": "https://www.vaticannews.va/en/world/news/2026-12/winter-storms-deepen-humanitarian-crisis-in-gaza.html",
-   "published": "2026-12-30T14:32:00+00:00",
-   "image": "https://www.vaticannews.va/content/dam/vaticannews/agenzie/images/afp/2026/11/07/12/1794050718865.jpg/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
-   "source": "Vatican News",
-   "section": "faith-culture",
-   "summary": "Heavy rain and fierce winds leave thousands of displaced Palestinians without adequate shelter, as flooding, freezing temperatures and the risk of buildings collapsing compound the suffering of Gaza\u2019s population. Read all"
   }
  ]
 }
